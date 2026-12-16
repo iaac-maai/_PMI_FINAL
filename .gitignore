@@ -142,3 +142,4 @@ $RECYCLE.BIN/
 # PMI application runtime (created by scripts/start.*)
 runtime_data/
 .venv/
+.venv-sched/

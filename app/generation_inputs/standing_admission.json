@@ -1,0 +1,19 @@
+{
+ "schema": "pmi-standing-admission/1",
+ "scope": "CONCRETE_ONLY",
+ "note": "The consolidated publication approvals of 16 December 2026 (in standing/, verbatim) cover application execution and reproduction of the eligible functionality. The IFC owner still releases each file in the application, and the run refuses what it cannot support. MALAGA stays on HOLD.",
+ "grants": [
+  {
+   "contributor": "Chloe Hraibeh",
+   "covers": "ADDITIONAL_IFC_COMPARISONS",
+   "message": "CHLOE_CONSOLIDATED_PUBLICATION_APPROVAL_20261216.txt",
+   "message_sha256": "7720c2b77bb54c42948253c1f8f44a83e8df22fc6082add8b3dd06b6db462cad"
+  },
+  {
+   "contributor": "Ahmed Belahcen",
+   "covers": "ADDITIONAL_IFC_COMPARISONS",
+   "message": "AHMED_CONSOLIDATED_PUBLICATION_APPROVAL_20261216.txt",
+   "message_sha256": "cb59ae6dba2e5789288963136a62d2235c27e6d8b0cb37364ca06273096b3a4d"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+  "project_context": {
+    "project_id": "SYNTHETIC-PRJ-001",
+    "name": "Synthetic controlled fixture (not a real project)",
+    "baseline_id": "BL-SYN-01"
+  },
+  "model_revision": {
+    "revision_id": "REV-SYN-02",
+    "baseline_reference": "SYN-MODEL-V1",
+    "source_model": "SYN-MODEL-V2",
+    "revision_date": "2026-12-12",
+    "provenance": "Synthetic registers authored for integration example; not a real project. Revision comparison supplied separately via changes.json."
+  },
+  "activity_register": [
+    {
+      "activity_id": "ACT-FTG",
+      "description": "Foundations",
+      "linked_element_ids": [
+        "SYN-FTG-01"
+      ],
+      "successors": [
+        "ACT-FRAME"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "description": "Structural frame",
+      "linked_element_ids": [
+        "SYN-COL-01",
+        "SYN-BEAM-01",
+        "SYN-SLAB-01"
+      ],
+      "predecessors": [
+        "ACT-FTG"
+      ]
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "description": "Formwork and falsework",
+      "linked_element_ids": [
+        "SYN-COL-01"
+      ],
+      "applicable_requirement_types": [
+        "FORMWORK_ASSESSMENT",
+        "TEMPORARY_WORKS_ASSESSMENT"
+      ]
+    },
+    {
+      "activity_id": "ACT-REBAR",
+      "description": "Reinforcement installation",
+      "linked_element_ids": [
+        "SYN-COL-01"
+      ],
+      "applicable_requirement_types": [
+        "REINFORCEMENT_DETAILING"
+      ]
+    },
+    {
+      "activity_id": "ACT-INSP",
+      "description": "Inspection hold point",
+      "linked_element_ids": [
+        "SYN-SLAB-01"
+      ],
+      "applicable_requirement_types": [
+        "INSPECTION"
+      ]
+    }
+  ],
+  "construction_progress": [
+    {
+      "activity_id": "ACT-FTG",
+      "status": "COMPLETED",
+      "status_date": "2026-12-01",
+      "actual_start": "2026-11-01",
+      "actual_completion": "2026-11-28",
+      "provenance": "Synthetic site record"
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "status": "IN_PROGRESS",
+      "status_date": "2026-12-10",
+      "actual_start": "2026-12-02",
+      "remaining_work": "Synthetic: upper bays outstanding",
+      "provenance": "Synthetic site record"
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "status": "NOT_STARTED",
+      "status_date": "2026-12-10",
+      "provenance": "Synthetic site record"
+    },
+    {
+      "activity_id": "ACT-INSP",
+      "status": "UNKNOWN",
+      "status_date": "2026-12-10",
+      "provenance": "Synthetic site record"
+    }
+  ],
+  "riba_configuration": {
+    "activity_stage_map": [
+      {
+        "activity_id": "ACT-FRAME",
+        "stages": [
+          4,
+          5
+        ],
+        "deliverable": "Structural frame construction information",
+        "applicable_approval": "Engineer sign-off",
+        "evidence": [
+          "EV-SYN-01"
+        ]
+      },
+      {
+        "activity_id": "ACT-FTG",
+        "stages": [
+          5
+        ]
+      },
+      {
+        "activity_id": "ACT-FORM",
+        "stages": [
+          5
+        ]
+      }
+    ]
+  },
+  "milestone_register": [
+    {
+      "milestone_id": "MS-FRAME",
+      "name": "Frame complete (synthetic)",
+      "baseline_date": "2027-02-01",
+      "dependent_activity_ids": [
+        "ACT-FRAME",
+        "ACT-FRAME",
+        "ACT-REBAR"
+      ]
+    },
+    {
+      "milestone_id": "MS-FOUND",
+      "name": "Foundations complete (synthetic)",
+      "dependent_activity_ids": [
+        "ACT-FTG"
+      ]
+    },
+    {
+      "milestone_id": "MS-FIT",
+      "name": "Fit-out start (synthetic)",
+      "dependent_activity_ids": []
+    }
+  ],
+  "stakeholder_register": [
+    {
+      "stakeholder_id": "STK-ENG",
+      "role": "Structural Engineer",
+      "responsible_for_requirement_types": [
+        "REINFORCEMENT_DETAILING",
+        "TECHNICAL_DESIGN_REVIEW",
+        "CONCRETE_QUANTITY_ASSESSMENT",
+        "TEMPORARY_WORKS_ASSESSMENT",
+        "ENGINEERING_APPROVAL"
+      ],
+      "approval_authority_requirement_types": [
+        "ENGINEERING_APPROVAL"
+      ]
+    },
+    {
+      "stakeholder_id": "STK-CON",
+      "role": "Contractor",
+      "responsible_for_requirement_types": [
+        "FORMWORK_ASSESSMENT",
+        "PROCUREMENT_REVIEW",
+        "CONSTRUCTION_SEQUENCING_REVIEW"
+      ]
+    },
+    {
+      "stakeholder_id": "STK-PM",
+      "role": "Project Manager"
+    }
+  ],
+  "construction_requirements": [
+    {
+      "requirement_id": "MAN-REQ-001",
+      "global_id": "SYN-COL-01",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "requirement_status": "MANUALLY_CONFIRMED",
+      "description": "Confirmed by structural engineer (synthetic)",
+      "confirmed_by": "STK-ENG"
+    }
+  ]
+}

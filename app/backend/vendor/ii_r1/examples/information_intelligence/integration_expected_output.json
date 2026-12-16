@@ -1,0 +1,3112 @@
+{
+  "affected_activities": [
+    {
+      "activity_id": "ACT-FORM",
+      "description": "Formwork and falsework",
+      "duration_impact": "NOT ASSESSED",
+      "element_ids": [
+        "SYN-COL-01"
+      ],
+      "predecessors": [],
+      "requirement_ids": [
+        "REQ-0D079B22D621",
+        "REQ-B7631A9E813D"
+      ],
+      "successors": []
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "description": "Structural frame",
+      "duration_impact": "NOT ASSESSED",
+      "element_ids": [
+        "SYN-BEAM-01",
+        "SYN-COL-01",
+        "SYN-SLAB-01"
+      ],
+      "predecessors": [
+        "ACT-FTG"
+      ],
+      "requirement_ids": [
+        "REQ-0A82987B7495",
+        "REQ-0A92BFF0F30D",
+        "REQ-0D079B22D621",
+        "REQ-177595BC0AB3",
+        "REQ-4A017FE4C61D",
+        "REQ-54F419A38015",
+        "REQ-5F7E1400654E",
+        "REQ-77A8D27BDD96",
+        "REQ-7BC3334F4384",
+        "REQ-9EC3D8621054",
+        "REQ-ACCAB73E3EDC",
+        "REQ-B100E232C754",
+        "REQ-B2C2FFDF5574",
+        "REQ-B6B20E99627E",
+        "REQ-B7631A9E813D",
+        "REQ-C374EB178E10",
+        "REQ-C7DE8D90FC0B",
+        "REQ-DF2CB09B8593",
+        "REQ-E65B305660C8"
+      ],
+      "successors": []
+    },
+    {
+      "activity_id": "ACT-INSP",
+      "description": "Inspection hold point",
+      "duration_impact": "NOT ASSESSED",
+      "element_ids": [
+        "SYN-SLAB-01"
+      ],
+      "predecessors": [],
+      "requirement_ids": [
+        "REQ-B2C2FFDF5574"
+      ],
+      "successors": []
+    },
+    {
+      "activity_id": "ACT-REBAR",
+      "description": "Reinforcement installation",
+      "duration_impact": "NOT ASSESSED",
+      "element_ids": [
+        "SYN-COL-01"
+      ],
+      "predecessors": [],
+      "requirement_ids": [
+        "REQ-4A017FE4C61D"
+      ],
+      "successors": []
+    }
+  ],
+  "affected_milestones": [
+    {
+      "affected_via_activities": [
+        "ACT-FRAME",
+        "ACT-REBAR"
+      ],
+      "baseline_date": "2027-02-01",
+      "forecast_completion": "NOT ASSESSED",
+      "milestone_id": "MS-FRAME",
+      "name": "Frame complete (synthetic)",
+      "requirement_ids": [
+        "REQ-0A82987B7495",
+        "REQ-0A92BFF0F30D",
+        "REQ-0D079B22D621",
+        "REQ-177595BC0AB3",
+        "REQ-4A017FE4C61D",
+        "REQ-54F419A38015",
+        "REQ-5F7E1400654E",
+        "REQ-77A8D27BDD96",
+        "REQ-7BC3334F4384",
+        "REQ-9EC3D8621054",
+        "REQ-ACCAB73E3EDC",
+        "REQ-B100E232C754",
+        "REQ-B2C2FFDF5574",
+        "REQ-B6B20E99627E",
+        "REQ-B7631A9E813D",
+        "REQ-C374EB178E10",
+        "REQ-C7DE8D90FC0B",
+        "REQ-DF2CB09B8593",
+        "REQ-E65B305660C8"
+      ],
+      "time_impact": "NOT ASSESSED"
+    }
+  ],
+  "assessment_identity": {
+    "assessment_id": "ASM-123C493E51F7",
+    "method": "deterministic rule-based information processing (no ML)",
+    "module_version": "1.0.0",
+    "rule_set_id": "PMI-IIR-DEFAULT",
+    "rule_set_version": "1.0.0"
+  },
+  "changed_elements": [
+    {
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "baseline_identity": "SYN-MODEL-V1.ifc:SYN-BEAM-01",
+      "change_channels": [
+        "material"
+      ],
+      "change_classification": "DIRECT_MODIFICATION",
+      "global_id": "SYN-BEAM-01",
+      "ifc_class_normalised": "IfcBeam",
+      "ifc_type": "IfcBeamStandardCase",
+      "qualification_status": "QUALIFICATION PENDING",
+      "requirement_ids": [
+        "REQ-0A92BFF0F30D",
+        "REQ-177595BC0AB3",
+        "REQ-54F419A38015"
+      ],
+      "revision_identity": "SYN-MODEL-V2.ifc:SYN-BEAM-01",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "source_record": {
+        "comparison_change_types": [
+          "material"
+        ],
+        "comparison_status": "MODIFIED",
+        "details": {},
+        "element_name": "Synthetic beam 1",
+        "generated": "2026-12-12T09:00:00",
+        "geometry_changed": false,
+        "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+        "new_name": null,
+        "old_name": null,
+        "summary": "material changed"
+      },
+      "support_state": "SUPPORTED"
+    },
+    {
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "baseline_identity": "SYN-MODEL-V1.ifc:SYN-COL-01",
+      "change_channels": [
+        "property",
+        "geometry"
+      ],
+      "change_classification": "DIRECT_MODIFICATION",
+      "global_id": "SYN-COL-01",
+      "ifc_class_normalised": "IfcColumn",
+      "ifc_type": "IfcColumn",
+      "qualification_status": "QUALIFICATION PENDING",
+      "requirement_ids": [
+        "REQ-0D079B22D621",
+        "REQ-4A017FE4C61D",
+        "REQ-B6B20E99627E",
+        "REQ-B7631A9E813D",
+        "REQ-C374EB178E10",
+        "REQ-C7DE8D90FC0B",
+        "REQ-DF2CB09B8593"
+      ],
+      "revision_identity": "SYN-MODEL-V2.ifc:SYN-COL-01",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "source_record": {
+        "comparison_change_types": [
+          "property",
+          "geometry"
+        ],
+        "comparison_status": "MODIFIED",
+        "details": {},
+        "element_name": "Synthetic column 1",
+        "generated": "2026-12-12T09:00:00",
+        "geometry_changed": true,
+        "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+        "new_name": null,
+        "old_name": null,
+        "summary": "Width: 0.3 -> 0.4; geometry (shape / position) changed"
+      },
+      "support_state": "SUPPORTED"
+    },
+    {
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "baseline_identity": "SYN-MODEL-V1.ifc:SYN-FTG-01",
+      "change_channels": [
+        "attribute"
+      ],
+      "change_classification": "DIRECT_MODIFICATION",
+      "global_id": "SYN-FTG-01",
+      "ifc_class_normalised": "IfcFooting",
+      "ifc_type": "IfcFooting",
+      "qualification_status": "QUALIFICATION PENDING",
+      "requirement_ids": [],
+      "revision_identity": "SYN-MODEL-V2.ifc:SYN-FTG-01",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "source_record": {
+        "comparison_change_types": [
+          "attribute"
+        ],
+        "comparison_status": "MODIFIED",
+        "details": {},
+        "element_name": "Synthetic footing 1",
+        "generated": "2026-12-12T09:00:00",
+        "geometry_changed": false,
+        "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+        "new_name": null,
+        "old_name": null,
+        "summary": "Name changed"
+      },
+      "support_state": "SUPPORTED"
+    },
+    {
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "baseline_identity": "",
+      "change_channels": [],
+      "change_classification": "ADDED",
+      "global_id": "SYN-SLAB-01",
+      "ifc_class_normalised": "IfcSlab",
+      "ifc_type": "IfcSlab",
+      "qualification_status": "QUALIFICATION PENDING",
+      "requirement_ids": [
+        "REQ-0A82987B7495",
+        "REQ-5F7E1400654E",
+        "REQ-77A8D27BDD96",
+        "REQ-7BC3334F4384",
+        "REQ-9EC3D8621054",
+        "REQ-ACCAB73E3EDC",
+        "REQ-B100E232C754",
+        "REQ-B2C2FFDF5574",
+        "REQ-E65B305660C8"
+      ],
+      "revision_identity": "SYN-MODEL-V2.ifc:SYN-SLAB-01",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "source_record": {
+        "comparison_change_types": [
+          "added"
+        ],
+        "comparison_status": "ADDED",
+        "details": {},
+        "element_name": "Synthetic slab 1",
+        "generated": "2026-12-12T09:00:00",
+        "geometry_changed": false,
+        "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+        "new_name": null,
+        "old_name": null,
+        "summary": "added"
+      },
+      "support_state": "SUPPORTED"
+    },
+    {
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "baseline_identity": "SYN-MODEL-V1.ifc:SYN-WALL-01",
+      "change_channels": [
+        "geometry"
+      ],
+      "change_classification": "DIRECT_MODIFICATION",
+      "global_id": "SYN-WALL-01",
+      "ifc_class_normalised": "IfcWall",
+      "ifc_type": "IfcWall",
+      "qualification_status": "QUALIFICATION PENDING",
+      "requirement_ids": [],
+      "revision_identity": "SYN-MODEL-V2.ifc:SYN-WALL-01",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "source_record": {
+        "comparison_change_types": [
+          "geometry"
+        ],
+        "comparison_status": "MODIFIED",
+        "details": {},
+        "element_name": "Synthetic wall 1",
+        "generated": "2026-12-12T09:00:00",
+        "geometry_changed": true,
+        "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+        "new_name": null,
+        "old_name": null,
+        "summary": "geometry (shape / position) changed"
+      },
+      "support_note": "IfcWall is outside the supported scope ['IfcColumn', 'IfcBeam', 'IfcSlab', 'IfcFooting']; no requirement derived.",
+      "support_state": "UNSUPPORTED"
+    }
+  ],
+  "diagnostics": {
+    "carbon_impact": "NOT ASSESSED",
+    "cost_impact": "NOT ASSESSED",
+    "duplicate_relationships_suppressed": 67,
+    "time_impact": "NOT ASSESSED"
+  },
+  "evidence_status": {
+    "computational_qualification": "Developer-tested only; independent qualification pending (QUALIFICATION PENDING)",
+    "display_release_permission": "Proposed; subject to existing display and release restrictions (not expanded by this module)",
+    "evidence_maturity": "Rule-based, developer-authored proposal (documented rules; no historical-data basis)",
+    "operational_availability": "Controlled-fixture functionality only; integration with the PMI application not established"
+  },
+  "limitations": [
+    "Rule-derived requirements are POTENTIAL requirements; none is an approved engineering consequence.",
+    "Supported scope is limited to IfcColumn, IfcBeam, IfcSlab and IfcFooting (reinforced-concrete). No universal IFC coverage.",
+    "No structural connectivity, load transfer or adequacy is inferred from geometric contact.",
+    "No durations, productivity rates, resource capacities, delays, costs or carbon values are inferred. Time, cost and carbon impact are NOT ASSESSED.",
+    "Missing information is preserved as INPUT REQUIRED / MAPPING UNRESOLVED / NOT ASSESSED and is never treated as zero impact.",
+    "RIBA stage association is qualitative and distinct from contractual construction sequencing.",
+    "Stakeholder 'role visibility' is descriptive; access control is not implemented or enforced by this module.",
+    "Approval authority is taken only from explicit register assignment, never from job title.",
+    "A preferred strategy or rule output is not an authorized programme revision.",
+    "Existing machine-learning models (Duration V1, SYN-03, Cambridge EXP01) are not used by this module."
+  ],
+  "outstanding_approvals": [
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-0A82987B7495",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-0A92BFF0F30D",
+      "unresolved_condition": null
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-0D079B22D621",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-177595BC0AB3",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-4A017FE4C61D",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-54F419A38015",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-5F7E1400654E",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-77A8D27BDD96",
+      "unresolved_condition": null
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-7BC3334F4384",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-9EC3D8621054",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-ACCAB73E3EDC",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-B100E232C754",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-B6B20E99627E",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-B7631A9E813D",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-C374EB178E10",
+      "unresolved_condition": null
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-DF2CB09B8593",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    },
+    {
+      "approval_authorities": [],
+      "approval_status": "NOT APPROVED",
+      "requirement_id": "REQ-E65B305660C8",
+      "unresolved_condition": "Approval authority not explicitly assigned (not inferred from job title)."
+    }
+  ],
+  "potential_requirements": [
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-QTY"
+      ],
+      "description": "Concrete quantity assessment potentially required",
+      "discipline": "cost/quantity",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-0A82987B7495",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-BEM-DM-MAT-APPR"
+      ],
+      "description": "Engineering approval potentially required",
+      "discipline": "structural",
+      "global_id": "SYN-BEAM-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-0A92BFF0F30D",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-FORM"
+      ],
+      "description": "Formwork assessment potentially required",
+      "discipline": "construction",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-0D079B22D621",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-BEM-DM-MAT-PROC"
+      ],
+      "description": "Procurement review potentially required",
+      "discipline": "procurement",
+      "global_id": "SYN-BEAM-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-177595BC0AB3",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-DETAIL"
+      ],
+      "description": "Reinforcement detailing potentially required",
+      "discipline": "structural",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": {
+        "approved_by": null,
+        "confirmed_by": "STK-ENG",
+        "reference": null
+      },
+      "manual_requirement_id": "MAN-REQ-001",
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-4A017FE4C61D",
+      "requirement_origin": "RULE_DERIVED_AND_MANUAL",
+      "requirement_status": "MANUALLY_CONFIRMED",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-BEM-DM-MAT-DESIGN"
+      ],
+      "description": "Technical design review potentially required",
+      "discipline": "design",
+      "global_id": "SYN-BEAM-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-54F419A38015",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-SEQ"
+      ],
+      "description": "Construction sequencing review potentially required",
+      "discipline": "construction",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-5F7E1400654E",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "CONSTRUCTION_SEQUENCING_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-APPR"
+      ],
+      "description": "Engineering approval potentially required",
+      "discipline": "structural",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-77A8D27BDD96",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-TEMP"
+      ],
+      "description": "Temporary works assessment potentially required",
+      "discipline": "construction",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-7BC3334F4384",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-PROC"
+      ],
+      "description": "Procurement review potentially required",
+      "discipline": "procurement",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-9EC3D8621054",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-DETAIL"
+      ],
+      "description": "Reinforcement detailing potentially required",
+      "discipline": "structural",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-ACCAB73E3EDC",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-DESIGN"
+      ],
+      "description": "Technical design review potentially required",
+      "discipline": "design",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-B100E232C754",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-INSP"
+      ],
+      "description": "Inspection potentially required",
+      "discipline": "quality",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "INSPECTION",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-QTY",
+        "IIR-COL-DM-PROP-QTY"
+      ],
+      "description": "Concrete quantity assessment potentially required",
+      "discipline": "cost/quantity",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        },
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-B6B20E99627E",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-TEMP"
+      ],
+      "description": "Temporary works assessment potentially required",
+      "discipline": "construction",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-B7631A9E813D",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-APPR"
+      ],
+      "description": "Engineering approval potentially required",
+      "discipline": "structural",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-C374EB178E10",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-INSP"
+      ],
+      "description": "Inspection potentially required",
+      "discipline": "quality",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "INSPECTION",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-COL-DM-GEO-DESIGN",
+        "IIR-COL-DM-PROP-DESIGN"
+      ],
+      "description": "Technical design review potentially required",
+      "discipline": "design",
+      "global_id": "SYN-COL-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        },
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-DF2CB09B8593",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    },
+    {
+      "approval_status": "NOT APPROVED",
+      "assumptions": [
+        "Classification mapped from comparison status; no indirect-effect analysis supplied."
+      ],
+      "derived_by_rules": [
+        "IIR-SLB-ADD-FORM"
+      ],
+      "description": "Formwork assessment potentially required",
+      "discipline": "construction",
+      "global_id": "SYN-SLAB-01",
+      "manual_confirmation": null,
+      "provenance": [
+        {
+          "assumption": "Proposed potential requirement only. Not engineering-validated; not an approved consequence. Geometric contact is not treated as a structural or construction dependency.",
+          "originating_method": "rule-based",
+          "source": "Authored for PMI Information Intelligence R1; structure follows Stakeholder Journey R1 s1-2 and Capability Mapping R1 s5; requirement vocabulary per development-sprint spec A5"
+        }
+      ],
+      "requirement_id": "REQ-E65B305660C8",
+      "requirement_origin": "RULE_DERIVED",
+      "requirement_status": "RULE_DERIVED_POTENTIAL",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "source_evidence": [
+        "EV-CHANGES-JSON"
+      ]
+    }
+  ],
+  "progress_implications": [
+    {
+      "activity_id": "ACT-FORM",
+      "actual_completion": null,
+      "actual_start": null,
+      "further_assessment_required": false,
+      "implication": "REQUIREMENTS_TO_BE_INCORPORATED_BEFORE_START",
+      "missing_information": [],
+      "progress_provenance": "Synthetic site record",
+      "progress_record_present": true,
+      "progress_status": "NOT_STARTED",
+      "remaining_work": null,
+      "requirement_ids": [
+        "REQ-0D079B22D621",
+        "REQ-B7631A9E813D"
+      ],
+      "rework_asserted": false,
+      "state": "ASSESSED_QUALITATIVELY",
+      "status_date": "2026-12-10"
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "actual_completion": null,
+      "actual_start": "2026-12-02",
+      "further_assessment_required": true,
+      "implication": "FURTHER_ASSESSMENT_REQUIRED_FOR_WORK_IN_PROGRESS",
+      "missing_information": [],
+      "progress_provenance": "Synthetic site record",
+      "progress_record_present": true,
+      "progress_status": "IN_PROGRESS",
+      "remaining_work": "Synthetic: upper bays outstanding",
+      "requirement_ids": [
+        "REQ-0A82987B7495",
+        "REQ-0A92BFF0F30D",
+        "REQ-0D079B22D621",
+        "REQ-177595BC0AB3",
+        "REQ-4A017FE4C61D",
+        "REQ-54F419A38015",
+        "REQ-5F7E1400654E",
+        "REQ-77A8D27BDD96",
+        "REQ-7BC3334F4384",
+        "REQ-9EC3D8621054",
+        "REQ-ACCAB73E3EDC",
+        "REQ-B100E232C754",
+        "REQ-B2C2FFDF5574",
+        "REQ-B6B20E99627E",
+        "REQ-B7631A9E813D",
+        "REQ-C374EB178E10",
+        "REQ-C7DE8D90FC0B",
+        "REQ-DF2CB09B8593",
+        "REQ-E65B305660C8"
+      ],
+      "rework_asserted": false,
+      "state": "ASSESSED_QUALITATIVELY",
+      "status_date": "2026-12-10"
+    },
+    {
+      "activity_id": "ACT-INSP",
+      "actual_completion": null,
+      "actual_start": null,
+      "further_assessment_required": null,
+      "implication": "PROGRESS_INPUT_REQUIRED",
+      "missing_information": [
+        "progress_state"
+      ],
+      "progress_provenance": "Synthetic site record",
+      "progress_record_present": true,
+      "progress_status": "UNKNOWN",
+      "remaining_work": null,
+      "requirement_ids": [
+        "REQ-B2C2FFDF5574"
+      ],
+      "rework_asserted": false,
+      "state": "INPUT REQUIRED",
+      "status_date": "2026-12-10"
+    },
+    {
+      "activity_id": "ACT-REBAR",
+      "actual_completion": null,
+      "actual_start": null,
+      "further_assessment_required": null,
+      "implication": "PROGRESS_INPUT_REQUIRED",
+      "missing_information": [
+        "progress_record"
+      ],
+      "progress_provenance": null,
+      "progress_record_present": false,
+      "progress_status": "UNKNOWN",
+      "remaining_work": null,
+      "requirement_ids": [
+        "REQ-4A017FE4C61D"
+      ],
+      "rework_asserted": false,
+      "state": "INPUT REQUIRED",
+      "status_date": null
+    }
+  ],
+  "relationships": [
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-00459F61B7FA",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-E65B305660C8"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-03D7F7AD9EF6",
+      "source_id": "REQ-5F7E1400654E",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-046F7113D34D",
+      "source_id": "REQ-B7631A9E813D",
+      "target_id": "ACT-FORM"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-086D60E8A8A0",
+      "source_id": "REQ-0D079B22D621",
+      "target_id": "STK-CON"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-090BAB461FDD",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-4A017FE4C61D"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-09554C975F51",
+      "source_id": "REQ-B2C2FFDF5574",
+      "target_id": "ACT-INSP"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-0F03174B270C",
+      "source_id": "REQ-DF2CB09B8593",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-1119CEC8EF6A",
+      "source_id": "REQ-4A017FE4C61D",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-13A5F99AB575",
+      "source_id": "REQ-177595BC0AB3",
+      "target_id": "STK-CON"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-1806CE3F647B",
+      "source_id": "REQ-0A82987B7495",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-18B1ECFA2D00",
+      "source_id": "SYN-BEAM-01",
+      "target_id": "REQ-0A92BFF0F30D"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-1972D6454676",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-0D079B22D621"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-1A32E238B676",
+      "source_id": "REQ-177595BC0AB3",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-1C20F7216720",
+      "source_id": "REQ-B7631A9E813D",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-1C2FBCAFF249",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-ACCAB73E3EDC"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-1C37666EC92A",
+      "source_id": "ACT-FRAME",
+      "target_id": "4"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-21A57E15545F",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-77A8D27BDD96"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-2B73622882F4",
+      "source_id": "REQ-DF2CB09B8593",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-34FC76762D95",
+      "source_id": "REQ-C374EB178E10",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-37E5E0909289",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-B2C2FFDF5574"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-3C372601AD5C",
+      "source_id": "ACT-FRAME",
+      "target_id": "5"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-3D9FF728F9A9",
+      "source_id": "REQ-7BC3334F4384",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-3E5C230BF8D8",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-B6B20E99627E"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-444639D30999",
+      "source_id": "ACT-REBAR",
+      "target_id": "4"
+    },
+    {
+      "basis": "MILESTONE_REGISTER",
+      "kind": "ACTIVITY_MILESTONE",
+      "relationship_id": "REL-45B8081EA9CD",
+      "source_id": "ACT-REBAR",
+      "target_id": "MS-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-469F77F9B06D",
+      "source_id": "REQ-0A92BFF0F30D",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-46E2E366CAA7",
+      "source_id": "REQ-0A82987B7495",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-489249DB8946",
+      "source_id": "ACT-FORM",
+      "target_id": "5"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-4A557A154095",
+      "source_id": "REQ-9EC3D8621054",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-4F2CE2648B1F",
+      "source_id": "REQ-B100E232C754",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-524B7D1841EC",
+      "source_id": "REQ-54F419A38015",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-533343DEFE46",
+      "source_id": "SYN-BEAM-01",
+      "target_id": "REQ-54F419A38015"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-59ECFB547C34",
+      "source_id": "REQ-77A8D27BDD96",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-5A9048D3CD78",
+      "source_id": "REQ-7BC3334F4384",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-5FBA09CD86B7",
+      "source_id": "ACT-FORM",
+      "target_id": "4"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-65003B70DB40",
+      "source_id": "REQ-C7DE8D90FC0B",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-6542A7EEA394",
+      "source_id": "ACT-INSP",
+      "target_id": "5"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-65E65FBDA1ED",
+      "source_id": "REQ-0D079B22D621",
+      "target_id": "ACT-FORM"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-710A6123D819",
+      "source_id": "REQ-B100E232C754",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-8208441392D3",
+      "source_id": "REQ-B2C2FFDF5574",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-828016EFE0F3",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-9EC3D8621054"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-835BD8A20610",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-DF2CB09B8593"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-835FEA73E567",
+      "source_id": "REQ-5F7E1400654E",
+      "target_id": "STK-CON"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-8E9036DACF48",
+      "source_id": "REQ-E65B305660C8",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-93804C71419F",
+      "source_id": "REQ-77A8D27BDD96",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-97BF3A5BA411",
+      "source_id": "REQ-B6B20E99627E",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-9DE526702B2D",
+      "source_id": "REQ-C374EB178E10",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-A5B542A261FB",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-7BC3334F4384"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-AC61B22C68D7",
+      "source_id": "REQ-0D079B22D621",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-AD981620CC68",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-5F7E1400654E"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-AE2B681B0BFD",
+      "source_id": "REQ-ACCAB73E3EDC",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-AE816ABF8A89",
+      "source_id": "REQ-54F419A38015",
+      "target_id": "ACT-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-B52D0C192697",
+      "source_id": "SYN-BEAM-01",
+      "target_id": "REQ-177595BC0AB3"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-B769F6D154A6",
+      "source_id": "REQ-E65B305660C8",
+      "target_id": "STK-CON"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-B87A3D951DA5",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-C7DE8D90FC0B"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-B921F5F0C3B6",
+      "source_id": "REQ-ACCAB73E3EDC",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "MILESTONE_REGISTER",
+      "kind": "ACTIVITY_MILESTONE",
+      "relationship_id": "REL-BD094CF7302B",
+      "source_id": "ACT-FRAME",
+      "target_id": "MS-FRAME"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-C29C154E7D78",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-0A82987B7495"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-C5646EFC63E9",
+      "source_id": "REQ-4A017FE4C61D",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-C7F340357A5C",
+      "source_id": "REQ-0A92BFF0F30D",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "MILESTONE_REGISTER",
+      "kind": "ACTIVITY_MILESTONE",
+      "relationship_id": "REL-CA47EDFA2786",
+      "source_id": "ACT-FTG",
+      "target_id": "MS-FOUND"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-D9E35BC07531",
+      "source_id": "REQ-B6B20E99627E",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-E6FC59FA5F0D",
+      "source_id": "REQ-B7631A9E813D",
+      "target_id": "STK-ENG"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-E9DF858255A4",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-B7631A9E813D"
+    },
+    {
+      "basis": "REQUIREMENT_TYPE_RULE",
+      "kind": "ACTIVITY_RIBA",
+      "relationship_id": "REL-F39548B4AE7C",
+      "source_id": "ACT-FRAME",
+      "target_id": "3"
+    },
+    {
+      "basis": "EXPLICIT_RESPONSIBILITY_ASSIGNMENT",
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "relationship_id": "REL-F76FDDBB7F14",
+      "source_id": "REQ-9EC3D8621054",
+      "target_id": "STK-CON"
+    },
+    {
+      "basis": "ELEMENT_LINK_SUPPLIED_BY_ACTIVITY_REGISTER",
+      "kind": "REQUIREMENT_ACTIVITY",
+      "relationship_id": "REL-FCE47836DB5F",
+      "source_id": "REQ-4A017FE4C61D",
+      "target_id": "ACT-REBAR"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-FEE89FE92CEC",
+      "source_id": "SYN-COL-01",
+      "target_id": "REQ-C374EB178E10"
+    },
+    {
+      "basis": "RULE_DERIVED",
+      "kind": "ELEMENT_REQUIREMENT",
+      "relationship_id": "REL-FF89023A9F1D",
+      "source_id": "SYN-SLAB-01",
+      "target_id": "REQ-B100E232C754"
+    }
+  ],
+  "riba_impacts": [
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-DC6254F604FC",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 3 (Spatial Coordination) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-54F419A38015",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 3,
+      "riba_stage_name": "Spatial Coordination",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-0922A7AD5856",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 3 (Spatial Coordination) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B100E232C754",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 3,
+      "riba_stage_name": "Spatial Coordination",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-9F2742415307",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 3 (Spatial Coordination) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-DF2CB09B8593",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 3,
+      "riba_stage_name": "Spatial Coordination",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-4EA7236E9DC8",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONCRETE_QUANTITY_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0A82987B7495",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-CONCRETE_QUANTITY_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-1FD561D23CF5",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0A92BFF0F30D",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-ENGINEERING_APPROVAL"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-893003C29FA7",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0D079B22D621",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-A820CACE0AFC",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0D079B22D621",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-29483A1590A1",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type PROCUREMENT_REVIEW is associated with RIBA Stage 4 (Technical Design) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-177595BC0AB3",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-E89DC98A507F",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type REINFORCEMENT_DETAILING is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-4A017FE4C61D",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-REINFORCEMENT_DETAILING"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-REBAR",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-4D2C600FA16B",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type REINFORCEMENT_DETAILING is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-4A017FE4C61D",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-REINFORCEMENT_DETAILING"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-FD48D04D0991",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-54F419A38015",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-92352423F506",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONSTRUCTION_SEQUENCING_REVIEW is associated with RIBA Stage 4 (Technical Design) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-5F7E1400654E",
+      "requirement_type": "CONSTRUCTION_SEQUENCING_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-F511F07717FD",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-77A8D27BDD96",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-ENGINEERING_APPROVAL"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-8E4F901C7908",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-7BC3334F4384",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-C64C5557D887",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type PROCUREMENT_REVIEW is associated with RIBA Stage 4 (Technical Design) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-9EC3D8621054",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-BDA4AC2E5D4C",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type REINFORCEMENT_DETAILING is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-ACCAB73E3EDC",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-REINFORCEMENT_DETAILING"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-7BF256C728B1",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B100E232C754",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-2BBE44960F70",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type INSPECTION is associated with RIBA Stage 4 (Technical Design) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "requirement_type": "INSPECTION",
+      "responsible_stakeholders": [],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "MAPPING UNRESOLVED: no responsible stakeholder assigned",
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-C420E7FA923D",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONCRETE_QUANTITY_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B6B20E99627E",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-CONCRETE_QUANTITY_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-E610D193A1E7",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B7631A9E813D",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-D5A861D0703E",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B7631A9E813D",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-3E2C5B4ECD5C",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-C374EB178E10",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-ENGINEERING_APPROVAL"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-72405AEE8FDA",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type INSPECTION is associated with RIBA Stage 4 (Technical Design) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "requirement_type": "INSPECTION",
+      "responsible_stakeholders": [],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "MAPPING UNRESOLVED: no responsible stakeholder assigned",
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-2B53C6CA8372",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-DF2CB09B8593",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-TECHNICAL_DESIGN_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-73DCAAC29B14",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 4 (Technical Design) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-E65B305660C8",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 4,
+      "riba_stage_name": "Technical Design",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-F00F81CFA234",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONCRETE_QUANTITY_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0A82987B7495",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-CONCRETE_QUANTITY_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-C27D66D82D32",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0A92BFF0F30D",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-7C30FE789BDF",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0D079B22D621",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-2854D9592F0C",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-0D079B22D621",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-6FC7B43C7455",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type PROCUREMENT_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-177595BC0AB3",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-PROCUREMENT_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-442ED9E02F74",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type REINFORCEMENT_DETAILING is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-4A017FE4C61D",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-34DE697F7365",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-54F419A38015",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-570252FE252A",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONSTRUCTION_SEQUENCING_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-5F7E1400654E",
+      "requirement_type": "CONSTRUCTION_SEQUENCING_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-CONSTRUCTION_SEQUENCING_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-F95D01A5E00D",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-77A8D27BDD96",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-BBA64ECAC78B",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-7BC3334F4384",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-543D3F2CEB77",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type PROCUREMENT_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-9EC3D8621054",
+      "requirement_type": "PROCUREMENT_REVIEW",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-PROCUREMENT_REVIEW"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-0049F26C61E2",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type REINFORCEMENT_DETAILING is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-ACCAB73E3EDC",
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-F7116AB6BC0E",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B100E232C754",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-062B2598776E",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type INSPECTION is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "requirement_type": "INSPECTION",
+      "responsible_stakeholders": [],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-INSPECTION"
+      ],
+      "unresolved_conditions": [
+        "MAPPING UNRESOLVED: no responsible stakeholder assigned",
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-INSP",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-19E4565A24D7",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type INSPECTION is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "requirement_type": "INSPECTION",
+      "responsible_stakeholders": [],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-INSPECTION"
+      ],
+      "unresolved_conditions": [
+        "MAPPING UNRESOLVED: no responsible stakeholder assigned",
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-F8EF5D45813F",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type CONCRETE_QUANTITY_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B6B20E99627E",
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-CONCRETE_QUANTITY_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FORM",
+      "affected_deliverable": null,
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-4633FA176243",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B7631A9E813D",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-E236AE08EA73",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TEMPORARY_WORKS_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-B7631A9E813D",
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-TEMPORARY_WORKS_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-0F316D940ECD",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type ENGINEERING_APPROVAL is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-C374EB178E10",
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-564D2E9BA242",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type INSPECTION is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "requirement_type": "INSPECTION",
+      "responsible_stakeholders": [],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-INSPECTION"
+      ],
+      "unresolved_conditions": [
+        "MAPPING UNRESOLVED: no responsible stakeholder assigned",
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": "Engineer sign-off",
+      "evidence": [
+        "EV-CHANGES-JSON",
+        "EV-SYN-01"
+      ],
+      "impact_id": "RIBA-733E2166D4BA",
+      "origins": [
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type TECHNICAL_DESIGN_REVIEW is associated with RIBA Stage 5 (Manufacturing and Construction) via ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-DF2CB09B8593",
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    },
+    {
+      "activity_id": "ACT-FRAME",
+      "affected_deliverable": "Structural frame construction information",
+      "applicable_approval": null,
+      "evidence": [
+        "EV-CHANGES-JSON"
+      ],
+      "impact_id": "RIBA-341F78DF6A42",
+      "origins": [
+        "REQUIREMENT_TYPE_RULE",
+        "ACTIVITY_CONFIGURATION"
+      ],
+      "outstanding_approval": true,
+      "priority_stage": true,
+      "rationale": "Requirement type FORMWORK_ASSESSMENT is associated with RIBA Stage 5 (Manufacturing and Construction) via REQUIREMENT_TYPE_RULE, ACTIVITY_CONFIGURATION. Qualitative association only; no delay, cost or risk magnitude is asserted.",
+      "requirement_id": "REQ-E65B305660C8",
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "riba_stage": 5,
+      "riba_stage_name": "Manufacturing and Construction",
+      "rule_ids": [
+        "IIR-RIBA-FORMWORK_ASSESSMENT"
+      ],
+      "unresolved_conditions": [
+        "NOT APPROVED: applicable engineering approval outstanding"
+      ]
+    }
+  ],
+  "schema_version": "pmi.information_intelligence.output/1.0.0",
+  "source_revision": {
+    "baseline_reference": "SYN-MODEL-V1",
+    "project_id": "SYNTHETIC-PRJ-001",
+    "provenance": "Synthetic registers authored for integration example; not a real project. Revision comparison supplied separately via changes.json.",
+    "revision_date": "2026-12-12",
+    "revision_id": "REV-SYN-02",
+    "source_model": "SYN-MODEL-V2"
+  },
+  "stakeholder_responsibilities": [
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-0A82987B7495",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "requirement_id": "REQ-0A92BFF0F30D",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-0D079B22D621",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-177595BC0AB3",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-4A017FE4C61D",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-54F419A38015",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-5F7E1400654E",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "requirement_id": "REQ-77A8D27BDD96",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-7BC3334F4384",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-9EC3D8621054",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-ACCAB73E3EDC",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-B100E232C754",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "responsible_stakeholders": [],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-B6B20E99627E",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-B7631A9E813D",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [
+        "STK-ENG"
+      ],
+      "requirement_id": "REQ-C374EB178E10",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "responsible_stakeholders": [],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-DF2CB09B8593",
+      "responsible_stakeholders": [
+        "STK-ENG"
+      ],
+      "role_visibility_only": true
+    },
+    {
+      "access_control_enforced": false,
+      "approval_authorities": [],
+      "requirement_id": "REQ-E65B305660C8",
+      "responsible_stakeholders": [
+        "STK-CON"
+      ],
+      "role_visibility_only": true
+    }
+  ],
+  "unresolved_mappings": [
+    {
+      "global_id": "SYN-FTG-01",
+      "kind": "NO_RULE_MATCH",
+      "reason": "No configured rule matches this change (e.g. attribute-only). Not treated as zero impact.",
+      "state": "NOT ASSESSED"
+    },
+    {
+      "global_id": "SYN-WALL-01",
+      "kind": "ELEMENT_UNSUPPORTED",
+      "reason": "IfcWall is outside the supported scope ['IfcColumn', 'IfcBeam', 'IfcSlab', 'IfcFooting']; no requirement derived.",
+      "state": "UNSUPPORTED"
+    },
+    {
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "reason": "No stakeholder is explicitly assigned to this requirement.",
+      "requirement_id": "REQ-B2C2FFDF5574",
+      "state": "MAPPING UNRESOLVED"
+    },
+    {
+      "kind": "REQUIREMENT_STAKEHOLDER",
+      "reason": "No stakeholder is explicitly assigned to this requirement.",
+      "requirement_id": "REQ-C7DE8D90FC0B",
+      "state": "MAPPING UNRESOLVED"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "schema": "pmi-concrete-assumptions/1",
+ "classification": "HYPOTHETICAL",
+ "assumption_set": "HYP-CQD-20261214",
+ "source": "Ahmed, quantity-driven delivery of 14 December 2026; identical in both reference intakes",
+ "crew_declarations_HYPOTHETICAL": {
+  "footing": {
+   "labour": {
+    "CONCRETE_PLACER": 4
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  },
+  "column": {
+   "labour": {
+    "CONCRETE_PLACER": 4
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  },
+  "wall": {
+   "labour": {
+    "CONCRETE_PLACER": 4
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  },
+  "beam": {
+   "labour": {
+    "CONCRETE_PLACER": 4
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  },
+  "slab": {
+   "labour": {
+    "CONCRETE_PLACER": 6,
+    "CONCRETE_FINISHER": 3
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  },
+  "stair_flight": {
+   "labour": {
+    "CONCRETE_PLACER": 4
+   },
+   "equipment": {
+    "CONCRETE_PUMP": 1
+   }
+  }
+ },
+ "recovery_declarations": [
+  {
+   "strategy_id": "QD-REC-1",
+   "label": "declared hypothetical: beam concrete placer crew 4 -> 6",
+   "crew_changes": [
+    {
+     "category": "beam",
+     "kind": "labour",
+     "trade": "CONCRETE_PLACER",
+     "new_count": 6
+    }
+   ]
+  },
+  {
+   "strategy_id": "QD-REC-2",
+   "label": "declared hypothetical: column concrete placer crew 4 -> 6",
+   "crew_changes": [
+    {
+     "category": "column",
+     "kind": "labour",
+     "trade": "CONCRETE_PLACER",
+     "new_count": 6
+    }
+   ]
+  },
+  {
+   "strategy_id": "QD-REC-3",
+   "label": "declared hypothetical: slab concrete placer 6 -> 8 and finisher 3 -> 4",
+   "crew_changes": [
+    {
+     "category": "slab",
+     "kind": "labour",
+     "trade": "CONCRETE_PLACER",
+     "new_count": 8
+    },
+    {
+     "category": "slab",
+     "kind": "labour",
+     "trade": "CONCRETE_FINISHER",
+     "new_count": 4
+    }
+   ]
+  }
+ ],
+ "allow_declared_pour_subdivision": true,
+ "not_assessed": [
+  "curing and strength release",
+  "formwork",
+  "reinforcement",
+  "availability of the larger crew",
+  "cost of the larger crew",
+  "site and engineering approval"
+ ]
+}

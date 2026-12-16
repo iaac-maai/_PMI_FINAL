@@ -1,0 +1,43 @@
+{
+ "schema": "pmi-observatory-delivery/1",
+ "build": "Research Edition R2",
+ "source": "OBSERVATORY_R2_TRANSFER.zip, SHA-256 66267c31a266f17f65cf9df4c7de4fae6831aee7a44e72a2c56bfd173780bdb6; data/research.js from Ahmed Belahcen, received 14 December 2026 18:26, SHA-256 b4c40705426fefe5b76b035cd44ab454ce08aa76576835c1068802d86908298e",
+ "clearance": "Internal processing and integration only (N-1 conditions confirmed by Ahmed Belahcen, relayed by Nandini Sunil Rathod, 14 December 2026; owner-local checks C01 to C10 for research.js reported PASS, received and accepted by Nandini Sunil Rathod). Not cleared for jury display",
+ "files": [
+  {
+   "name": "index.html",
+   "bytes": 11859,
+   "sha256": "f9106fb61079f377b908914f21374d26c7c26dfb1315e5669a71da295527fc2f"
+  },
+  {
+   "name": "css/observatory.css",
+   "bytes": 12151,
+   "sha256": "be741a5c82a0dbcb081e8e48b75921cf5efb607ecde23771bd543120edea9eac"
+  },
+  {
+   "name": "js/app.js",
+   "bytes": 19571,
+   "sha256": "9d0aedf2b8d65d8ad4030dc2500ce7f2beabf0882c70dd65e279fc0ca6dbecb3"
+  },
+  {
+   "name": "js/mlp.js",
+   "bytes": 3392,
+   "sha256": "4ec9ea9f91565a905aaab6dbe7000d0a12bcd04c32fbcd27ea1d36d6c75ad8ee"
+  },
+  {
+   "name": "js/network3d.js",
+   "bytes": 14040,
+   "sha256": "07728388537ad071ea871a7d6f429832857f225b30fef3e7b11ec2ee6254cae8"
+  },
+  {
+   "name": "js/charts.js",
+   "bytes": 10135,
+   "sha256": "ba8fdcb2bbc4841027245bb9b4ea6187273793916efdc1f30a71eaecacdf94e4"
+  },
+  {
+   "name": "data/research.js",
+   "bytes": 30316,
+   "sha256": "b4c40705426fefe5b76b035cd44ab454ce08aa76576835c1068802d86908298e"
+  }
+ ]
+}

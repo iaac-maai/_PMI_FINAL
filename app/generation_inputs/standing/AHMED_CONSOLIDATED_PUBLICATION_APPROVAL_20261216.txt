@@ -1,0 +1,38 @@
+Hey Nandini and Chloe!
+
+I confirm my consolidated approval for the public GitHub publication of all my eligible project-owned contributions to PMI.
+
+This includes, to the extent that I own the contributions or have authority to authorize their publication:
+
+- Predictive Intelligence implementation code and eligible inference interfaces.
+- Scheduling Intelligence and Decision Intelligence components.
+- CPM, CP-SAT orchestration and recovery-strategy evaluation code.
+- Eligible cost-calculation and integration components.
+- My contributions to the C02-R2 application integration and technical architecture.
+- Eligible tests, synthetic demonstration fixtures and technical documentation.
+- My eligible Intelligence Observatory source code, visual components and documentation.
+- My contributions to the complete PMI frontend and backend.
+
+I authorize their integration into our official public IAAC repository:
+
+https://github.com/iaac-maai/_PMI_FINAL
+
+The following exclusions remain in place:
+
+- Protected Duration V1 trained weights, preprocessing artifacts, fitted parameters and restricted evaluation records.
+- Third-party datasets or materials without confirmed redistribution rights.
+- Cambridge research artifacts and numerical results without publication clearance.
+- Protected SYN-03 model artifacts or research fixtures not explicitly cleared for redistribution.
+- Credentials, private configuration files and internal authorization or incident records.
+- Any third-party licensed material or asset that we do not have permission to redistribute.
+
+These exclusions do not prevent publication of eligible source code, interfaces, documentation and reproducible synthetic demonstrations.
+
+This is my consolidated publication authorization for my eligible contributions. It supersedes the need for repeated component-by-component requests within this defined scope.
+
+I agree that we should now focus on preparing a functional, reproducible public repository while preserving the necessary research and rights boundaries.
+
+I also support Nandini handling the final GitHub integration and submission, with Chloe coordinating scientific and publication review.
+
+Ahmed Belahcen
+16 December 2026

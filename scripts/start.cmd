@@ -1,5 +1,5 @@
 @echo off
-rem Starts PMI on http://127.0.0.1:9303/ . Public edition: see docs\03_OPERABLE_PROTOTYPE\PUBLIC_EDITION.md
+rem Starts PMI on http://127.0.0.1:9303/ . See docs\03_OPERABLE_PROTOTYPE\PUBLIC_EDITION.md
 setlocal
 set "ROOT=%~dp0.."
 set "APP=%ROOT%\app"
@@ -20,7 +20,17 @@ set "PMI_REGISTRY_PATH=%APP%\registry\registry_production.json"
 set "PMI_R05_RESULT_PATH=%RT%\r05_result_not_provided.json"
 set "PMI_COMPARE_PYTHON=%PY%"
 set "PMI_GRAPH_PYTHON=%PY%"
+set "PMI_II_PYTHON=%PY%"
 set "PMI_ENV_PYTHON=%RT%\NOT_CONFIGURED\python.exe"
 set "PMI_REFERENCE_ALLOW_SYNTHETIC_REGISTRY=1"
-set "PMI_SCHEDULING_ENABLED=0"
+set "PMI_SOLVER_TIME_LIMIT=180"
+set "PMI_SCHEDULING_ENABLED=1"
+set "PMI_SCHEDULING_PYTHON=%ROOT%\.venv-sched\Scripts\python.exe"
+set "PMI_ORCHESTRATION_DIR=%APP%\orchestration"
+set "PMI_ENGINES_DIR=%ROOT%\pmi_core"
+set "PMI_GENERATION_INPUTS_DIR=%APP%\generation_inputs"
+set "PMI_IFC4_ENGINE_DIR=%APP%\ifc4_workers\engine_mirror\outputs\pmi_integrated_development_20261202\ifc"
+set "PMI_IFC4_MESH_RUNNER=%APP%\ifc4_workers\run_native_single_mesh.py"
+set "PMI_IFC4_MESH_RUNNER_SHA256=c3782e1eafb4381dc5d2dcfef0cc3ff80cdad447717ee1aa6b58fc1995ed2109"
+set "PMI_SYNTHETIC_DEMO_DIR=%APP%\predictive_v3"
 node "%APP%\backend\server.js"

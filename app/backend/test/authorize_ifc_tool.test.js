@@ -2,7 +2,7 @@
 // RC14 F01: the offline tool AUTHORIZE_IFC.cmd (authorize_ifc.py) reads, hashes and checks an IFC file only after the person typed a full name,
 // a reason and YES. Unconfirmed or cancelled runs read nothing and list nothing. Synthetic files in a temporary folder; the real list is not touched.
 const test = require("node:test"), assert = require("node:assert/strict"), fs = require("node:fs"), os = require("node:os"), path = require("node:path"), { spawnSync } = require("node:child_process");
-const TOOL = path.join(__dirname, "..", "..", "..", "..", "authorize_ifc.py"), PY = process.env.PMI_COMPARE_PYTHON || "";
+const TOOL = path.join(__dirname, "..", "..", "authorize_ifc.py"), PY = process.env.PMI_COMPARE_PYTHON || "";
 const skip = !PY || !fs.existsSync(PY) || !fs.existsSync(TOOL) ? "python or authorize_ifc.py not available" : false;
 const IFC = "ISO-10303-21;\nHEADER;\nFILE_SCHEMA(('IFC4'));\nENDSEC;\nDATA;\n#1=IFCPROJECT('0STO4akPrJMfr9CvOv6O2I',$,$,$,$,$,$,$,$);\nENDSEC;\nEND-ISO-10303-21;\n";
 // Runs main() with the given answers. Every read of the file's bytes or text is counted.

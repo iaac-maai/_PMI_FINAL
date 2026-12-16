@@ -1,0 +1,39 @@
+{
+ "schema": "pmi-generation-authorization/1",
+ "basis": "CONSOLIDATED_PUBLICATION_APPROVALS_20261216",
+ "recorded": "2026-12-16",
+ "record": "release/PUBLICATION_APPROVALS_20261216.md",
+ "original_messages_on_file": true,
+ "scope": "CONCRETE_ONLY",
+ "actions": [
+  "generate",
+  "select"
+ ],
+ "grants": [
+  {
+   "contributor": "Chloe Hraibeh",
+   "covers": "engines and concrete-only computations for the Multistorey comparisons",
+   "message": "CHLOE_CONSOLIDATED_PUBLICATION_APPROVAL_20261216.txt",
+   "message_sha256": "7720c2b77bb54c42948253c1f8f44a83e8df22fc6082add8b3dd06b6db462cad"
+  },
+  {
+   "contributor": "Ahmed Belahcen",
+   "covers": "orchestration, builder, duration, crew and hypothetical cost declarations, Information Intelligence R1",
+   "message": "AHMED_CONSOLIDATED_PUBLICATION_APPROVAL_20261216.txt",
+   "message_sha256": "cb59ae6dba2e5789288963136a62d2235c27e6d8b0cb37364ca06273096b3a4d"
+  },
+  {
+   "contributor": "Nandini Sunil Rathod",
+   "covers": "application integration",
+   "message": "NANDINI_CONSOLIDATED_PUBLICATION_APPROVAL_20261216.txt",
+   "message_sha256": "1c1c2497bbc1c9bbd67647767ca3977e2b72d89ea23c2b736f6590a31d70c458"
+  }
+ ],
+ "project_id": "MULTISTOREY-IFC4-LIVE",
+ "comparisons": [
+  "CMP-44da0d0ce643b3d6908f8ca17b75d0f0",
+  "CMP-882d41b3a467d1d903a21527e32d499d"
+ ],
+ "environment": "isolated-test",
+ "approval_status": "NOT_APPROVED"
+}

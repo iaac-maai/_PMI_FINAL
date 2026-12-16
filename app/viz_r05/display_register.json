@@ -1,0 +1,19 @@
+{
+  "schema": "pmi-viz-display-register/1",
+  "scope": "controlled_synthetic_invented_project; visualization_only; not engineering computation; not public distribution",
+  "a3_binding": "ACCEPTED",
+  "a3_basis": "Claude 5 independent A3 verdict (code and test level, PASS) for js/viewer.js 202f431fab7b8b8c1377a9cb8365b1e8b8e5e47b666c045693bed4f243eef2fa (includes the HTTP 409 branch: a 409 whose body is not display_permitted shows the held message). Test: test_viewer_binding.js c5eb1a1c73720e8887c25d74256b601d7073c7fd3a1528f0681b48777b5715d8, 27 passed, 0 failed. Backend for this route: server.js 539a8ab9ce0520c0a89a5606776e0fdb13e8e5821be0bc347d4780aee90cd712 (authorization correction, Claude 5 verified). Supersedes the PASS for 83d4b1e43bbd186d04267c8cd1b643f398c7c83ecd45e395f99239065fcc95d6. Scope excludes live browser checks (Claude 7).",
+  "parent_link_ruling": "ACCEPTED",
+  "parent_link_basis": "Lead decision: side-by-side inspection of the two pinned IFC files accepted; declared lineage from the stored parent link NOT ACCEPTED; no derivation relationship asserted.",
+  "audience": "IAAC academic jury, 14 December 2026, under the lead's written grant (PROJECT LEAD, R05 JURY VISUALIZATION)",
+  "final_register_accepted": true,
+  "display_permitted": false,
+  "note": "display_permitted is computed by the route: true only if final_register_accepted, a3_binding, parent_link_ruling, audience_grant_ref, bound_viewer_sha256 and a3_verified_viewer_sha256 all validate against the served viewer and all identities match. The route reports established authorization; it does not grant it.",
+  "bound_viewer_sha256": "202f431fab7b8b8c1377a9cb8365b1e8b8e5e47b666c045693bed4f243eef2fa",
+  "audience_grant_ref": "PMI — LEAD GRANT FOR R05 JURY VISUALIZATION (lead directive 2026-12-13): IAAC academic jury, 14 Dec 2026; visualization-only; no public distribution, GitHub publication, engineering computation or qualified result display",
+  "final_register_ref": "45_AGENT_COORDINATION_20261212\\R05_VIZ_DISPLAY_FINAL_A5_RECORD_DRAFT_CLAUDE11_20261213.md (pending lead acceptance)",
+  "a3_verified_viewer_sha256": "202f431fab7b8b8c1377a9cb8365b1e8b8e5e47b666c045693bed4f243eef2fa",
+  "authorization_class": "PRODUCTION_ACCEPTED",
+  "environment": "production",
+  "production_release_id": "R05-VIZ-A5-2026-12-13"
+}

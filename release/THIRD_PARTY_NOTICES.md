@@ -31,5 +31,10 @@ Python (installed by the user from the lockfile, not redistributed here): licenc
 | python-dateutil | 4.0.0 | BSD-3-Clause | https://github.com/dateutil/dateutil |
 | typing_extensions | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
 | tzdata | 2026.6 | Apache-2.0 | https://github.com/python/tzdata |
+| OR-Tools (scheduling environment) | 9.15.6755 | Apache-2.0 | https://developers.google.com/optimization |
+| pandas (scheduling environment) | 3.1.2 | BSD-3-Clause | https://pandas.pydata.org |
+| protobuf (scheduling environment) | 6.33.6 | BSD-3-Clause | https://github.com/protocolbuffers/protobuf |
+| absl-py (scheduling environment) | 2.5.1 | Apache-2.0 | https://github.com/abseil/abseil-py |
+| immutabledict (scheduling environment) | 4.3.1 | MIT | https://github.com/corenting/immutabledict |
 
-Node.js is required but not redistributed (no npm packages). OR-Tools and the scheduling engines are **not** part of the public edition. Not included and not redistributed: BCCA and BEDEC/ITeC reference data, trained model parameters, the Cambridge dataset and results, MALAGA files. Cambridge-derived panels, if later published, carry: "Data: Brilakis, I., Fitzsimmons, J. and Lu, R. (2020), University of Cambridge, https://doi.org/10.17863/CAM.53890, CC BY 4.0. Results derived by the PMI team."
+Node.js is required but not redistributed (no npm packages). The scheduling engines are included (project-owned). Not included and not redistributed: BCCA and BEDEC/ITeC reference data, trained model parameters, the Cambridge dataset and results, MALAGA files. Cambridge-derived panels, if later published, carry: "Data: Brilakis, I., Fitzsimmons, J. and Lu, R. (2020), University of Cambridge, https://doi.org/10.17863/CAM.53890, CC BY 4.0. Results derived by the PMI team."
