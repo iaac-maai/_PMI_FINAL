@@ -4,3 +4,16 @@
 *.jpg binary
 *.jpeg binary
 *.pdf binary
+
+# Pinned, hash-checked files must keep their exact bytes (no line-ending conversion).
+pmi_core/** -text
+app/orchestration/** -text
+app/backend/vendor/ii_r1/** -text
+app/generation_inputs/** -text
+app/ifc4_workers/** -text
+app/inference/** -text
+app/predictive_v3/** -text
+app/observatory_delivery/** -text
+examples/multistorey/ifc/** -text
+app/viz_r05/** -text
+app/frontend/fixtures/** -text

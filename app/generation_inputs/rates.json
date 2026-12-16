@@ -1,0 +1,124 @@
+{
+ "extract_id": "HYP-CQD-20261214",
+ "provenance": "researcher-declared HYPOTHETICAL assumptions",
+ "catalogue": "none (NOT BEDEC, NOT BCCA)",
+ "approval_status": "NOT QUALIFIED, NOT APPROVED",
+ "processing_permission": "internal research demonstration (Ahmed-authored)",
+ "applicability": {
+  "projects": [
+   "MULTISTOREY-IFC4-LIVE"
+  ],
+  "restriction": "hypothetical demonstration only"
+ },
+ "records": [
+  {
+   "code": "HYP-CQD-FOOTING-01",
+   "description": "place and compact footing concrete (HYPOTHETICAL)",
+   "category": "footing",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 159.45,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 0.8
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.15
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  },
+  {
+   "code": "HYP-CQD-COLUMN-01",
+   "description": "place and compact column concrete (HYPOTHETICAL)",
+   "category": "column",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 228.1,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 2.4
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.3
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  },
+  {
+   "code": "HYP-CQD-WALL-01",
+   "description": "place and compact wall concrete (HYPOTHETICAL)",
+   "category": "wall",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 196.15,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 1.6
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.25
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  },
+  {
+   "code": "HYP-CQD-BEAM-01",
+   "description": "place and compact beam concrete (HYPOTHETICAL)",
+   "category": "beam",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 214.5,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 2.0
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.3
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  },
+  {
+   "code": "HYP-CQD-SLAB-01",
+   "description": "place, compact and finish slab concrete (HYPOTHETICAL)",
+   "category": "slab",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 178.0,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 0.9,
+    "CONCRETE_FINISHER": 0.5
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.12
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  },
+  {
+   "code": "HYP-CQD-STAIR_FLIGHT-01",
+   "description": "place and compact stair-flight concrete (HYPOTHETICAL)",
+   "category": "stair_flight",
+   "grade": "C30/37",
+   "unit": "m3",
+   "price_date": "HYPOTHETICAL",
+   "unit_cost": 246.45,
+   "currency": "EUR",
+   "cost_basis": "researcher-declared hypothetical composite: labour+equipment+material, counted once",
+   "labour_h_per_unit": {
+    "CONCRETE_PLACER": 2.8
+   },
+   "equipment_h_per_unit": {
+    "CONCRETE_PUMP": 0.35
+   },
+   "scope_note": "HYPOTHETICAL; not BEDEC/BCCA/quotation; excludes reinforcement, formwork, carbon"
+  }
+ ]
+}

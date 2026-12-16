@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PMI Intelligence Observatory · Research Edition R2</title>
+<link rel="stylesheet" href="css/observatory.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 360 290" aria-hidden="true">
+      <path d="M350 5 H35 Q5 5 5 35 V255 Q5 285 35 285 H350" fill="none" stroke="#447EB9" stroke-width="11"/>
+      <rect x="55" y="46" width="118" height="32" rx="16" fill="#00A8AA"/>
+      <rect x="94" y="98" width="145" height="32" rx="16" fill="#447EB9"/>
+      <rect x="153" y="150" width="142" height="32" rx="16" fill="#FF705B"/>
+      <rect x="196" y="202" width="99" height="32" rx="16" fill="#EBAE38"/>
+      <path d="M260 25 V260" stroke="#D64545" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <p class="eyebrow">PMI Intelligence Observatory</p>
+      <h1>Research Edition R2 <span class="tag">Sanitized clean-room build</span></h1>
+    </div>
+  </div>
+  <nav aria-label="Research panels">
+    <a href="#network">3D network</a><a href="#inference">Live inference</a><a href="#cambridge">Cambridge GraphSAGE</a>
+    <a href="#folds">Folds</a><a href="#uncertainty">Uncertainty</a><a href="#compute">Computation</a>
+    <a href="#mlp-experiments">MLP experiments</a><a href="#method">Method &amp; limits</a><a href="#provenance">Provenance</a>
+  </nav>
+</header>
+
+<div class="boundary-banner" role="note">
+  <strong>Clean-room R2.</strong> Inference uses synthetic inputs only. No held-out data and no historical held-out predictions are included.
+  ProjDura is shown in native recorded units; its physical unit is <strong>unverified</strong>. Independent acceptance is pending (Codex).
+</div>
+
+<main id="main">
+<!-- 3D NETWORK -->
+<section id="network" class="panel">
+  <div class="panel-head">
+    <h2>Duration V1 network in 3D</h2>
+    <p class="lede" id="dv1-summary"></p>
+  </div>
+  <div class="net-layout">
+    <div class="net3d-stage" id="net-stage">
+      <div class="net-toolbar" role="toolbar" aria-label="3D view controls">
+        <button type="button" id="btn-play" data-test="play">▶ Animate forward pass</button>
+        <button type="button" id="btn-pause" data-test="pause">❚❚ Pause</button>
+        <button type="button" id="btn-zoom-in" aria-label="Zoom in">＋</button>
+        <button type="button" id="btn-zoom-out" aria-label="Zoom out">－</button>
+        <button type="button" id="btn-pan-left" aria-label="Pan left">◀</button>
+        <button type="button" id="btn-pan-right" aria-label="Pan right">▶</button>
+        <button type="button" id="btn-reset">Reset view</button>
+        <button type="button" id="btn-fullscreen">⛶ Fullscreen</button>
+        <label class="inline"><input type="checkbox" id="chk-labels" checked> Labels</label>
+      </div>
+      <div class="net3d-canvas-wrap" id="net-canvas"></div>
+      <p class="net-hint">Drag to rotate · Shift-drag or right-drag to pan · wheel to zoom · click a neuron · keys: arrows, +/−, F, Space</p>
+    </div>
+    <aside class="net-side">
+      <fieldset class="filters">
+        <legend>Weight filter</legend>
+        <label for="rng-threshold">Minimum |weight|: <output id="out-threshold">0.00</output></label>
+        <input type="range" id="rng-threshold" min="0" max="1" step="0.01" value="0">
+        <label for="sel-sign">Sign</label>
+        <select id="sel-sign"><option value="all">All weights</option><option value="pos">Positive only (blue)</option><option value="neg">Negative only (red)</option></select>
+        <label for="sel-layer">Layer isolation</label>
+        <select id="sel-layer"><option value="all">All connections</option><option value="0">Input → Hidden 1</option><option value="1">Hidden 1 → Hidden 2</option><option value="2">Hidden 2 → Output</option></select>
+        <p class="small" id="edge-count"></p>
+      </fieldset>
+      <div class="legend-key">
+        <span><i class="sw sw-blue"></i>Positive weight / activation</span>
+        <span><i class="sw sw-red"></i>Negative weight / input below fit mean</span>
+        <span><i class="sw sw-off"></i>ReLU inactive (bar marker)</span>
+      </div>
+      <div class="inspector" id="inspector" aria-live="polite">
+        <h3>Neuron inspector</h3>
+        <p class="small">Select a neuron in the 3D view.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- LIVE INFERENCE -->
+<section id="inference" class="panel">
+  <div class="panel-head">
+    <h2>Live forward-pass inference</h2>
+    <p class="lede">Every edit runs the authorized network in your browser. The 3D view shows the resulting activations. Inputs are <strong>synthetic</strong>.</p>
+  </div>
+  <div class="inf-layout">
+    <form id="inf-form" class="inf-form" autocomplete="off">
+      <label for="sel-example">Synthetic example</label>
+      <select id="sel-example"></select>
+      <p class="small" id="example-derivation"></p>
+      <div id="inf-fields" class="inf-fields"></div>
+    </form>
+    <div class="inf-result">
+      <div id="inf-estimate" class="estimate" aria-live="polite"></div>
+      <div id="inf-ood"></div>
+      <details open><summary>Standardized inputs z and hidden activations</summary><div id="inf-trace"></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CAMBRIDGE -->
+<section id="cambridge" class="panel">
+  <div class="panel-head">
+    <h2>Cambridge GraphSAGE: retrospective development comparison</h2>
+    <div class="callout callout-key" id="cam-headline"></div>
+  </div>
+  <div class="tiles" id="cam-tiles"></div>
+  <p class="small" id="cam-source"></p>
+  <h3>Architecture</h3>
+  <ol class="arch" id="cam-arch"></ol>
+  <h3>Matched controls</h3>
+  <ul class="controls-list" id="cam-controls"></ul>
+  <figure class="chart-fig" id="fig-models">
+    <figcaption>
+      <span class="fig-title">Model performance across 70 blocks</span>
+      <span class="fig-controls">
+        <select id="sel-model-metric" aria-label="Error metric">
+          <option value="equal_block_mae">Equal-block MAE (primary)</option>
+          <option value="mean_fold_activity_mae">Mean fold activity MAE</option>
+          <option value="mean_fold_activity_rmse">Mean fold activity RMSE</option>
+        </select>
+        <select id="sel-model-sort" aria-label="Sort"><option value="fixed">Fixed order</option><option value="asc">Sort: lowest error first</option></select>
+        <button type="button" class="view-toggle" data-target="fig-models">Table view</button>
+      </span>
+    </figcaption>
+    <div class="chart" id="chart-models"></div><div class="table-view" hidden></div>
+    <p class="fig-note" id="note-models"></p>
+  </figure>
+</section>
+
+<section id="folds" class="panel">
+  <div class="panel-head"><h2>Fold-level aggregate results</h2>
+  <p class="lede">Seed-averaged metrics per outer fold. Folds are strongly imbalanced: 67 of 70 blocks are in folds 3 and 4.</p></div>
+  <figure class="chart-fig" id="fig-folds">
+    <figcaption>
+      <span class="fig-title">Error by fold and arm</span>
+      <span class="fig-controls">
+        <select id="sel-fold-metric" aria-label="Fold metric">
+          <option value="block_mae">Block MAE</option><option value="activity_mae">Activity MAE</option><option value="activity_rmse">Activity RMSE</option>
+        </select>
+        <button type="button" class="view-toggle" data-target="fig-folds">Table view</button>
+      </span>
+    </figcaption>
+    <div class="legend" id="legend-folds"></div>
+    <div class="chart" id="chart-folds"></div><div class="table-view" hidden></div>
+  </figure>
+  <h3>Fold roster</h3>
+  <div id="fold-roster"></div>
+</section>
+
+<section id="uncertainty" class="panel">
+  <div class="panel-head"><h2>Paired contrasts and 95% confidence intervals</h2>
+  <p class="lede" id="ci-method"></p></div>
+  <figure class="chart-fig" id="fig-ci">
+    <figcaption><span class="fig-title">GraphSAGE minus control, equal-block MAE</span>
+      <span class="fig-controls"><button type="button" class="view-toggle" data-target="fig-ci">Table view</button></span></figcaption>
+    <div class="chart" id="chart-ci"></div><div class="table-view" hidden></div>
+    <p class="fig-note">Circle = interval entirely on one side of zero. Square = interval spans zero.</p>
+  </figure>
+  <div class="callout" id="ci-criterion"></div>
+  <p class="small" id="ci-scope"></p>
+</section>
+
+<section id="compute" class="panel">
+  <div class="panel-head"><h2>Recorded computational performance</h2><p class="lede" id="compute-hw"></p></div>
+  <div class="tiles" id="compute-tiles"></div>
+  <figure class="chart-fig" id="fig-compute">
+    <figcaption><span class="fig-title">Per-run measurements (5 folds × 3 seeds per arm)</span>
+      <span class="fig-controls">
+        <select id="sel-compute-metric" aria-label="Compute metric"><option value="seconds">Seconds</option><option value="epochs">Epochs</option><option value="peak_cuda_bytes">Peak reserved CUDA (MiB)</option></select>
+        <select id="sel-compute-fold" aria-label="Fold drilldown"><option value="all">All folds</option><option value="0">Fold 0</option><option value="1">Fold 1</option><option value="2">Fold 2</option><option value="3">Fold 3</option><option value="4">Fold 4</option></select>
+        <button type="button" class="view-toggle" data-target="fig-compute">Table view</button>
+      </span></figcaption>
+    <div class="chart" id="chart-compute"></div><div class="table-view" hidden></div>
+  </figure>
+  <ul class="notes" id="compute-notes"></ul>
+</section>
+
+<section id="mlp-experiments" class="panel">
+  <div class="panel-head"><h2>MLP architecture experiments: incomplete</h2></div>
+  <div class="callout callout-warn" role="alert" id="mlp-banner"></div>
+  <div id="mlp-attempts" class="attempts"></div>
+  <h3>Experimental arms (unranked, listed in protocol order)</h3>
+  <ul id="mlp-arms" class="arms"></ul>
+  <p id="mlp-method"></p>
+  <p class="callout" id="mlp-recovery"></p>
+</section>
+
+<section id="method" class="panel">
+  <div class="panel-head"><h2>Methodology and limitations</h2></div>
+  <div class="two-col">
+    <div><h3>Cambridge training protocol</h3><p id="cam-training"></p><h3>Metric definitions</h3><dl id="cam-metrics"></dl></div>
+    <div><h3>Limitations</h3><ul id="cam-limits"></ul><h3>Duration V1 target</h3><p id="dv1-target"></p></div>
+  </div>
+</section>
+
+<section id="provenance" class="panel">
+  <div class="panel-head"><h2>Provenance and access boundary</h2></div>
+  <p id="prov-release"></p>
+  <h3>Excluded from R2</h3><ul id="prov-excluded"></ul>
+  <h3>Model artifact fingerprints</h3><div id="prov-model"></div>
+  <p class="small">Evidence documents: <a href="evidence/CAMBRIDGE_RESULTS_REPORT.md">Cambridge results report</a> · <a href="evidence/MLP_INCIDENT_INVESTIGATION.md">MLP incident investigation</a> · <a href="evidence/MLP_CONTROLLED_RECOVERY_PLAN.md">MLP controlled recovery plan</a>. Links inside these archived documents that point to upstream paths are not part of R2.</p>
+</section>
+</main>
+<footer class="site-footer">PMI Intelligence Observatory · Research Edition R2 · offline, self-contained, no network access</footer>
+
+<script src="data/model.js"></script>
+<script src="data/ood_policy.js"></script>
+<script src="data/examples.js"></script>
+<script src="data/research.js"></script>
+<script src="js/mlp.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/network3d.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

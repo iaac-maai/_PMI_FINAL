@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMI. &#8212; Building connections.</title>
+<link rel="icon" type="image/svg+xml" href="assets/pmi-logo.svg">
+<link rel="stylesheet" href="css/landing.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/spatial.css">
+<link rel="stylesheet" href="css/global.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three-0.170.0/three.module.js" } }</script>
+</head>
+<body>
+<div id="landing-screen" data-tone="light">
+<div id="landing-bg" aria-hidden="true"></div>
+<div class="intro-scroll" id="landing">
+<section class="shell landing">
+  <header>
+    <a class="brand" href="#landing" aria-label="PMI home"><img class="pmi-logo" src="assets/pmi-logo.svg" alt="PMI" width="1092" height="371"></a>
+    <nav aria-label="Main navigation">
+      <a href="#explore">Platform</a><a href="#about">About PMI</a><a class="enter" href="#spatial">Enter workspace &#8599;</a>
+    </nav>
+  </header>
+  <div class="skip-row"><button class="skip" id="skip">Skip introduction &#8595;</button></div>
+  <main class="hero">
+    <div class="hero-copy">
+      <h1 tabindex="-1">Building<br>connections<span class="dot">.</span></h1>
+      <p class="tagline">One model. Multiple dimensions.</p>
+    </div>
+    <div class="art"><svg id="drawing" viewBox="-70 -80 920 660" role="img" aria-labelledby="drawing-title">
+      <title id="drawing-title">Exploded architectural axonometric of a three-level structure around an open stair bay</title>
+    </svg></div>
+  </main>
+</section>
+<div class="intro-distance" aria-hidden="true"></div>
+</div>
+<section class="shell explore" id="explore" aria-labelledby="explore-title">
+  <div class="story">
+    <p class="kicker">What PMI does</p>
+    <h2 id="explore-title" tabindex="-1">One model.<br>Four ways to work with it<span class="dot">.</span></h2>
+    <p class="lead">PMI reads IFC building models, compares a baseline with a revision element by element, turns the quantities into a construction programme, and helps a project team compare ways to recover time and cost. Everything starts from the building.</p>
+  </div>
+  <div class="cap-grid">
+    <article class="cap-card"><svg class="cap-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg><h3>Explore</h3><p>Create or select a project, upload IFC models, then explore the building in 3D and compare a baseline with its revisions element by element.</p><p class="cap-links"><a href="#projects">Projects</a><a href="#spatial">Spatial View</a><a href="#model">Model Intelligence</a></p></article>
+    <article class="cap-card"><svg class="cap-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20V9m0 0 6-5 6 5m-12 0h12M10 20v-6h4v6"/></svg><h3>Analyze</h3><p>Turn quantities into activities, a programme and a Gantt chart, and see which elements are affected.</p><p class="cap-links"><a href="#construction">Construction Intelligence</a></p></article>
+    <article class="cap-card"><svg class="cap-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20V4m0 16h18"/><path d="m7 15 4-5 3 3 5-7"/></svg><h3>Simulate</h3><p>Estimate activity durations and try labour, method and quantity scenarios with a demonstration model. Research models sit alongside.</p><p class="cap-links"><a href="#predictive">Predictive Intelligence</a></p></article>
+    <article class="cap-card"><svg class="cap-ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg><h3>Decide</h3><p>Compare recovery strategies, review the recommendation, and keep objectives, decisions and responsibilities together.</p><p class="cap-links"><a href="#decision">Decision Intelligence</a><a href="#pm">Project Management</a><a href="#raci">Responsibilities (RACI)</a></p></article>
+  </div>
+  <div class="tech">
+    <h2>Built on BIM, scheduling and research<span class="dot">.</span></h2>
+    <ul class="tech-list">
+      <li><b>BIM</b><span>IFC4 and IFC2X3 models are read, authorized by the project team and compared by GlobalId, with geometry drawn in 3D.</span></li>
+      <li><b>Scheduling</b><span>Programmes are computed from IFC quantities with CPM and CP-SAT scheduling engines, using declared, hypothetical rates and crews.</span></li>
+      <li><b>Research</b><span>Trained research models and a duration-estimation demonstration are included. The demonstration is trained on generated data and is not validated against real construction performance.</span></li>
+    </ul>
+  </div>
+  <div class="cta">
+    <h2>Open the workspace<span class="dot">.</span></h2>
+    <p><a class="enter-big" href="#spatial">Enter workspace &#8599;</a></p>
+    <p class="fine">PMI is a research prototype that runs on one computer. Its results are not approved and are not a substitute for professional judgement.</p>
+  </div>
+  <footer><span>PMI / Platform</span><span><a href="#about">About PMI</a></span></footer>
+</section>
+</div>
+
+<div id="app-screen" hidden>
+<aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+  <a class="sb-logo" href="#landing" aria-label="PMI home"><img src="assets/pmi-logo.svg" alt="PMI" width="1092" height="371"></a>
+  <nav class="sb-nav" aria-label="Workspaces">
+    <div class="sb-group" data-sb-group="explore"><button type="button" class="sb-head" aria-expanded="true" aria-controls="sb-explore"><span>Explore</span><svg class="chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul id="sb-explore"><li><a href="#projects" data-nav="projects"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5a1.5 1.5 0 0 1 1.5-1.5h4l2 2.2h8a1.5 1.5 0 0 1 1.5 1.5v8.8a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5z"/></svg><span>Projects</span></a></li><li><a href="#spatial" data-nav="spatial"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg><span>Spatial View</span></a></li><li><a href="#model" data-nav="model"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></svg><span>Model Intelligence</span></a></li></ul></div>
+    <div class="sb-group" data-sb-group="analyze"><button type="button" class="sb-head" aria-expanded="true" aria-controls="sb-analyze"><span>Analyze</span><svg class="chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul id="sb-analyze"><li><a href="#construction" data-nav="construction"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 20V9m0 0 6-5 6 5m-12 0h12M10 20v-6h4v6"/></svg><span>Construction Intelligence</span></a></li></ul></div>
+    <div class="sb-group" data-sb-group="simulate"><button type="button" class="sb-head" aria-expanded="true" aria-controls="sb-simulate"><span>Simulate</span><svg class="chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul id="sb-simulate"><li><a href="#predictive" data-nav="predictive"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20V4m0 16h18"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Predictive Intelligence</span></a></li></ul></div>
+    <div class="sb-group" data-sb-group="decide"><button type="button" class="sb-head" aria-expanded="true" aria-controls="sb-decide"><span>Decide</span><svg class="chev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul id="sb-decide"><li><a href="#decision" data-nav="decision"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg><span>Decision Intelligence</span></a></li><li><a href="#pm" data-nav="pm"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg><span>Project Management</span></a></li><li><a href="#raci" data-nav="raci"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.2 3.2 0 0 1 0 6M18 14.8c1.8.8 3 2.4 3 5.2"/></svg><span>Responsibilities (RACI)</span></a></li></ul></div>
+  </nav>
+  <p class="sb-foot">Spatial Intelligence Workspace</p>
+</aside>
+<div class="sb-scrim" id="sb-scrim" hidden></div>
+<div class="app-main">
+<header class="topbar">
+  <button type="button" class="sb-burger" id="sb-burger" aria-label="Show or hide navigation" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="brand">
+    <a class="wordmark" href="#landing" aria-label="PMI home"><img class="pmi-logo" src="assets/pmi-logo.svg" alt="PMI" width="1092" height="371"></a>
+    <span class="brand-sub">Project Management Intelligence</span>
+  </div>
+  <div class="topbar-right">
+    <div class="project-slot" id="project-slot"></div>
+    <button type="button" class="link-btn" data-goto="projects">Your projects</button>
+    <button type="button" class="link-btn" data-goto="about">About PMI</button>
+    <div class="role-switch" title="Shows the sections for one role. It does not control access.">
+      <label for="role">View as</label>
+      <select id="role">
+        <option value="pm">Project Manager</option>
+        <option value="architect">Architect</option>
+        <option value="engineer">Engineer</option>
+        <option value="contractor">Contractor</option>
+        <option value="client">Client</option>
+      </select>
+    </div>
+    <a class="back" href="#landing">&#8592; Landing</a>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Workspaces">
+  <button role="tab" data-tab="spatial">Spatial View</button>
+  <button role="tab" data-tab="overview">Overview</button>
+  <button role="tab" data-tab="model">Model Intelligence</button>
+  <button role="tab" data-tab="construction">Construction Intelligence</button>
+  <button role="tab" data-tab="predictive">Predictive Intelligence</button>
+  <button role="tab" data-tab="decision">Decision Intelligence</button>
+  <button role="tab" data-tab="pm">Project Management</button>
+  <button role="tab" data-tab="raci">Responsibilities (RACI)</button>
+</nav>
+
+<div class="source-banner" id="source-banner" role="note"></div>
+
+<main id="workspace" tabindex="-1"></main>
+
+<footer class="footer">
+  <span id="storage-note"></span>
+  <details><summary>About these results</summary>
+    PMI is a research prototype that runs on one computer. Programmes, costs and strategies are computed from IFC quantities and declared, hypothetical rates and crews. They are not approved and not an offer.
+    A missing value is never shown as zero. "View as" changes what is shown. It does not control access.
+    <div id="mode-switch"></div>
+  </details>
+  <button type="button" class="link-btn" data-goto="about">About PMI and the team</button>
+</footer>
+</div>
+</div>
+
+<script src="js/validate.js"></script>
+<script src="js/adapters.js"></script>
+<script src="js/render.js"></script>
+<script src="js/operations.js"></script>
+<script src="js/sequence.js"></script>
+<script src="js/graphsage_data.js"></script>
+<script src="js/graphsage_explorer.js"></script>
+<script src="js/insight.js"></script>
+<script src="js/intake.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/programmes.js"></script>
+<script src="js/about.js"></script>
+<script src="js/pv_charts.js"></script>
+<script src="js/cfi_panel.js"></script>
+<script src="js/predictive_modes.js"></script>
+<script src="js/graph_network.js"></script>
+<script src="js/spatial_nav.js"></script>
+<script src="js/global_ui.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/app.js"></script>
+<script type="module" src="js/viewer.js"></script>
+</body>
+</html>

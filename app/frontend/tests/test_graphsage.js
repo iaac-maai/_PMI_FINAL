@@ -1,0 +1,35 @@
+"use strict";
+// GraphSAGE explorer: the invented example, its neighbourhoods, the recorded figures and labels, and no server request. No model.
+const fs = require("node:fs"), path = require("node:path"), vm = require("node:vm");
+let n = 0; const check = (name, ok) => { if (!ok) throw Error("FAILED " + name); n++; };
+const js = f => fs.readFileSync(path.join(__dirname, "../js", f), "utf8"), box = { innerHTML: "", querySelector: () => null };
+const win = { fetch() { throw Error("request"); }, document: { addEventListener() {}, getElementById: () => box } };
+win.window = win; win.PMIRender = { esc: s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;") };
+vm.createContext(win); for (const f of ["graphsage_data.js", "graphsage_explorer.js"]) vm.runInContext(js(f), win);
+const G = win.PMIRender.graphsage, D = win.PMI_GRAPHSAGE_DATA, text = () => box.innerHTML.replace(/<[^>]*>/g, " ").replace(/\s+/g, " "), has = list => list.every(x => text().includes(x));
+const at = o => { for (const k in o) G.set(k, o[k]); const h = G.reach().hop; return [0, 1, 2].map(k => Object.keys(h).filter(x => h[x] === k).sort().join("")).join("|"); };
+check("hop 0 is the activity alone", at({ tab: "flow", node: "D", hop: 0, dir: "both", edges: "original" }) === "D||");
+check("hop 1, each direction", at({ hop: 1, dir: "forward" }) === "D|BC|" && at({ dir: "reverse" }) === "D|E|" && at({ dir: "both" }) === "D|BCE|");
+check("two layers reach two hops", at({ hop: 2 }) === "D|BCE|AFG" && at({ dir: "forward" }) === "D|BC|A" && at({ node: "A", dir: "reverse" }) === "A|BC|D");
+check("both directions mix on the second hop", at({ node: "B", dir: "both" }) === "B|AD|CE");
+check("empty links: nothing arrives", at({ edges: "empty" }) === "B||" && has(["uses only its own description"]));
+check("an isolated activity has no neighbour", at({ edges: "original", node: "I" }) === "I||");
+const E = G.example.edges, deg = (m, i) => Object.keys(G.example.nodes).map(x => E[m].filter(e => e[i] === x).length).join();
+check("shuffled links keep the counts and no original link", deg("original", 0) === deg("shuffled", 0) && deg("original", 1) === deg("shuffled", 1) && new Set(E.shuffled).size === 9 && !E.shuffled.some(e => E.original.includes(e) || e[0] === e[1]));
+G.set("node", "D"); G.set("hop", 1); check("equal shares of the mean", (text().match(/share 1\/2/g) || []).length === 2 && has(["share 1/1"]));
+check("example is labelled as invented", has(["Illustrative example, newly made.", "not Cambridge data, not your project and not the original Cambridge visualization", "not what the trained model learned or predicted"]));
+const before = JSON.stringify(G.state); for (const x of [["node", "Z"], ["hop", 3], ["run", 5], ["__proto__", "x"]]) G.set(x[0], x[1]); check("unknown choices are ignored", JSON.stringify(G.state) === before);
+G.set("tab", "model"); check("architecture", has(["45,761", "46,657", "Forward mean", "dropout 0.2", "LayerNorm", "log(1 + calendar days)", "link list is empty"]) && 8256 * 5 + 256 + 4225 === 45761);
+G.set("tab", "graph"); check("graph counts", has(["163", "305,681", "144,110", "494,853", "412,679"]));
+G.set("tab", "training"); check("settings and recorded runs", has(["0.003", "0.001", "150 epochs", "40 epochs", "nothing is trained here"]) && D.stage37.runs.length === 30 && D.stage37.runs.every(r => r.train.length === r.epochs && r.stop.length === r.epochs && r.best >= 1 && r.best <= r.epochs));
+G.set("tab", "results"); G.set("exp", "stage23e");
+check("Stage 2.3E", has(["99 held-out groups with 36,027 activities", "activity MAE", "49.31", "50.08", "No graph model was run"]) && !D.stage23e.models.some(m => /graph/.test(m.model)));
+G.set("exp", "stage37");
+check("Stage 3.7", has(["70 development blocks", "not held-out", "50.84", "47.01", "41.59", "44.38", "−2.79 [−4.21, −1.76]", "criterion was met"]));
+G.set("exp", "dec04");
+check("4 December controls", has(["50.84", "63.96", "44.55", "43.85", "+0.69 [−0.31, +1.64]", "criterion was not met", "Shuffled edges"]) && !/41\.56|43\.26|42\.23|45\.74/.test(text()));
+check("no ranking, no consistent advantage", has(["Do not rank one against another", "do not establish a consistent GraphSAGE advantage"]));
+G.set("tab", "limits"); check("limits and 17 sources", has(["not validated construction scheduling predictions", "cannot run here"]) && (text().match(/[0-9a-f]{64}/g) || []).length === 17);
+for (const tab of ["flow", "model", "graph", "training", "results", "limits"]) { G.set("tab", tab); check(tab + " clean, not for the jury", !/undefined|NaN|\[object|Infinity/.test(box.innerHTML) && has(["not cleared for jury display"])); }
+check("no server, storage or project access in the code", !/fetch|XMLHttpRequest|localStorage|PMIAdapters|projectIdentifier|import\(/.test(js("graphsage_explorer.js") + js("graphsage_data.js")));
+console.log(n + " passed, 0 failed");

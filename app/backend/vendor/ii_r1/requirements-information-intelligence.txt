@@ -1,0 +1,3 @@
+jsonschema>=4.19
+# optional test runner (tests also run with: python -m unittest)
+pytest>=7

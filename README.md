@@ -14,8 +14,7 @@ IAAC · Master in AI for Architecture and the Built Environment · MaAI01 Operab
   <img src="docs/images/pmi-research-positioning.webp" alt="PMI research positioning across four construction lifecycle stages, with Stage 02, Procurement and Off-Site Manufacturing, as the primary research focus" width="100%">
 </p>
 
-> **Repository restructuring is complete. Final application integration and clean-clone verification are in progress.**
-> This repository currently holds documentation, specifications and integration contracts. It contains no runnable application yet. See [Integration status](#21-integration-status).
+> **The integrated PMI application (final release candidate RC15 Global RC3) is included in [`app/`](app/) with its 29 pinned engines in [`pmi_core/`](pmi_core/), the scheduling orchestration (CPM, CP-SAT, recovery strategies), Information Intelligence R1, Construction Reference, Environmental and Decision Intelligence integration, synthetic demonstration models and the tests.** Install with `scripts/install` and launch with `scripts/start`. Trained research artifacts (Duration V1, SYN-03), licensed catalogue data (BCCA/BEDEC/ITeC), Cambridge results and MALAGA files are not published; their code interfaces and reproduction instructions are. See [PUBLIC_EDITION.md](docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md), [approvals](release/PUBLICATION_APPROVALS_20261216.md) and [Integration status](#21-integration-status).
 
 ## 2. Research context and lifecycle position
 PMI began in **Stage 02, Procurement and Off-Site Manufacturing**, with upstream design information and downstream site execution as connected contexts. It does not track suppliers or factory production. Operation and end-of-life are outside the current scope.
@@ -90,7 +89,7 @@ This is the intended architecture, not a claim that every connection executes li
 | Item | Status |
 |---|---|
 | Documentation, specifications, integration contracts | In this repository |
-| Integrated application, engines, tests | **Not yet included** |
+| Integrated application, 29 engines, scheduling, tests | **Included** (RC15 Global RC3 public edition) |
 | RC6 (imported computed programmes) | Reported independently accepted within eligible scope (team-reported; not re-verified here) |
 | RC7 (live IFC-to-Gantt) | Not accepted; integration in progress |
 | Operational machine learning | Not established |
@@ -115,12 +114,12 @@ Baseline: about 202.902 m³ concrete, 3,165 min aggregate working time, €37,64
 Historical duration research compared a small multilayer perceptron with Ridge regression and a mean baseline. Under the reported grouped evaluation, Ridge was ahead of the MLP on mean MAE and RMSE; this does not establish general superiority, and the data limitations prevent a defensible claim of generalisable live prediction. For these reasons the prototype uses explicit rules, CPM, CP-SAT and human decisions. No numerical tables are reproduced here; see [AI and non-AI methods](docs/02_TECHNICAL_DOCUMENTATION/AI_AND_NON_AI_METHODS.md).
 
 ## 14. Installation status
-**No installation or launch commands are given.** There is no delivered application in this repository to take them from. They will be added only after a verified application is integrated. See the [installation notes](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md).
+**Install:** `scripts\install.cmd` (Windows) or `scripts/install.sh` (creates `.venv` from `requirements.lock.txt` and `.venv-sched` from `requirements-scheduling.lock.txt`); **launch:** `scripts\start.cmd` or `scripts/start.sh`, then open http://127.0.0.1:9303/. Requires Node.js (no npm packages) and Python 3.12. Verify the engines with `scripts/verify_engines.sh` and the repository with `scripts/verify_manifest.sh`. Synthetic Multistorey IFC models are in `examples/multistorey/ifc/`. Details: [installation](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md), [public edition](docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md).
 
 ## 15. Testing and verification status
-- No tests are included and **none were run** for this repository build.
+- Public-edition tests (`scripts/test.sh`, exit code 0 on a clean clone): backend 387 tests, 370 pass, 0 fail, 17 skipped (the protected-artifact tests); frontend 24 of 24 scripts. Skipped tests need protected or restricted artifacts that are not published. Run by the release owner; independent verification of this exact build is pending.
 - Historical reports (for example 37 repository tests for Information Intelligence, 38 for Graph R2) belong to different scopes and must not be summed. See the [validation summary](release/VALIDATION_SUMMARY.md).
-- Clean-clone execution and independent verification of the integrated release are pending.
+- An independent review confirmed the eligible files are unchanged from the frozen release candidate; the public edition is a subset and carries its own manifest (`release/SHA256SUMS.txt`).
 - Claim levels are kept apart: developer-tested, independently verified, demonstrated, historical.
 
 ## 16. Known limitations
@@ -131,11 +130,12 @@ Synthetic, concrete-only scenarios; hypothetical durations and costs; no enginee
 README.md  AGENTS.md  CLAUDE.md  CONTRIBUTING.md  RIGHTS.md  CITATION.cff
 .claude/     reviewed Claude Code framework: subagents and pmi-* skills
 SPEC/        specifications, constitution, data contracts, acceptance criteria
-app/         integration point (empty): final frontend and backend
-pmi_core/    integration point (empty): computational engines
-scripts/     integration point (empty): install and launch scripts
-tests/       integration point (empty): tests
-examples/    Multistorey example documentation
+app/         PMI application, public edition: backend, frontend, engine, orchestration (scheduling), inference interfaces, registry, tests
+pmi_core/    the 29 pinned computational engines (byte-identical, hash-checked)
+scripts/     install, start and test scripts
+tests/       pointer to the tests that live beside the code in app/
+requirements.lock.txt   exact Python dependency lock
+examples/    synthetic Multistorey IFC models (V1-V3) and documentation
 docs/        academic deliverables, images, media status, integration requirements
 release/     release notes, validation, limitations, notices, integration status
 ```
@@ -166,10 +166,10 @@ Cite using [CITATION.cff](CITATION.cff). This is an academic research project; c
 | Component | Owner | Current status | Required evidence |
 |---|---|---|---|
 | Repository and academic documentation | Chloe | In progress | Final audit |
-| Integrated application | Nandini | Awaiting authoritative package | Clean-clone verification |
-| Intelligence Observatory | Ahmed | Awaiting authoritative package | Build, identity and rights |
+| Integrated application | Nandini | Included as public edition (RC15 Global RC3) with engines, scheduling, Information Intelligence R1 and tests; protected research artifacts excluded | Independent verification of this build |
+| Intelligence Observatory | Ahmed | Source included (`app/observatory_delivery/`) and six authorised visuals; research-results file not published | `data/research.js` clearance |
 | Project film | Ahmed | Raw recording available | Clean 16:9 export |
-| Public-release clearance | Team | Pending | Written confirmation |
+| Public-release clearance | Team | Consolidated written approvals of Chloe, Ahmed and Nandini recorded 16 Dec ([record](release/PUBLICATION_APPROVALS_20261216.md)) | None further, apart from the exclusions listed there |
 
 Details: [release/INTEGRATION_STATUS.md](release/INTEGRATION_STATUS.md).
 

@@ -1,0 +1,232 @@
+{
+  "STUB-COMPLETE": {
+    "assessment_id": "EIA-STUB-COMPLETE-0001",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    },
+    "material_contributions": [
+      {
+        "material_id": "T-STUB",
+        "applicability_status": "ESTABLISHED"
+      }
+    ]
+  },
+  "STUB-PARTIAL": {
+    "assessment_id": "EIA-STUB-PARTIAL-0001",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "PARTIAL",
+    "comparison": {
+      "status": "NOT_COMPARABLE",
+      "reasons": [
+        "revised quantity null"
+      ],
+      "delta_kgco2e": null,
+      "percentage_change": null,
+      "percentage_status": "NOT_AVAILABLE"
+    }
+  },
+  "STUB-CONTRADICTORY": {
+    "assessment_id": "EIA-STUB-CONTRADICTORY-0001",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "PARTIAL",
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-MISSING-INFO": {
+    "assessment_id": "EIA-STUB-MISSING-0001",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "missing_information": [
+      {
+        "code": "TEST"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": null,
+      "percentage_change": null,
+      "percentage_status": "NOT_AVAILABLE"
+    }
+  },
+  "STUB-APPLICABILITY-UNRESOLVED": {
+    "assessment_id": "EIA-STUB-APPL-0001",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "MISSING_INFORMATION"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 1,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPLICABILITY-ESTABLISHED": {
+    "assessment_id": "EIA-STUB-APPL-0002",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "ESTABLISHED"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 1,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPL-INCOMPATIBLE": {
+    "assessment_id": "EIA-STUB-APPL-INC",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "KNOWN_INCOMPATIBLE"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPL-CONFLICTING": {
+    "assessment_id": "EIA-STUB-APPL-CON",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "CONFLICTING"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPL-ABSENT": {
+    "assessment_id": "EIA-STUB-APPL-ABS",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPL-NOT-REQUIRED": {
+    "assessment_id": "EIA-STUB-APPL-NR",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "NOT_REQUIRED"
+      }
+    ],
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-APPL-INVALID-VALUE": {
+    "assessment_id": "EIA-STUB-APPL-INV",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "PARTIAL",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "MAYBE"
+      }
+    ],
+    "comparison": {
+      "status": "NOT_COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": null,
+      "percentage_change": null,
+      "percentage_status": "NOT_AVAILABLE"
+    }
+  },
+  "STUB-PARTIAL-APPL-MISSING": {
+    "assessment_id": "EIA-STUB-PARTIAL-APPL",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "PARTIAL",
+    "material_contributions": [
+      {
+        "material_id": "T",
+        "applicability_status": "MISSING_INFORMATION"
+      }
+    ],
+    "comparison": {
+      "status": "NOT_COMPARABLE",
+      "reasons": [
+        "revised quantity null"
+      ],
+      "delta_kgco2e": null,
+      "percentage_change": null,
+      "percentage_status": "NOT_AVAILABLE"
+    }
+  },
+  "STUB-COMPLETE-NO-LIST": {
+    "assessment_id": "EIA-STUB-NOLIST",
+    "module_version": "STUB-0.0.0",
+    "assessment_status": "COMPLETE_FOR_DECLARED_SCOPE",
+    "comparison": {
+      "status": "COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": 100,
+      "percentage_change": 1.0,
+      "percentage_status": "VALID"
+    }
+  },
+  "STUB-DATASET-ERROR": {
+    "assessment_id": "EIA-STUB-DSERR",
+    "module_version": "STUB",
+    "assessment_status": "PARTIAL",
+    "comparison": {
+      "status": "NOT_COMPARABLE",
+      "reasons": [],
+      "delta_kgco2e": null,
+      "percentage_change": null,
+      "percentage_status": "NOT_AVAILABLE"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "contract": "pmi-seq-responsible-authority/1",
+  "synthetic": true,
+  "not_production": true,
+  "note": "Fabricated SYNTH- identities for controlled verification. Confers no authority.",
+  "evaluation_time_utc": "2026-12-14T08:00:00Z",
+  "records": [
+    {
+      "authority_id": "SYNTH-AUTH-0001",
+      "display_name": "SYNTHETIC reviewer (fabricated label)",
+      "role": "synthetic_reviewer",
+      "permitted_scope": [
+        "hypothetical_fixture_only"
+      ],
+      "record_class": "synthetic",
+      "issued_by": "SYNTH-ISSUER-0001",
+      "issued_utc": "2026-12-13T00:00:00Z",
+      "verifier_id": "SYNTH-VERIFIER-0002",
+      "evidence_sha256": "3bb4a6bce26c92943d3741981f23a6d5a4263bb4e973b43c38b307ab7df9f6e2",
+      "evidence_ref": "fixtures/responsible_authority_evidence_0001.txt",
+      "expires_utc": "2026-12-31T00:00:00Z",
+      "revoked": false,
+      "revoked_utc": null,
+      "custody_state": "REGISTERED",
+      "technical_verification": "VERIFIED",
+      "applicability_determination": "ESTABLISHED",
+      "record_sha256": "14d48a21d799923e36b99b18f51d6e472fe31ef0f02020034d4d25cb112207d4"
+    }
+  ]
+}

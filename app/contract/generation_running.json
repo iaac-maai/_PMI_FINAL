@@ -1,0 +1,148 @@
+{
+ "schema": "pmi-concrete-generation/1",
+ "project_id": "TEST-PROJECT",
+ "assessment_id": "CMP-00000000000000000000000000000000",
+ "ready": true,
+ "busy": true,
+ "gates": [
+  {
+   "id": "ENGINE_ENABLED",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "ENVIRONMENT",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "AUTHORIZATION",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "ENGINE_IDENTITY",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "BUILDER_IDENTITY",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "FINDINGS_IDENTITY",
+   "ok": true,
+   "reason_code": null
+  },
+  {
+   "id": "DECLARED_INPUTS",
+   "ok": true,
+   "reason_code": null
+  }
+ ],
+ "engine_files": {
+  "expected": 29,
+  "matched": 29
+ },
+ "run": {
+  "run_id": "GEN-0000000000000000",
+  "state": "RUNNING",
+  "requested_by": "Test Person",
+  "started_utc": "2027-01-01T10:00:00.000Z",
+  "finished_utc": null,
+  "reason_code": null,
+  "steps": [
+   {
+    "id": "IFC_QUANTITIES",
+    "state": "DONE"
+   },
+   {
+    "id": "ACTIVITIES",
+    "state": "DONE"
+   },
+   {
+    "id": "FINDINGS",
+    "state": "RUNNING"
+   },
+   {
+    "id": "SCHEDULE",
+    "state": "PENDING"
+   },
+   {
+    "id": "CHECK",
+    "state": "PENDING"
+   },
+   {
+    "id": "SAVE",
+    "state": "PENDING"
+   }
+  ],
+  "summary": null,
+  "response_sha256": null,
+  "replaced": null
+ },
+ "history": [],
+ "history_complete": true,
+ "stored_result": {
+  "source_class": "EXTERNAL_ORCHESTRATION_RUN",
+  "received_utc": "2027-01-01T09:00:00.000Z",
+  "run_id": null
+ },
+ "assumptions": {
+  "classification": "HYPOTHETICAL",
+  "assumption_set": "TEST-SET",
+  "crews": {
+   "column": {
+    "labour": {
+     "CONCRETE_PLACER": 2
+    },
+    "equipment": {
+     "CONCRETE_PUMP": 1
+    }
+   },
+   "beam": {
+    "labour": {
+     "CONCRETE_PLACER": 2
+    },
+    "equipment": {
+     "CONCRETE_PUMP": 1
+    }
+   }
+  },
+  "recovery": [
+   {
+    "strategy_id": "TEST-OPT-1",
+    "label": "declared hypothetical: beam placer crew 2 -> 3",
+    "crew_changes": [
+     {
+      "category": "beam",
+      "kind": "labour",
+      "trade": "CONCRETE_PLACER",
+      "new_count": 3
+     }
+    ]
+   },
+   {
+    "strategy_id": "TEST-OPT-2",
+    "label": "declared hypothetical: column placer crew 2 -> 3",
+    "crew_changes": [
+     {
+      "category": "column",
+      "kind": "labour",
+      "trade": "CONCRETE_PLACER",
+      "new_count": 3
+     }
+    ]
+   }
+  ],
+  "not_assessed": [
+   "curing and strength release",
+   "formwork",
+   "reinforcement",
+   "availability of the larger crew",
+   "cost of the larger crew",
+   "site and engineering approval"
+  ]
+ }
+}

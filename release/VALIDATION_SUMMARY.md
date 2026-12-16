@@ -17,4 +17,7 @@ Verify 29 engine hashes before/after, actual IFC quantity-to-builder execution, 
 
 
 ## This repository build
-No application, engine or test code is present, and no tests were run for this build. The only checks performed were repository hygiene checks (secret scan, personal-path scan, file-size check, link and image check); results are in `FINAL_SUBMISSION_AUDIT.md`. Clean-clone execution is pending.
+Repository hygiene checks (secret scan, personal-path scan, file-size check, link and image check) are in `FINAL_SUBMISSION_AUDIT.md`. The application checks for this build are in the next section.
+
+## Public edition checks (16 December 2026)
+Run by the release owner on a single clean clone of the final commit: manifest check, 29-engine check, install of both environments, launch, page and Multistorey workflow walkthrough, `scripts/test.sh` (exit 0): backend 387 tests, 370 pass, 0 fail, 17 skipped (the protected-artifact tests); frontend 24 of 24 scripts. See the final report for the commit hash. Not done: macOS/Linux run, independent verification of this build.

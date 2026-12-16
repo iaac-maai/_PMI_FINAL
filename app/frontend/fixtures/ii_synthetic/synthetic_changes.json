@@ -1,0 +1,75 @@
+{
+  "generated": "2026-12-12T09:00:00",
+  "original_model": "SYN-MODEL-V1.ifc",
+  "revised_model": "SYN-MODEL-V2.ifc",
+  "method": "Synthetic stand-in shaped like data/changes.json (scripts/detect_changes.py output)",
+  "summary": {
+    "ADDED": 1,
+    "DELETED": 0,
+    "MODIFIED": 4,
+    "UNCHANGED": 0
+  },
+  "changes": [
+    {
+      "global_id": "SYN-COL-01",
+      "ifc_type": "IfcColumn",
+      "element": "Synthetic column 1",
+      "status": "MODIFIED",
+      "change_types": [
+        "property",
+        "geometry"
+      ],
+      "geometry_changed": true,
+      "summary": "Width: 0.3 -> 0.4; geometry (shape / position) changed",
+      "details": {}
+    },
+    {
+      "global_id": "SYN-BEAM-01",
+      "ifc_type": "IfcBeamStandardCase",
+      "element": "Synthetic beam 1",
+      "status": "MODIFIED",
+      "change_types": [
+        "material"
+      ],
+      "geometry_changed": false,
+      "summary": "material changed",
+      "details": {}
+    },
+    {
+      "global_id": "SYN-FTG-01",
+      "ifc_type": "IfcFooting",
+      "element": "Synthetic footing 1",
+      "status": "MODIFIED",
+      "change_types": [
+        "attribute"
+      ],
+      "geometry_changed": false,
+      "summary": "Name changed",
+      "details": {}
+    },
+    {
+      "global_id": "SYN-SLAB-01",
+      "ifc_type": "IfcSlab",
+      "element": "Synthetic slab 1",
+      "status": "ADDED",
+      "change_types": [
+        "added"
+      ],
+      "geometry_changed": false,
+      "summary": "added",
+      "details": {}
+    },
+    {
+      "global_id": "SYN-WALL-01",
+      "ifc_type": "IfcWall",
+      "element": "Synthetic wall 1",
+      "status": "MODIFIED",
+      "change_types": [
+        "geometry"
+      ],
+      "geometry_changed": true,
+      "summary": "geometry (shape / position) changed",
+      "details": {}
+    }
+  ]
+}

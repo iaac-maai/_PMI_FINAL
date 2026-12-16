@@ -1,0 +1,462 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pmi.information_intelligence.input/1.0.0",
+  "title": "PMI Information Intelligence input",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_context",
+    "model_revision",
+    "changed_elements",
+    "activity_register"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "pmi.information_intelligence.input/1.0.0"
+    },
+    "project_context": {
+      "type": "object",
+      "required": [
+        "project_id"
+      ],
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "baseline_id": {
+          "type": "string"
+        }
+      }
+    },
+    "model_revision": {
+      "type": "object",
+      "required": [
+        "revision_id",
+        "baseline_reference",
+        "source_model",
+        "provenance"
+      ],
+      "properties": {
+        "revision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision_date": {
+          "type": "string"
+        },
+        "provenance": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "changed_elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "global_id",
+          "ifc_type",
+          "change_classification",
+          "baseline_identity"
+        ],
+        "properties": {
+          "global_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ifc_type": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^Ifc"
+          },
+          "change_classification": {
+            "enum": [
+              "DIRECT_MODIFICATION",
+              "INDIRECT_GEOMETRIC_EFFECT",
+              "ADDED",
+              "REMOVED",
+              "ROLE_CHANGE",
+              "UNCHANGED_WITHIN_SCOPE",
+              "UNRESOLVED_CORRESPONDENCE"
+            ]
+          },
+          "change_channels": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "attribute",
+                "property",
+                "material",
+                "type",
+                "geometry"
+              ]
+            }
+          },
+          "baseline_identity": {
+            "type": "string"
+          },
+          "revision_identity": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "qualification_status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "construction_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "requirement_id",
+          "global_id",
+          "requirement_type",
+          "requirement_status"
+        ],
+        "properties": {
+          "requirement_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "global_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement_type": {
+            "enum": [
+              "TECHNICAL_DESIGN_REVIEW",
+              "REINFORCEMENT_DETAILING",
+              "FORMWORK_ASSESSMENT",
+              "CONCRETE_QUANTITY_ASSESSMENT",
+              "PROCUREMENT_REVIEW",
+              "TEMPORARY_WORKS_ASSESSMENT",
+              "INSPECTION",
+              "CONSTRUCTION_SEQUENCING_REVIEW",
+              "ENGINEERING_APPROVAL"
+            ]
+          },
+          "requirement_status": {
+            "enum": [
+              "MANUALLY_CONFIRMED",
+              "APPROVED"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "discipline": {
+            "type": "string"
+          },
+          "confirmed_by": {
+            "type": "string"
+          },
+          "approved_by": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "source_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "activity_register": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "activity_id"
+        ],
+        "properties": {
+          "activity_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "linked_element_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "applicable_requirement_types": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "TECHNICAL_DESIGN_REVIEW",
+                "REINFORCEMENT_DETAILING",
+                "FORMWORK_ASSESSMENT",
+                "CONCRETE_QUANTITY_ASSESSMENT",
+                "PROCUREMENT_REVIEW",
+                "TEMPORARY_WORKS_ASSESSMENT",
+                "INSPECTION",
+                "CONSTRUCTION_SEQUENCING_REVIEW",
+                "ENGINEERING_APPROVAL"
+              ]
+            }
+          },
+          "predecessors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "successors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "resources": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "construction_progress": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "activity_id",
+          "status"
+        ],
+        "properties": {
+          "activity_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "NOT_STARTED",
+              "IN_PROGRESS",
+              "COMPLETED",
+              "UNKNOWN"
+            ]
+          },
+          "status_date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "remaining_work": {
+            "type": [
+              "string",
+              "number",
+              "object",
+              "null"
+            ]
+          },
+          "actual_start": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "actual_completion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provenance": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "riba_configuration": {
+      "type": "object",
+      "properties": {
+        "activity_stage_map": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "activity_id",
+              "stages"
+            ],
+            "properties": {
+              "activity_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "stages": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 7
+                }
+              },
+              "deliverable": {
+                "type": "string"
+              },
+              "applicable_approval": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "milestone_register": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "milestone_id"
+        ],
+        "properties": {
+          "milestone_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "baseline_date": {
+            "type": "string"
+          },
+          "dependent_activity_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "stakeholder_register": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "stakeholder_id",
+          "role"
+        ],
+        "properties": {
+          "stakeholder_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "responsible_for_requirement_types": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "TECHNICAL_DESIGN_REVIEW",
+                "REINFORCEMENT_DETAILING",
+                "FORMWORK_ASSESSMENT",
+                "CONCRETE_QUANTITY_ASSESSMENT",
+                "PROCUREMENT_REVIEW",
+                "TEMPORARY_WORKS_ASSESSMENT",
+                "INSPECTION",
+                "CONSTRUCTION_SEQUENCING_REVIEW",
+                "ENGINEERING_APPROVAL"
+              ]
+            }
+          },
+          "assigned_requirement_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "approval_authority_requirement_types": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "TECHNICAL_DESIGN_REVIEW",
+                "REINFORCEMENT_DETAILING",
+                "FORMWORK_ASSESSMENT",
+                "CONCRETE_QUANTITY_ASSESSMENT",
+                "PROCUREMENT_REVIEW",
+                "TEMPORARY_WORKS_ASSESSMENT",
+                "INSPECTION",
+                "CONSTRUCTION_SEQUENCING_REVIEW",
+                "ENGINEERING_APPROVAL"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "evidence_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

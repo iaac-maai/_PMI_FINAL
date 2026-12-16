@@ -1,6 +1,6 @@
 # Integration requirements: Ahmed Belahcen (Intelligence Observatory and predictive package)
 
-Status: **awaiting authoritative package.** Nothing described here is present in this repository yet.
+Status: **awaiting authoritative package** (only the six authorised visuals are present).
 
 ## Deliverables
 | # | Item | Evidence required |

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1092" height="371.5" viewBox="428 273 1092 371.5">
+<title>PMI.</title>
+<g id="pmi-logo">
+<path id="P" d="M428 273 H617 A124 124 0 0 1 617 521 H532.5 V644.5 H428 Z M532.5 356 H605 A40.25 40.25 0 0 1 605 436.5 H532.5 Z" fill="#173DC9" fill-rule="evenodd"/>
+<path id="M" d="M774 273 H866.5 L982 450.5 L1097.5 273 H1191.5 V644.5 H1091 V446.5 L1004 580.5 H960 L873.5 446.5 V644.5 H774 Z" fill="#173DC9" fill-rule="evenodd"/>
+<path id="I" d="M1263 273 H1361.5 V644.5 H1263 Z" fill="#173DC9" fill-rule="evenodd"/>
+<path id="Full-stop" d="M1419.5 544.5 H1520 V644.5 H1419.5 Z" fill="#E43B2C" fill-rule="evenodd"/>
+</g>
+</svg>

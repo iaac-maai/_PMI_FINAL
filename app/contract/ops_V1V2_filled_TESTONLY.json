@@ -1,0 +1,6195 @@
+{
+ "schema": "pmi-operations/1",
+ "status": "OK",
+ "reason_code": null,
+ "project_id": "MULTISTOREY-IFC4-LIVE",
+ "binding": {
+  "assessment_id": "CMP-44da0d0ce643b3d6908f8ca17b75d0f0",
+  "response_sha256": "27a5f5308e27c14ebbfa061b53b3e2e85cf823583e86022cb9851f94bb205c2e",
+  "findings_fingerprint": "0bc3d1e85c3629133c6804ba3ad727d91cecb62c42f084e2bbed91685d8bda16",
+  "objectives_version": 1,
+  "baseline_revision_id": "REV-0001",
+  "revised_revision_id": "REV-0002"
+ },
+ "forecast": {
+  "method": "deterministic",
+  "label": "Deterministic scheduling forecast",
+  "engines": [
+   "CPM (critical path)",
+   "CP-SAT (OR-Tools), FS dependencies, calendar and crews"
+  ],
+  "limits": [
+   "Concrete works only. Formwork, reinforcement, curing and all other works are not included.",
+   "Crews, productivity and rates are hypothetical and NOT APPROVED.",
+   "It is not a prediction by a trained model and states no probability."
+  ],
+  "trained_model": {
+   "used": false,
+   "reasons": [
+    "No agreed definition links the model inputs to IFC data.",
+    "The building is probably outside the range of the trained model.",
+    "The model runs only with its owner's mechanism, which is not connected."
+   ]
+  }
+ },
+ "declared": {
+  "version": 1,
+  "entered_by": "Test person",
+  "recorded_utc": "2026-12-14T16:56:17.438Z",
+  "project_start": "2026-11-02",
+  "target_completion": "2028-02-25",
+  "concrete_finish_target": "2027-03-12",
+  "budget_total_eur": 2500000,
+  "budget_concrete_eur": 45000,
+  "stage_5_follows_concrete": true,
+  "extra_days_stage_3": null,
+  "extra_days_stage_4": 10,
+  "stages": [
+   {
+    "stage": "0",
+    "name": "Strategic Definition",
+    "start": "2026-09-07",
+    "finish": "2026-09-25",
+    "declared_days": 19,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 0,
+    "first_review_before": null,
+    "assessed": false,
+    "requirements": [],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "No open requirement with a date."
+    }
+   },
+   {
+    "stage": "1",
+    "name": "Preparation and Briefing",
+    "start": null,
+    "finish": null,
+    "declared_days": null,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 0,
+    "first_review_before": null,
+    "assessed": false,
+    "requirements": [],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "No stage deadline is declared."
+    }
+   },
+   {
+    "stage": "2",
+    "name": "Concept Design",
+    "start": null,
+    "finish": null,
+    "declared_days": null,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 0,
+    "first_review_before": null,
+    "assessed": false,
+    "requirements": [],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "No stage deadline is declared."
+    }
+   },
+   {
+    "stage": "3",
+    "name": "Spatial Coordination",
+    "start": "2026-11-02",
+    "finish": "2027-01-29",
+    "declared_days": 89,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 1,
+    "first_review_before": "2027-03-04T08:00+00:00",
+    "assessed": true,
+    "requirements": [
+     {
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "label": "Technical design review potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     }
+    ],
+    "information_check": {
+     "status": "WITHIN",
+     "reason": "This stage ends before the first activity that needs its information starts."
+    }
+   },
+   {
+    "stage": "4",
+    "name": "Technical Design",
+    "start": "2027-02-01",
+    "finish": "2027-03-12",
+    "declared_days": 40,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 6,
+    "first_review_before": "2027-03-04T08:00+00:00",
+    "assessed": true,
+    "requirements": [
+     {
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "label": "Concrete quantity assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "ENGINEERING_APPROVAL",
+      "label": "Engineering approval potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "label": "Formwork assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "REINFORCEMENT_DETAILING",
+      "label": "Reinforcement detailing potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+      "label": "Technical design review potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "label": "Temporary works assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     }
+    ],
+    "information_check": {
+     "status": "EXCEEDED",
+     "reason": "This stage ends after the first activity that needs its information starts."
+    }
+   },
+   {
+    "stage": "5",
+    "name": "Manufacturing and Construction",
+    "start": "2027-03-01",
+    "finish": "2027-12-17",
+    "declared_days": 292,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "Only the concrete works are computed. They are one part of Stage 5.",
+    "open_requirement_types": 4,
+    "first_review_before": "2027-03-04T08:00+00:00",
+    "assessed": true,
+    "requirements": [
+     {
+      "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+      "label": "Concrete quantity assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "FORMWORK_ASSESSMENT",
+      "label": "Formwork assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "INSPECTION",
+      "label": "Inspection potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     },
+     {
+      "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+      "label": "Temporary works assessment potentially required",
+      "review_before": "2027-03-04T08:00+00:00",
+      "activities": [
+       {
+        "activity_id": "CONC-L02-BEAM-C30/37-P01",
+        "revised_start": "2027-03-04T12:00+00:00",
+        "proposed_start": "2027-03-04T10:45+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+        "revised_start": "2027-03-04T08:00+00:00",
+        "proposed_start": "2027-03-04T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P01",
+        "revised_start": "2027-03-05T08:00+00:00",
+        "proposed_start": "2027-03-05T08:00+00:00"
+       },
+       {
+        "activity_id": "CONC-L02-SLAB-C30/37-P02",
+        "revised_start": "2027-03-08T08:00+00:00",
+        "proposed_start": "2027-03-08T08:00+00:00"
+       }
+      ],
+      "responsible": [],
+      "accountable": []
+     }
+    ],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "Checked by activity, not by stage."
+    }
+   },
+   {
+    "stage": "6",
+    "name": "Handover",
+    "start": "2027-12-20",
+    "finish": "2028-01-28",
+    "declared_days": 40,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 0,
+    "first_review_before": null,
+    "assessed": false,
+    "requirements": [],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "Checked by activity, not by stage."
+    }
+   },
+   {
+    "stage": "7",
+    "name": "Use",
+    "start": "2028-01-31",
+    "finish": "2028-02-25",
+    "declared_days": 26,
+    "computed_duration": "NOT_ASSESSED",
+    "reason": "No computed programme covers this stage.",
+    "open_requirement_types": 0,
+    "first_review_before": null,
+    "assessed": false,
+    "requirements": [],
+    "information_check": {
+     "status": "NOT_ASSESSED",
+     "reason": "Checked by activity, not by stage."
+    }
+   }
+  ],
+  "stakeholders": [
+   {
+    "name": "Test Architect",
+    "role": "Architect"
+   },
+   {
+    "name": "Test Client",
+    "role": "Client"
+   }
+  ]
+ },
+ "requirements": {
+  "open": 7,
+  "without_responsible": 7,
+  "next_review": "2027-03-04T08:00+00:00"
+ },
+ "programmes": [
+  {
+   "key": "baseline",
+   "label": "Baseline programme",
+   "selected": false,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-11T15:45:00.000Z",
+   "elapsed_minutes": 14865,
+   "recovered_minutes": null,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 37646.45,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 40219.69,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-11T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "NOT_ASSESSED",
+     "declared": "2027-12-17",
+     "computed": "2027-03-11T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-11T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 37646.45,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 40219.69,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 37646.45,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T16:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T16:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-11T08:00+00:00",
+     "finish": "2027-03-11T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-11T08:00+00:00",
+       "2027-03-11T15:45+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "No open information requirement."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-12",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "No open information requirement."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared dates, not moved."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared dates, not moved."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "WITHIN",
+     "over_days": null,
+     "reason": "Stage 6 ends by the target completion, with the declared stage lengths and links."
+    }
+   }
+  },
+  {
+   "key": "revised",
+   "label": "Revised programme",
+   "selected": false,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-11T15:45:00.000Z",
+   "elapsed_minutes": 14865,
+   "recovered_minutes": null,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 39496.41,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 42210.58,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-11T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "WITHIN",
+     "declared": "2027-12-17",
+     "computed": "2027-12-17",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish no later than in the baseline."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-11T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 42210.58,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T16:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T16:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 84,
+     "review_before": "2027-03-04T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T12:00+00:00",
+     "finish": "2027-03-04T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-04T12:00+00:00",
+       "2027-03-04T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1245,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 119,
+     "review_before": "2027-03-04T10:45+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -4485,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-05T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P02",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "ADDED",
+     "shift_minutes": null,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-08T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P02"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-11T08:00+00:00",
+     "finish": "2027-03-11T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-11T08:00+00:00",
+       "2027-03-11T15:45+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "1 open requirement type. No number of days is declared for closing them, so no delay is calculated."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-22",
+      "start_shift_days": 0,
+      "finish_shift_days": 10,
+      "status": "ASSESSED",
+      "over_days": 10,
+      "causes": [
+       {
+        "kind": "OPEN_REQUIREMENTS",
+        "days": 10
+       }
+      ],
+      "reason": "6 open requirement types. 10 extra days are declared for closing them."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "NOT_ASSESSED",
+     "over_days": null,
+     "reason": "An earlier stage is not assessed."
+    }
+   }
+  },
+  {
+   "key": "option:QD-REC-1",
+   "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: beam concrete placer crew 4 -> 6",
+   "selected": false,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-10T15:45:00.000Z",
+   "elapsed_minutes": 13425,
+   "recovered_minutes": 1440,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 39496.41,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 41806.83,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "WITHIN",
+     "declared": "2027-12-17",
+     "computed": "2027-12-17",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish no later than in the baseline."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 41806.83,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T16:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T16:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T11:00+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T11:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -90,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 84,
+     "review_before": "2027-03-04T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T12:00+00:00",
+     "finish": "2027-03-04T14:30+00:00",
+     "segments": [
+      [
+       "2027-03-04T12:00+00:00",
+       "2027-03-04T14:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1320,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 119,
+     "review_before": "2027-03-04T10:45+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -4485,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-05T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P02",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "ADDED",
+     "shift_minutes": null,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-08T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P02"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T12:00+00:00",
+     "finish": "2027-03-09T15:00+00:00",
+     "segments": [
+      [
+       "2027-03-09T12:00+00:00",
+       "2027-03-09T15:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1290,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T15:45+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "1 open requirement type. No number of days is declared for closing them, so no delay is calculated."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-22",
+      "start_shift_days": 0,
+      "finish_shift_days": 10,
+      "status": "ASSESSED",
+      "over_days": 10,
+      "causes": [
+       {
+        "kind": "OPEN_REQUIREMENTS",
+        "days": 10
+       }
+      ],
+      "reason": "6 open requirement types. 10 extra days are declared for closing them."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "NOT_ASSESSED",
+     "over_days": null,
+     "reason": "An earlier stage is not assessed."
+    }
+   }
+  },
+  {
+   "key": "option:QD-REC-2",
+   "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: column concrete placer crew 4 -> 6",
+   "selected": true,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-10T15:45:00.000Z",
+   "elapsed_minutes": 13425,
+   "recovered_minutes": 1440,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 39496.41,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 41905.33,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "WITHIN",
+     "declared": "2027-12-17",
+     "computed": "2027-12-17",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish no later than in the baseline."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 41905.33,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T14:45+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T14:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -75,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T10:45+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T10:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -75,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 84,
+     "review_before": "2027-03-04T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T10:45+00:00",
+     "finish": "2027-03-04T14:30+00:00",
+     "segments": [
+      [
+       "2027-03-04T10:45+00:00",
+       "2027-03-04T14:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1320,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 119,
+     "review_before": "2027-03-04T10:45+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -4485,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-05T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P02",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "ADDED",
+     "shift_minutes": null,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-08T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-08T13:00+00:00",
+     "finish": "2027-03-08T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-08T13:00+00:00",
+       "2027-03-08T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1215,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P02"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T15:45+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "1 open requirement type. No number of days is declared for closing them, so no delay is calculated."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-22",
+      "start_shift_days": 0,
+      "finish_shift_days": 10,
+      "status": "ASSESSED",
+      "over_days": 10,
+      "causes": [
+       {
+        "kind": "OPEN_REQUIREMENTS",
+        "days": 10
+       }
+      ],
+      "reason": "6 open requirement types. 10 extra days are declared for closing them."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "NOT_ASSESSED",
+     "over_days": null,
+     "reason": "An earlier stage is not assessed."
+    }
+   }
+  },
+  {
+   "key": "option:QD-REC-3",
+   "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: slab concrete placer 6 -> 8 and finisher 3 -> 4",
+   "selected": false,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-10T14:00:00.000Z",
+   "elapsed_minutes": 13320,
+   "recovered_minutes": 1545,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 39496.41,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 41796.58,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-10T14:00:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "WITHIN",
+     "declared": "2027-12-17",
+     "computed": "2027-12-17",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish no later than in the baseline."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-10T14:00:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 41796.58,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T16:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T16:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T14:00+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T14:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -105,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 84,
+     "review_before": "2027-03-04T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T12:00+00:00",
+     "finish": "2027-03-04T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-04T12:00+00:00",
+       "2027-03-04T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1245,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 119,
+     "review_before": "2027-03-04T10:45+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T11:45+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T11:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -4560,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-05T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P02",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T11:45+00:00",
+     "finish": "2027-03-05T15:30+00:00",
+     "segments": [
+      [
+       "2027-03-05T11:45+00:00",
+       "2027-03-05T15:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "ADDED",
+     "shift_minutes": null,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-08T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P02"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T14:00+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T14:00+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": "MODIFIED",
+     "shift_minutes": -1545,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "1 open requirement type. No number of days is declared for closing them, so no delay is calculated."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-22",
+      "start_shift_days": 0,
+      "finish_shift_days": 10,
+      "status": "ASSESSED",
+      "over_days": 10,
+      "causes": [
+       {
+        "kind": "OPEN_REQUIREMENTS",
+        "days": 10
+       }
+      ],
+      "reason": "6 open requirement types. 10 extra days are declared for closing them."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "NOT_ASSESSED",
+     "over_days": null,
+     "reason": "An earlier stage is not assessed."
+    }
+   }
+  },
+  {
+   "key": "proposed",
+   "label": "Proposed programme, QD-REC-2 (not approved)",
+   "selected": true,
+   "start": "2027-03-01T08:00:00.000Z",
+   "completion": "2027-03-10T15:45:00.000Z",
+   "elapsed_minutes": 13425,
+   "recovered_minutes": 1440,
+   "cost": {
+    "status": "COMPUTED",
+    "eur": 39496.41,
+    "basis": "Declared hypothetical rates, concrete works only. NOT APPROVED.",
+    "reason": ""
+   },
+   "booked_cost": {
+    "status": "COMPUTED",
+    "eur": 41905.33,
+    "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+    "reason": ""
+   },
+   "checks": [
+    {
+     "id": "concrete_finish_target",
+     "label": "Concrete structure deadline",
+     "status": "WITHIN",
+     "declared": "2027-03-12",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date."
+    },
+    {
+     "id": "stage_5_start",
+     "label": "Stage 5 start",
+     "status": "WITHIN",
+     "declared": "2027-03-01",
+     "computed": "2027-03-01T08:00:00.000Z",
+     "over_minutes": null,
+     "reason": "The concrete works start within the declared Stage 5."
+    },
+    {
+     "id": "stage_5_finish",
+     "label": "Stage 5 deadline",
+     "status": "WITHIN",
+     "declared": "2027-12-17",
+     "computed": "2027-12-17",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish no later than in the baseline."
+    },
+    {
+     "id": "target_completion",
+     "label": "Project target completion",
+     "status": "NOT_ASSESSED",
+     "declared": "2028-02-25",
+     "computed": "2027-03-10T15:45:00.000Z",
+     "over_minutes": null,
+     "over_days": null,
+     "reason": "The concrete works finish by this date. The other works are not computed."
+    },
+    {
+     "id": "budget_concrete",
+     "label": "Concrete works budget, needed time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_concrete_booked",
+     "label": "Concrete works budget, booked time",
+     "status": "WITHIN",
+     "declared": 45000,
+     "computed": 41905.33,
+     "over_eur": null,
+     "reason": "The concrete cost is within this budget."
+    },
+    {
+     "id": "budget_total",
+     "label": "Total project budget",
+     "status": "NOT_ASSESSED",
+     "declared": 2500000,
+     "computed": 39496.41,
+     "over_eur": null,
+     "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+    }
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-Foundations-FOOTING-C30/37-P01",
+     "label": "Concrete placement footing Foundations C30/37 (concrete-only package)",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T12:00+00:00",
+     "segments": [
+      [
+       "2027-03-01T08:00+00:00",
+       "2027-03-01T12:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0V_4P0fsrNfB02bTajiYO2",
+      "0Xpx$rmE1MqRED121CvBq2",
+      "0nIAOfCqzPs8MWBTvf$zvo",
+      "1K4isGXe1PceUu26vOWo_S",
+      "1KS5NAksfG38E7bCxTsw6B",
+      "1LhQaoTJjH6wfwLE53E702",
+      "1OWedrtyzJkQrfNRLsuqzA",
+      "2AaV2aTYnPfBgNXV6B0gUn",
+      "2BewPHwYLQWh$AwniUgM4E",
+      "2XjYh3y4zIvQPM6mynFsaL",
+      "2r8EGwwy1U4965$$2rFR67",
+      "3y0VaV$KPKeOWtGZFw7ZRE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L01 C30/37 (concrete-only package)",
+     "start": "2027-03-01T12:00+00:00",
+     "finish": "2027-03-01T14:45+00:00",
+     "segments": [
+      [
+       "2027-03-01T12:00+00:00",
+       "2027-03-01T14:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -75,
+     "predecessors": [
+      "CONC-Foundations-FOOTING-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHeEvBCzLlxAKFkwJydUB",
+      "0qTYDXGsTRI9zWCt_UtoOG",
+      "21$jZYHK5IDgUDIj8f2LnG",
+      "29ph4n_AbKfh01AiA7bKHx",
+      "2LrjO7dSXO0Bln7uRca3bC",
+      "2PWyxdqWHUVAYBbnhls3Fw",
+      "3ATmznGsXGix5TxXqrfewp",
+      "3QVpQ_LGjT8fkAh6D3KG7s",
+      "3R4JlzVgfL6v64rtJKsIwk",
+      "3RJNlXEhDIVeOtQ7jUYB0C",
+      "3TuYusTKfVlOUQDpL1rciY",
+      "3rG0siVq5GJe4BtQ6tkey2"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L01 C30/37 (concrete-only package)",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-02T08:00+00:00",
+       "2027-03-02T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "09y_Pf701JuPs_HZbtKySP",
+      "0L7xiIrzzKgwvC$iDcKyKG",
+      "0mZ_K$cVXOeB$CzCLpwVMk",
+      "0p2Xc6FAfVigF6uAVm9XGm",
+      "0pcMm8gLHIseK8PRdANXfg",
+      "0tC5TXVs9JTfDODjYUtUoj",
+      "0w0iX09fXKVPUu4NyWTMmh",
+      "0xuCFW4ozSJOc0wXGNIhIl",
+      "1Cn66HS2nRrQpuztvFmfdp",
+      "1LVjG0t8rNif8BaKGNAUBS",
+      "1t8iEL2fLUHhsA8ML7SQQg",
+      "3A9$hMavjS_P4uUwrP92_N",
+      "3Jra6W8XrMcfrraeQjvxzr",
+      "3SRax0Tb1M9uRRIiuw6JSU",
+      "3b2DjPVcXUwB2VsHfgqH_X",
+      "3pOTPGxRfJ9xQwNmEtt0uh",
+      "3umkk1afDKGOmdv5Y08kIS"
+     ]
+    },
+    {
+     "activity_id": "CONC-L01-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L01 C30/37 (concrete-only package)",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-03T08:00+00:00",
+       "2027-03-03T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": 0,
+     "predecessors": [
+      "CONC-L01-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0AHJotBLHOc9ghdNcsFNut"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T10:45+00:00",
+     "segments": [
+      [
+       "2027-03-04T08:00+00:00",
+       "2027-03-04T10:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -75,
+     "predecessors": [
+      "CONC-L01-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 84,
+     "review_before": "2027-03-04T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0zHLk7IZfOaeyyXrA8rvnG",
+      "12GB_axjDSCPu$Vvgoq_3$",
+      "1RCgbTPFDGbvZrLwzUZBeB",
+      "1T7MSqg19HcgK4AmthSaH4",
+      "1W4gCyHCzRGRASSgBvJvfW",
+      "25uul4901VZBUiUvpBpztm",
+      "2H7nhrZK5S49jiwSyq8fJP",
+      "2KF2Lw9MTKQgO1_S4OCH8k",
+      "3V_YH52jrHrwihHwVR0ryq",
+      "3_Q5pa72bS3RqiOteaGkNi",
+      "3_iC4haCrUJQBUsQN7gMdF",
+      "3cH85lt4jUSQrVaTIqRrxN"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L02 C30/37 (concrete-only package)",
+     "start": "2027-03-04T10:45+00:00",
+     "finish": "2027-03-04T14:30+00:00",
+     "segments": [
+      [
+       "2027-03-04T10:45+00:00",
+       "2027-03-04T14:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1320,
+     "predecessors": [
+      "CONC-L02-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 119,
+     "review_before": "2027-03-04T10:45+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-04T10:45+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0$XeMjJDTObhx7gtuT9ziU",
+      "0iAOHVBjrPTuU8TUaIFoRF",
+      "0yoRng$jfT4faynCrS0BFS",
+      "1Dkq6ddYXQgPdp0q4iJmB_",
+      "1SHvgyAnnU78iPkGIFNNu1",
+      "1YE2MzztfLJ8uyDMsVyKIR",
+      "1exXHKM2zMVPYJ8wtKONbw",
+      "1gmFXupJ1KgvA61zWVm3Y8",
+      "1pmNC7CMjHURbIx2ld8SNu",
+      "1szja1DlXHPgA1XEl28jQd",
+      "23ZwsVsPnKLu$2h_5AYf_T",
+      "2ASfkgeWzPIv_Lk7oaygnh",
+      "2Kv$$1B5bNzPKFSBz4YnxK",
+      "2VLhNOPMzJeuLV7XW6SLxv",
+      "381dNrJt1ST9$4lVKAgBcY",
+      "3C4q8guPXJfQ47VF3SJipS",
+      "3lcOrmq_XKyhmkwjULV__U"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-05T08:00+00:00",
+       "2027-03-05T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -4485,
+     "predecessors": [
+      "CONC-L02-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-05T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-05T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L02-SLAB-C30/37-P02",
+     "label": "Concrete placement slab L02 C30/37 (concrete-only package)",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T13:00+00:00",
+     "segments": [
+      [
+       "2027-03-08T08:00+00:00",
+       "2027-03-08T13:00+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "ADDED",
+     "shift_minutes": null,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 7,
+     "review_before": "2027-03-08T08:00+00:00",
+     "responsible": [],
+     "accountable": [],
+     "requirements": [
+      {
+       "requirement_type": "CONCRETE_QUANTITY_ASSESSMENT",
+       "label": "Concrete quantity assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "ENGINEERING_APPROVAL",
+       "label": "Engineering approval potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "FORMWORK_ASSESSMENT",
+       "label": "Formwork assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "INSPECTION",
+       "label": "Inspection potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "REINFORCEMENT_DETAILING",
+       "label": "Reinforcement detailing potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TECHNICAL_DESIGN_REVIEW",
+       "label": "Technical design review potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      },
+      {
+       "requirement_type": "TEMPORARY_WORKS_ASSESSMENT",
+       "label": "Temporary works assessment potentially required",
+       "open": true,
+       "review_status": "proposed",
+       "review_before": "2027-03-08T08:00+00:00",
+       "responsible": [],
+       "accountable": []
+      }
+     ],
+     "element_ids": [
+      "0A0ZPuDd1TPe3xNNGUWv_f"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-COLUMN-C30/37-P01",
+     "label": "Concrete placement column L03 C30/37 (concrete-only package)",
+     "start": "2027-03-08T13:00+00:00",
+     "finish": "2027-03-08T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-08T13:00+00:00",
+       "2027-03-08T15:45+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": "MODIFIED",
+     "shift_minutes": -1215,
+     "predecessors": [
+      "CONC-L02-SLAB-C30/37-P02"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "05f8PpSjfUCfRFmBitzZI8",
+      "0C0OxOqg5JSedj$i7faov3",
+      "0WNCPQb6fOuAvPbrp8W02v",
+      "0bhAl91F5S0Bkr4Sz2OW0r",
+      "109flQnSXHgR97RRaAFVi9",
+      "17ODhitR5OrwOnSlbbQALN",
+      "1BntaIxwbIxeDDVlEbq83I",
+      "1CjusZtmfIrhugdQu$urjL",
+      "2grpgIyMnLRQMYsDW1nxjQ",
+      "3FGytINGzHsgd036RPJE49",
+      "3mE4YzMdjKJxnLH4fWGg_o",
+      "3oQa78AvTSvRyPyLYykzqE"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-BEAM-C30/37-P01",
+     "label": "Concrete placement beam L03 C30/37 (concrete-only package)",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T12:30+00:00",
+     "segments": [
+      [
+       "2027-03-09T08:00+00:00",
+       "2027-03-09T12:30+00:00"
+      ]
+     ],
+     "critical": false,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-COLUMN-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0GNf41DVHTjPDS16PQD9l$",
+      "0_WTegeBzSeh1CN2oxbNvo",
+      "1PkOJjXQfUExptW5AFGzmS",
+      "1QsACrHxDKXvRZvS_DzSrM",
+      "1WDur6D7XUOxAVLV00oJex",
+      "1eZUvxwdHK0gnjpk2chRkx",
+      "1elUT1Xr5VTf4czYHfGwLX",
+      "1qRwZkZIjGA8C7XZAIxQFo",
+      "20IKXuBRXMXwbpAipveKaa",
+      "2R67FIgHvLbQPfwMzfmZ2H",
+      "2UchlX58jNUAaLyw4SgKu0",
+      "2byTbshQrIrQuE$5gopxHr",
+      "2cGQHr$AjPYgBRs96jIfTM",
+      "2kjq_dXHfRKeUYkORhD45y",
+      "363OeLQR9Qp9DqQP90ea8W",
+      "3loPDyf0TJFAgcIma9SlZ_",
+      "3qEuee3b5TSxP9aZsvqipR"
+     ]
+    },
+    {
+     "activity_id": "CONC-L03-SLAB-C30/37-P01",
+     "label": "Concrete placement slab L03 C30/37 (concrete-only package)",
+     "start": "2027-03-10T08:00+00:00",
+     "finish": "2027-03-10T15:45+00:00",
+     "segments": [
+      [
+       "2027-03-10T08:00+00:00",
+       "2027-03-10T15:45+00:00"
+      ]
+     ],
+     "critical": true,
+     "change": null,
+     "shift_minutes": -1440,
+     "predecessors": [
+      "CONC-L03-BEAM-C30/37-P01"
+     ],
+     "exceeds": [],
+     "exceeds_by_minutes": 0,
+     "cause": [],
+     "open_requirements": 0,
+     "review_before": null,
+     "responsible": [],
+     "accountable": [],
+     "requirements": [],
+     "element_ids": [
+      "0UUkij9N5JOwTNh_qRwplE"
+     ]
+    }
+   ],
+   "riba": {
+    "stages": [
+     {
+      "stage": "0",
+      "original": {
+       "start": "2026-09-07",
+       "finish": "2026-09-25"
+      },
+      "start": "2026-09-07",
+      "finish": "2026-09-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "1",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "2",
+      "original": {
+       "start": null,
+       "finish": null
+      },
+      "start": null,
+      "finish": null,
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "DECLARED",
+      "over_days": null,
+      "causes": [],
+      "reason": "Declared by the project manager. Not assessed."
+     },
+     {
+      "stage": "3",
+      "original": {
+       "start": "2026-11-02",
+       "finish": "2027-01-29"
+      },
+      "start": "2026-11-02",
+      "finish": "2027-01-29",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "1 open requirement type. No number of days is declared for closing them, so no delay is calculated."
+     },
+     {
+      "stage": "4",
+      "original": {
+       "start": "2027-02-01",
+       "finish": "2027-03-12"
+      },
+      "start": "2027-02-01",
+      "finish": "2027-03-22",
+      "start_shift_days": 0,
+      "finish_shift_days": 10,
+      "status": "ASSESSED",
+      "over_days": 10,
+      "causes": [
+       {
+        "kind": "OPEN_REQUIREMENTS",
+        "days": 10
+       }
+      ],
+      "reason": "6 open requirement types. 10 extra days are declared for closing them."
+     },
+     {
+      "stage": "5",
+      "original": {
+       "start": "2027-03-01",
+       "finish": "2027-12-17"
+      },
+      "start": "2027-03-01",
+      "finish": "2027-12-17",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "stage": "6",
+      "original": {
+       "start": "2027-12-20",
+       "finish": "2028-01-28"
+      },
+      "start": "2027-12-20",
+      "finish": "2028-01-28",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     },
+     {
+      "stage": "7",
+      "original": {
+       "start": "2028-01-31",
+       "finish": "2028-02-25"
+      },
+      "start": "2028-01-31",
+      "finish": "2028-02-25",
+      "start_shift_days": 0,
+      "finish_shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "causes": [],
+      "reason": "An earlier stage is not assessed, so the declared dates are kept."
+     }
+    ],
+    "assessed_stages": [
+     "3",
+     "4",
+     "5"
+    ],
+    "project_finish": {
+     "stage": "6",
+     "date": "2028-01-28",
+     "shift_days": 0,
+     "status": "NOT_ASSESSED",
+     "over_days": null,
+     "reason": "An earlier stage is not assessed."
+    }
+   }
+  }
+ ],
+ "mitigation": {
+  "objectives": [
+   {
+    "objective": "economic",
+    "label": "Economic efficiency",
+    "method": "Lowest computed concrete cost: material, booked crew time and booked pump time, on one basis for every option.",
+    "status": "ASSESSED",
+    "programme_keys": [
+     "option:QD-REC-3"
+    ],
+    "missing": [],
+    "reason": "Uses the declared hypothetical rates. Costs outside the list below are not included.",
+    "limits_exceeded": []
+   },
+   {
+    "objective": "time",
+    "label": "Time efficiency",
+    "method": "Earliest computed completion among the feasible options.",
+    "missing": [],
+    "status": "ASSESSED",
+    "programme_keys": [
+     "option:QD-REC-3"
+    ],
+    "reason": "Completion dates come from the computed programmes.",
+    "limits_exceeded": []
+   },
+   {
+    "objective": "balanced",
+    "label": "Balanced cost and time",
+    "method": "Equal weight to completion and cost, each scaled between the best and the worst option. GWP is not assessed and not included.",
+    "status": "ASSESSED",
+    "programme_keys": [
+     "option:QD-REC-3"
+    ],
+    "missing": [
+     "GWP"
+    ],
+    "reason": "Uses the declared hypothetical rates. Costs outside the list below are not included.",
+    "limits_exceeded": []
+   }
+  ],
+  "decision_contract": {
+   "id": "DEC-D04",
+   "status": "NOT_INSTALLED",
+   "reason": "Its qualification is still open. No DEC-D04 result is shown."
+  },
+  "costing": {
+   "status": "COMPUTED",
+   "reason_code": null,
+   "method": "Material + booked crew time + booked pump time. Booked time is the scheduled duration times the declared crew. The same for every programme.",
+   "engine": "estimate_operation (pinned, unmodified)",
+   "rates_eur_per_hour": {
+    "CONCRETE_PLACER": 34,
+    "CONCRETE_PUMP": 95,
+    "CONCRETE_FINISHER": 36
+   },
+   "material_eur_per_m3": [
+    118
+   ],
+   "rates_source": "Component rates behind the declared price per m3, Ahmed Belahcen, 14 December 2026. HYPOTHETICAL, NOT APPROVED.",
+   "rates_sha256": "81c17216423e0193323201458ea4f75599b7d96f68b5ceaaaf315f3b13303001",
+   "excluded": [
+    "mobilization and demobilization",
+    "restart and construction joints",
+    "availability of the larger crew",
+    "supervision and overheads",
+    "overtime",
+    "formwork, reinforcement, curing and carbon"
+   ],
+   "programmes": {
+    "baseline": {
+     "direct_eur": 37646.45,
+     "booked_eur": 40219.69,
+     "material_eur": 23942.44,
+     "labour_eur": 11266,
+     "equipment_eur": 5011.25,
+     "needed_hours": {
+      "CONCRETE_PLACER": 237.45,
+      "CONCRETE_PUMP": 32.98,
+      "CONCRETE_FINISHER": 69.38
+     },
+     "booked_hours": {
+      "CONCRETE_PLACER": 257.5,
+      "CONCRETE_PUMP": 52.75,
+      "CONCRETE_FINISHER": 69.75
+     }
+    },
+    "revised": {
+     "direct_eur": 39496.41,
+     "booked_eur": 42210.58,
+     "material_eur": 25190.83,
+     "labour_eur": 11866,
+     "equipment_eur": 5153.75,
+     "needed_hours": {
+      "CONCRETE_PLACER": 245.97,
+      "CONCRETE_PUMP": 34.07,
+      "CONCRETE_FINISHER": 75.16
+     },
+     "booked_hours": {
+      "CONCRETE_PLACER": 268,
+      "CONCRETE_PUMP": 54.25,
+      "CONCRETE_FINISHER": 76.5
+     }
+    },
+    "option:QD-REC-1": {
+     "direct_eur": 39496.41,
+     "booked_eur": 41806.83,
+     "material_eur": 25190.83,
+     "labour_eur": 11866,
+     "equipment_eur": 4750,
+     "needed_hours": {
+      "CONCRETE_PLACER": 245.97,
+      "CONCRETE_PUMP": 34.07,
+      "CONCRETE_FINISHER": 75.16
+     },
+     "booked_hours": {
+      "CONCRETE_PLACER": 268,
+      "CONCRETE_PUMP": 50,
+      "CONCRETE_FINISHER": 76.5
+     }
+    },
+    "option:QD-REC-2": {
+     "direct_eur": 39496.41,
+     "booked_eur": 41905.33,
+     "material_eur": 25190.83,
+     "labour_eur": 11917,
+     "equipment_eur": 4797.5,
+     "needed_hours": {
+      "CONCRETE_PLACER": 245.97,
+      "CONCRETE_PUMP": 34.07,
+      "CONCRETE_FINISHER": 75.16
+     },
+     "booked_hours": {
+      "CONCRETE_PLACER": 269.5,
+      "CONCRETE_PUMP": 50.5,
+      "CONCRETE_FINISHER": 76.5
+     }
+    },
+    "option:QD-REC-3": {
+     "direct_eur": 39496.41,
+     "booked_eur": 41796.58,
+     "material_eur": 25190.83,
+     "labour_eur": 12022,
+     "equipment_eur": 4583.75,
+     "needed_hours": {
+      "CONCRETE_PLACER": 245.97,
+      "CONCRETE_PUMP": 34.07,
+      "CONCRETE_FINISHER": 75.16
+     },
+     "booked_hours": {
+      "CONCRETE_PLACER": 271,
+      "CONCRETE_PUMP": 48.25,
+      "CONCRETE_FINISHER": 78
+     }
+    }
+   }
+  },
+  "scenario_objectives": [
+   {
+    "objective": "economic",
+    "label": "Economic efficiency",
+    "method": "Lowest scenario cost: computed cost plus the amount entered by the user.",
+    "status": "ASSESSED",
+    "programme_keys": [
+     "option:QD-REC-2"
+    ],
+    "missing": [],
+    "reason": "Contains amounts entered by the user. Not a computed cost.",
+    "limits_exceeded": []
+   },
+   {
+    "objective": "balanced",
+    "label": "Balanced cost and time",
+    "method": "Equal weight to completion and cost, each scaled between the best and the worst option. GWP is not assessed and not included.",
+    "status": "ASSESSED",
+    "programme_keys": [
+     "option:QD-REC-2",
+     "option:QD-REC-3"
+    ],
+    "missing": [
+     "GWP"
+    ],
+    "reason": "Contains amounts entered by the user. Not a computed cost.",
+    "limits_exceeded": []
+   }
+  ],
+  "options": [
+   {
+    "strategy_id": "QD-REC-1",
+    "programme_key": "option:QD-REC-1",
+    "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: beam concrete placer crew 4 -> 6",
+    "completion": "2027-03-10T15:45:00.000Z",
+    "elapsed_minutes": 13425,
+    "recovered_minutes": 1440,
+    "cost": {
+     "status": "COMPUTED",
+     "eur": 41806.83,
+     "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+     "reason": ""
+    },
+    "cost_difference_eur": -403.75,
+    "scenario_cost": {
+     "status": "USER_SCENARIO",
+     "eur": 42706.83,
+     "basis": "Computed cost plus EUR 900 entered by Test person. Invented amount for a test",
+     "reason": ""
+    },
+    "checks": [
+     {
+      "id": "concrete_finish_target",
+      "label": "Concrete structure deadline",
+      "status": "WITHIN",
+      "declared": "2027-03-12",
+      "computed": "2027-03-10T15:45:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date."
+     },
+     {
+      "id": "stage_5_start",
+      "label": "Stage 5 start",
+      "status": "WITHIN",
+      "declared": "2027-03-01",
+      "computed": "2027-03-01T08:00:00.000Z",
+      "over_minutes": null,
+      "reason": "The concrete works start within the declared Stage 5."
+     },
+     {
+      "id": "stage_5_finish",
+      "label": "Stage 5 deadline",
+      "status": "WITHIN",
+      "declared": "2027-12-17",
+      "computed": "2027-12-17",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "id": "target_completion",
+      "label": "Project target completion",
+      "status": "NOT_ASSESSED",
+      "declared": "2028-02-25",
+      "computed": "2027-03-10T15:45:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date. The other works are not computed."
+     },
+     {
+      "id": "budget_concrete",
+      "label": "Concrete works budget, needed time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_concrete_booked",
+      "label": "Concrete works budget, booked time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 41806.83,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_total",
+      "label": "Total project budget",
+      "status": "NOT_ASSESSED",
+      "declared": 2500000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+     }
+    ],
+    "selected": false,
+    "declared_extra_cost": {
+     "eur": 900,
+     "basis": "Invented amount for a test",
+     "entered_by": "Test person",
+     "recorded_utc": "2026-12-14T16:56:18.106Z"
+    },
+    "riba": {
+     "stage_5_finish": "2027-12-17",
+     "stage_5_status": "ASSESSED",
+     "stage_5_shift_days": 0,
+     "project_finish": {
+      "stage": "6",
+      "date": "2028-01-28",
+      "shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "reason": "An earlier stage is not assessed."
+     }
+    }
+   },
+   {
+    "strategy_id": "QD-REC-2",
+    "programme_key": "option:QD-REC-2",
+    "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: column concrete placer crew 4 -> 6",
+    "completion": "2027-03-10T15:45:00.000Z",
+    "elapsed_minutes": 13425,
+    "recovered_minutes": 1440,
+    "cost": {
+     "status": "COMPUTED",
+     "eur": 41905.33,
+     "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+     "reason": ""
+    },
+    "cost_difference_eur": -305.25,
+    "scenario_cost": {
+     "status": "USER_SCENARIO",
+     "eur": 42305.33,
+     "basis": "Computed cost plus EUR 400 entered by Test person. Invented amount for a test",
+     "reason": ""
+    },
+    "checks": [
+     {
+      "id": "concrete_finish_target",
+      "label": "Concrete structure deadline",
+      "status": "WITHIN",
+      "declared": "2027-03-12",
+      "computed": "2027-03-10T15:45:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date."
+     },
+     {
+      "id": "stage_5_start",
+      "label": "Stage 5 start",
+      "status": "WITHIN",
+      "declared": "2027-03-01",
+      "computed": "2027-03-01T08:00:00.000Z",
+      "over_minutes": null,
+      "reason": "The concrete works start within the declared Stage 5."
+     },
+     {
+      "id": "stage_5_finish",
+      "label": "Stage 5 deadline",
+      "status": "WITHIN",
+      "declared": "2027-12-17",
+      "computed": "2027-12-17",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "id": "target_completion",
+      "label": "Project target completion",
+      "status": "NOT_ASSESSED",
+      "declared": "2028-02-25",
+      "computed": "2027-03-10T15:45:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date. The other works are not computed."
+     },
+     {
+      "id": "budget_concrete",
+      "label": "Concrete works budget, needed time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_concrete_booked",
+      "label": "Concrete works budget, booked time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 41905.33,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_total",
+      "label": "Total project budget",
+      "status": "NOT_ASSESSED",
+      "declared": 2500000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+     }
+    ],
+    "selected": true,
+    "declared_extra_cost": {
+     "eur": 400,
+     "basis": "Invented amount for a test",
+     "entered_by": "Test person",
+     "recorded_utc": "2026-12-14T16:56:18.125Z"
+    },
+    "riba": {
+     "stage_5_finish": "2027-12-17",
+     "stage_5_status": "ASSESSED",
+     "stage_5_shift_days": 0,
+     "project_finish": {
+      "stage": "6",
+      "date": "2028-01-28",
+      "shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "reason": "An earlier stage is not assessed."
+     }
+    }
+   },
+   {
+    "strategy_id": "QD-REC-3",
+    "programme_key": "option:QD-REC-3",
+    "label": "HYPOTHETICAL crew change, durations recalculated: declared hypothetical: slab concrete placer 6 -> 8 and finisher 3 -> 4",
+    "completion": "2027-03-10T14:00:00.000Z",
+    "elapsed_minutes": 13320,
+    "recovered_minutes": 1545,
+    "cost": {
+     "status": "COMPUTED",
+     "eur": 41796.58,
+     "basis": "Material, booked crew time and booked pump time. Declared hypothetical rates. NOT APPROVED.",
+     "reason": ""
+    },
+    "cost_difference_eur": -414,
+    "scenario_cost": {
+     "status": "USER_SCENARIO",
+     "eur": 43296.58,
+     "basis": "Computed cost plus EUR 1500 entered by Test person. Invented amount for a test",
+     "reason": ""
+    },
+    "checks": [
+     {
+      "id": "concrete_finish_target",
+      "label": "Concrete structure deadline",
+      "status": "WITHIN",
+      "declared": "2027-03-12",
+      "computed": "2027-03-10T14:00:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date."
+     },
+     {
+      "id": "stage_5_start",
+      "label": "Stage 5 start",
+      "status": "WITHIN",
+      "declared": "2027-03-01",
+      "computed": "2027-03-01T08:00:00.000Z",
+      "over_minutes": null,
+      "reason": "The concrete works start within the declared Stage 5."
+     },
+     {
+      "id": "stage_5_finish",
+      "label": "Stage 5 deadline",
+      "status": "WITHIN",
+      "declared": "2027-12-17",
+      "computed": "2027-12-17",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish no later than in the baseline."
+     },
+     {
+      "id": "target_completion",
+      "label": "Project target completion",
+      "status": "NOT_ASSESSED",
+      "declared": "2028-02-25",
+      "computed": "2027-03-10T14:00:00.000Z",
+      "over_minutes": null,
+      "over_days": null,
+      "reason": "The concrete works finish by this date. The other works are not computed."
+     },
+     {
+      "id": "budget_concrete",
+      "label": "Concrete works budget, needed time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_concrete_booked",
+      "label": "Concrete works budget, booked time",
+      "status": "WITHIN",
+      "declared": 45000,
+      "computed": 41796.58,
+      "over_eur": null,
+      "reason": "The concrete cost is within this budget."
+     },
+     {
+      "id": "budget_total",
+      "label": "Total project budget",
+      "status": "NOT_ASSESSED",
+      "declared": 2500000,
+      "computed": 39496.41,
+      "over_eur": null,
+      "reason": "The concrete cost is below this budget. The cost of the other works is not computed."
+     }
+    ],
+    "selected": false,
+    "declared_extra_cost": {
+     "eur": 1500,
+     "basis": "Invented amount for a test",
+     "entered_by": "Test person",
+     "recorded_utc": "2026-12-14T16:56:18.142Z"
+    },
+    "riba": {
+     "stage_5_finish": "2027-12-17",
+     "stage_5_status": "ASSESSED",
+     "stage_5_shift_days": 0,
+     "project_finish": {
+      "stage": "6",
+      "date": "2028-01-28",
+      "shift_days": 0,
+      "status": "NOT_ASSESSED",
+      "over_days": null,
+      "reason": "An earlier stage is not assessed."
+     }
+    }
+   }
+  ],
+  "cost_history": [
+   {
+    "recorded_utc": "2026-12-14T16:56:18.142Z",
+    "entered_by": "Test person",
+    "assessment_id": "CMP-44da0d0ce643b3d6908f8ca17b75d0f0",
+    "strategy_id": "QD-REC-3",
+    "strategy_fingerprint": "e7b57c1c9f09a825ee3ec22a63eee4f3c7f3b122704577c5946550e2767dbe30",
+    "response_sha256": "27a5f5308e27c14ebbfa061b53b3e2e85cf823583e86022cb9851f94bb205c2e",
+    "extra_cost_eur": 1500,
+    "basis": "Invented amount for a test",
+    "prev_sha256": "2551fee9b443e8f18a783c961381ad085c7b908833e91fd3e549f41c3da7d068",
+    "entry_sha256": "ccc6139056eea6016dd7ce5765b329856ce69ce252430e959beb67961329aab6"
+   },
+   {
+    "recorded_utc": "2026-12-14T16:56:18.125Z",
+    "entered_by": "Test person",
+    "assessment_id": "CMP-44da0d0ce643b3d6908f8ca17b75d0f0",
+    "strategy_id": "QD-REC-2",
+    "strategy_fingerprint": "f6d16bfb051bd8475fe0cdafc7900fca65dc4a442fa6674ee6a7258935bb0de1",
+    "response_sha256": "27a5f5308e27c14ebbfa061b53b3e2e85cf823583e86022cb9851f94bb205c2e",
+    "extra_cost_eur": 400,
+    "basis": "Invented amount for a test",
+    "prev_sha256": "6a3449c0a709683cc02618e1dee190015ced2e44be6de5d8480221b18f224594",
+    "entry_sha256": "2551fee9b443e8f18a783c961381ad085c7b908833e91fd3e549f41c3da7d068"
+   },
+   {
+    "recorded_utc": "2026-12-14T16:56:18.106Z",
+    "entered_by": "Test person",
+    "assessment_id": "CMP-44da0d0ce643b3d6908f8ca17b75d0f0",
+    "strategy_id": "QD-REC-1",
+    "strategy_fingerprint": "53d4f502ace00a3589a4572a8b6282ed955bbf1654b79008273c8cab744794ad",
+    "response_sha256": "27a5f5308e27c14ebbfa061b53b3e2e85cf823583e86022cb9851f94bb205c2e",
+    "extra_cost_eur": 900,
+    "basis": "Invented amount for a test",
+    "prev_sha256": "",
+    "entry_sha256": "6a3449c0a709683cc02618e1dee190015ced2e44be6de5d8480221b18f224594"
+   }
+  ]
+ },
+ "decision": {
+  "selected": "QD-REC-2",
+  "selected_by": "Test person",
+  "recorded_utc": "2026-12-14T16:56:18.155Z",
+  "basis": "Checked in a test run",
+  "approval_status": "NOT_APPROVED",
+  "history": [
+   {
+    "recorded_utc": "2026-12-14T16:56:18.155Z",
+    "scope": "CONCRETE_ONLY",
+    "strategy_id": "QD-REC-2",
+    "selected_by": "Test person",
+    "basis": "Checked in a test run",
+    "response_sha256": "27a5f5308e27c14ebbfa061b53b3e2e85cf823583e86022cb9851f94bb205c2e",
+    "origin": "AUDIT_LOG"
+   }
+  ]
+ }
+}

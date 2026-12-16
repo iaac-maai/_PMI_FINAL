@@ -1,0 +1,3 @@
+# only for the real-R1 engine-to-adapter tests (R1 declared deps: jsonschema, ifcopenshell>=0.8)
+ifcopenshell==0.9.0.post1
+jsonschema==4.26.0

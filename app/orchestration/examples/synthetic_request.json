@@ -1,0 +1,403 @@
+{
+ "project_id": "SYNTH-P1",
+ "assessment_id": "SYNTH-ASSESS-1",
+ "input_provenance": {
+  "kind": "SYNTHETIC developer inputs",
+  "not": "a construction project"
+ },
+ "baseline": {
+  "project_id": "SYNTH-P1",
+  "revision_id": "REV-0001",
+  "role": "baseline",
+  "basis": {
+   "timezone": "UTC",
+   "origin": "2027-01-04T08:00:00Z",
+   "horizon": "2027-02-26T17:00:00Z",
+   "tick_minutes": 5
+  },
+  "calendar": {
+   "timezone": "UTC",
+   "input_state": "hypothetical_fixture",
+   "date_exceptions": [],
+   "working_windows": [
+    {
+     "weekday": 1,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 1,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 2,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 2,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 3,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 3,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 4,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 4,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 5,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 5,
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ]
+  },
+  "resources": {
+   "CREW": {
+    "capacity": 1,
+    "kind": "labour_trade",
+    "unit": "worker",
+    "input_state": "hypothetical_fixture"
+   }
+  },
+  "activities": [
+   {
+    "id": "A",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:A",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 1000
+   },
+   {
+    "id": "B",
+    "kind": "productive",
+    "duration_minutes": 180,
+    "source_ref": "SYNTH:B",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 2000
+   },
+   {
+    "id": "C",
+    "kind": "productive",
+    "duration_minutes": 240,
+    "source_ref": "SYNTH:C",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 3000
+   },
+   {
+    "id": "D",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:D",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 1500
+   }
+  ],
+  "edges": [
+   {
+    "edge_id": "E1",
+    "predecessor_id": "A",
+    "successor_id": "B",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E1"
+   },
+   {
+    "edge_id": "E2",
+    "predecessor_id": "A",
+    "successor_id": "C",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E2"
+   },
+   {
+    "edge_id": "E3",
+    "predecessor_id": "B",
+    "successor_id": "D",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E3"
+   },
+   {
+    "edge_id": "E4",
+    "predecessor_id": "C",
+    "successor_id": "D",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E4"
+   }
+  ],
+  "deadlines": []
+ },
+ "revised": {
+  "project_id": "SYNTH-P1",
+  "revision_id": "REV-0002",
+  "role": "revised",
+  "basis": {
+   "timezone": "UTC",
+   "origin": "2027-01-04T08:00:00Z",
+   "horizon": "2027-02-26T17:00:00Z",
+   "tick_minutes": 5
+  },
+  "calendar": {
+   "timezone": "UTC",
+   "input_state": "hypothetical_fixture",
+   "date_exceptions": [],
+   "working_windows": [
+    {
+     "weekday": 1,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 1,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 2,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 2,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 3,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 3,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 4,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 4,
+     "start": "13:00",
+     "end": "17:00"
+    },
+    {
+     "weekday": 5,
+     "start": "08:00",
+     "end": "12:00"
+    },
+    {
+     "weekday": 5,
+     "start": "13:00",
+     "end": "17:00"
+    }
+   ]
+  },
+  "resources": {
+   "CREW": {
+    "capacity": 1,
+    "kind": "labour_trade",
+    "unit": "worker",
+    "input_state": "hypothetical_fixture"
+   }
+  },
+  "activities": [
+   {
+    "id": "A",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:A",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 1000
+   },
+   {
+    "id": "B",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:B",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 1500
+   },
+   {
+    "id": "C",
+    "kind": "productive",
+    "duration_minutes": 240,
+    "source_ref": "SYNTH:C",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 3000
+   },
+   {
+    "id": "D",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:D",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 1500
+   },
+   {
+    "id": "E",
+    "kind": "productive",
+    "duration_minutes": 120,
+    "source_ref": "SYNTH:E",
+    "input_state": "hypothetical_fixture",
+    "resources": {
+     "CREW": 1
+    },
+    "reference_cost_eur": 800
+   }
+  ],
+  "edges": [
+   {
+    "edge_id": "E1",
+    "predecessor_id": "A",
+    "successor_id": "B",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E1"
+   },
+   {
+    "edge_id": "E2",
+    "predecessor_id": "A",
+    "successor_id": "C",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E2"
+   },
+   {
+    "edge_id": "E3",
+    "predecessor_id": "B",
+    "successor_id": "D",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E3"
+   },
+   {
+    "edge_id": "E4",
+    "predecessor_id": "C",
+    "successor_id": "D",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E4"
+   },
+   {
+    "edge_id": "E5",
+    "predecessor_id": "A",
+    "successor_id": "E",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E5"
+   },
+   {
+    "edge_id": "E6",
+    "predecessor_id": "E",
+    "successor_id": "D",
+    "relation": "FS",
+    "lag_minutes": 0,
+    "lag_basis": "elapsed",
+    "source_ref": "SYNTH:E6"
+   }
+  ],
+  "deadlines": []
+ },
+ "recovery_strategies": [
+  {
+   "strategy_id": "S-CREW2",
+   "label": "synthetic: second crew",
+   "modifications": [
+    {
+     "op": "set_resource_capacity",
+     "input_state": "hypothetical_fixture",
+     "evidence_ref": "SYNTH:STRATEGY",
+     "resource_id": "CREW",
+     "capacity": 2
+    }
+   ]
+  },
+  {
+   "strategy_id": "S-CREW2-COSTED",
+   "modifications": [
+    {
+     "op": "set_resource_capacity",
+     "input_state": "hypothetical_fixture",
+     "evidence_ref": "SYNTH:STRATEGY",
+     "resource_id": "CREW",
+     "capacity": 2
+    }
+   ],
+   "declared_additional_cost": {
+    "eur": 500,
+    "input_state": "hypothetical_fixture",
+    "evidence_ref": "SYNTH:COST"
+   }
+  },
+  {
+   "strategy_id": "S-ZERO",
+   "modifications": [
+    {
+     "op": "set_resource_capacity",
+     "input_state": "hypothetical_fixture",
+     "evidence_ref": "SYNTH:STRATEGY",
+     "resource_id": "CREW",
+     "capacity": 0
+    }
+   ]
+  }
+ ]
+}

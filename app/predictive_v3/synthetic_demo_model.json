@@ -1,0 +1,266 @@
+{
+ "schema": "pmi-synthetic-demo-model/1",
+ "model_id": "pmi-synthetic-activity-duration-demo-v1",
+ "label": "SYNTHETIC RESEARCH DEMONSTRATION \u2014 NOT VALIDATED ON REAL CONSTRUCTION DATA",
+ "provenance": {
+  "data_origin": "SYNTHETIC_GENERATED",
+  "real_construction_measurements": 0,
+  "seed": 20261216,
+  "generator": "rc15/predictive_v3/train_synthetic.py",
+  "dataset": "synthetic_training_dataset.csv",
+  "dataset_sha256": "5563d236f78b8bc3e9d8f43da0c10e385bdd612cc566ece7d701a1f78b823a70"
+ },
+ "generation_assumptions": {
+  "projects": 150,
+  "activities": 6113,
+  "activity_types": [
+   "footing",
+   "slab",
+   "column",
+   "wall",
+   "beam",
+   "stair_flight"
+  ],
+  "ifc_classes": {
+   "footing": "IfcFooting",
+   "slab": "IfcSlab",
+   "column": "IfcColumn",
+   "wall": "IfcWall",
+   "beam": "IfcBeam",
+   "stair_flight": "IfcStairFlight"
+  },
+  "volume_median_m3_lognormal_sigma_0_6": {
+   "footing": 30,
+   "slab": 45,
+   "column": 6,
+   "wall": 16,
+   "beam": 10,
+   "stair_flight": 5
+  },
+  "element_dim_m_uniform": {
+   "footing": [
+    0.5,
+    1.2
+   ],
+   "slab": [
+    0.18,
+    0.35
+   ],
+   "column": [
+    0.3,
+    0.6
+   ],
+   "wall": [
+    0.2,
+    0.4
+   ],
+   "beam": [
+    0.3,
+    0.6
+   ],
+   "stair_flight": [
+    0.15,
+    0.25
+   ]
+  },
+  "base_productivity_m3_per_crew_hour_at_8_labour_pump": {
+   "footing": 2.4,
+   "slab": 2.8,
+   "column": 0.9,
+   "wall": 1.1,
+   "beam": 1.0,
+   "stair_flight": 0.5
+  },
+  "method_factor": {
+   "pump": 1.0,
+   "crane_skip": 0.65
+  },
+  "productivity_law": "base x method x (crew/8)^0.8 x (0.85+0.05 x min(vibrators,3)) x (0.3/dim)^0.15",
+  "duration_law": "(volume / productivity / 8 h + 0.25 day set-up) x (1 + 0.03 x storey level above ground)",
+  "actual_noise": "lognormal sigma 0.15, divided by a per-project factor lognormal sigma 0.12",
+  "assumed_duration_rule": "volume / (base x method x crew/8) / 8 h (linear in crew, no set-up, no congestion)"
+ },
+ "model": {
+  "kind": "ridge regression on log(actual days), standardized features",
+  "lambda_": 0.01,
+  "lambda_cv_mae_days": {
+   "0.01": 0.4524011442299679,
+   "0.1": 0.45242018799084976,
+   "1": 0.4526118208255873,
+   "10": 0.45465596317320667,
+   "100": 0.48209082841147566
+  },
+  "features": [
+   "log_volume",
+   "log_crew",
+   "log_vibrators",
+   "log_dim",
+   "level",
+   "type_footing",
+   "type_slab",
+   "type_column",
+   "type_wall",
+   "type_beam",
+   "type_stair_flight",
+   "method_crane_skip"
+  ],
+  "standardization": {
+   "mean": [
+    2.562781812006006,
+    2.1285303704275162,
+    0.8048299414593985,
+    -1.0128741655222464,
+    3.511302918207974,
+    0.07973695026715988,
+    0.16748869708179204,
+    0.24928072338676532,
+    0.21763255240443896,
+    0.20468557336621454,
+    0.08117550349362926,
+    0.4305384299219071
+   ],
+   "sd": [
+    0.9693949157701541,
+    0.3855849713327953,
+    0.5210418514879498,
+    0.41370065242556453,
+    2.8888107895762447,
+    0.2708855285374574,
+    0.37341161494852615,
+    0.4325966310545228,
+    0.41263619007986957,
+    0.40347167215170404,
+    0.2731044519454083,
+    0.495151584136191
+   ]
+  },
+  "weights": [
+   0.8210510192054149,
+   -0.2638020753629302,
+   -0.038509106982640616,
+   0.052066358098880945,
+   0.07728769586845285,
+   -0.16159740189275368,
+   -0.2657663744196806,
+   0.10719359615457101,
+   0.037398249760381336,
+   0.06134276267362966,
+   0.20673819620083725,
+   0.1788616102703356
+  ],
+  "intercept": 0.8019612706016971,
+  "coefficient_per_unit_on_log_days": {
+   "log_volume": 0.8469726897145065,
+   "log_crew": -0.6841606778684451,
+   "log_vibrators": -0.07390789602153719,
+   "log_dim": 0.12585515104607922,
+   "level": 0.026754156467198073,
+   "type_footing": -0.596552362044724,
+   "type_slab": -0.711724980639169,
+   "type_column": 0.24779110251799616,
+   "type_wall": 0.0906325006372867,
+   "type_beam": 0.15203734712400077,
+   "type_stair_flight": 0.7569931384427333,
+   "method_crane_skip": 0.3612259679676999
+  }
+ },
+ "validation": {
+  "scheme": "project-level holdout: 120 training projects, 30 held-out projects; lambda chosen by project-level 5-fold CV inside training only",
+  "train_activities": 4866,
+  "test_activities": 1247,
+  "held_out_synthetic": {
+   "ridge_log_linear": {
+    "mae": 0.5233287229873442,
+    "rmse": 0.8589095263511335,
+    "r2": 0.8665514201428689
+   },
+   "baseline_global_mean": {
+    "mae": 1.634229299517362,
+    "rmse": 2.353983129777073,
+    "r2": -0.002364805052890384
+   },
+   "baseline_type_mean": {
+    "mae": 1.549594036348061,
+    "rmse": 2.255007502654717,
+    "r2": 0.08015405214708826
+   },
+   "baseline_assumed_duration_rule": {
+    "mae": 0.8534667201283078,
+    "rmse": 1.191529041650699,
+    "r2": 0.7431802722124471
+   }
+  },
+  "permutation_importance_mae_increase_days": {
+   "log_volume": 2.6314780113948073,
+   "log_crew": 0.5586857434943355,
+   "log_vibrators": 0.01871242047058135,
+   "log_dim": 0.038142341058532384,
+   "level": 0.04829934604605264,
+   "type_footing": 0.1915555170192756,
+   "type_slab": 0.5811627501477185,
+   "type_column": 0.09434774606655816,
+   "type_wall": 0.01246408691309786,
+   "type_beam": 0.033121377774355865,
+   "type_stair_flight": 0.23078962698005415,
+   "method_crane_skip": 0.2953591888147497
+  },
+  "test_actual_days_mean": 2.988864474739374,
+  "note": "Metrics describe recovery of the generating rules on synthetic held-out projects. They are NOT real-world accuracy."
+ },
+ "applicability": {
+  "volume_m3": [
+   0.5,
+   400
+  ],
+  "crew": [
+   4,
+   14
+  ],
+  "vibrators": [
+   1,
+   4
+  ],
+  "level": [
+   -1,
+   8
+  ],
+  "element_dim_m": {
+   "footing": [
+    0.5,
+    1.2
+   ],
+   "slab": [
+    0.18,
+    0.35
+   ],
+   "column": [
+    0.3,
+    0.6
+   ],
+   "wall": [
+    0.2,
+    0.4
+   ],
+   "beam": [
+    0.3,
+    0.6
+   ],
+   "stair_flight": [
+    0.15,
+    0.25
+   ]
+  },
+  "methods": [
+   "pump",
+   "crane_skip"
+  ],
+  "types": [
+   "footing",
+   "slab",
+   "column",
+   "wall",
+   "beam",
+   "stair_flight"
+  ]
+ }
+}

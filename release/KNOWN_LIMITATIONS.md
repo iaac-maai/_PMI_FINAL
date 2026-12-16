@@ -14,5 +14,8 @@
 Controlled verification demonstrates bounded computational behaviour, not site productivity or physical feasibility.
 
 
-- This repository contains documentation only; the integrated application, engines, tests and runtime data are not yet included.
+- The integrated application is included with engines, scheduling and Information Intelligence R1; trained research artifacts, licensed reference data and runtime data are not published. Components that need them report "not available".
 - The project film is not included; a cleaned export is awaiting integration.
+
+## Public edition limitations
+Trained research models (Duration V1, SYN-03 fitted models), licensed reference-cost data (BCCA/BEDEC/ITeC), the Observatory research-results file, Cambridge results and team portraits are not published; see [PUBLIC_EDITION.md](../docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md). Reference-based resource scenarios are not observed durations and not validated predictions. Hypothetical rates only unless the user supplies licensed data. The Environmental Intelligence engine package is not in this repository (stub-driven tests only). Install scripts were run on Windows only.

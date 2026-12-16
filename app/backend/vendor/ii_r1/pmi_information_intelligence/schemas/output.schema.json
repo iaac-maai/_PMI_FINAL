@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pmi.information_intelligence.output/1.0.0",
+  "title": "PMI Information Intelligence output",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "assessment_identity",
+    "source_revision",
+    "changed_elements",
+    "potential_requirements",
+    "affected_activities",
+    "progress_implications",
+    "riba_impacts",
+    "affected_milestones",
+    "stakeholder_responsibilities",
+    "outstanding_approvals",
+    "unresolved_mappings",
+    "evidence_status",
+    "limitations",
+    "relationships"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "pmi.information_intelligence.output/1.0.0"
+    },
+    "assessment_identity": {
+      "type": "object",
+      "required": [
+        "assessment_id",
+        "module_version",
+        "rule_set_id",
+        "rule_set_version",
+        "method"
+      ]
+    },
+    "source_revision": {
+      "type": "object",
+      "required": [
+        "revision_id",
+        "baseline_reference"
+      ]
+    },
+    "changed_elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "global_id",
+          "ifc_type",
+          "change_classification",
+          "support_state",
+          "qualification_status"
+        ]
+      }
+    },
+    "potential_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "requirement_id",
+          "requirement_origin",
+          "global_id",
+          "requirement_type",
+          "requirement_status",
+          "approval_status",
+          "derived_by_rules"
+        ],
+        "properties": {
+          "requirement_origin": {
+            "enum": [
+              "RULE_DERIVED",
+              "MANUAL",
+              "RULE_DERIVED_AND_MANUAL"
+            ]
+          }
+        }
+      }
+    },
+    "affected_activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "activity_id",
+          "requirement_ids"
+        ]
+      }
+    },
+    "progress_implications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "activity_id",
+          "progress_status",
+          "implication",
+          "rework_asserted"
+        ]
+      }
+    },
+    "riba_impacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "impact_id",
+          "riba_stage",
+          "requirement_id",
+          "rationale",
+          "unresolved_conditions"
+        ]
+      }
+    },
+    "affected_milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "milestone_id",
+          "time_impact"
+        ]
+      }
+    },
+    "stakeholder_responsibilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "requirement_id",
+          "responsible_stakeholders",
+          "access_control_enforced"
+        ]
+      }
+    },
+    "outstanding_approvals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "requirement_id",
+          "approval_status"
+        ]
+      }
+    },
+    "unresolved_mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "kind",
+          "state",
+          "reason"
+        ]
+      }
+    },
+    "evidence_status": {
+      "type": "object",
+      "required": [
+        "evidence_maturity",
+        "computational_qualification",
+        "operational_availability",
+        "display_release_permission"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "relationship_id",
+          "kind",
+          "source_id",
+          "target_id"
+        ]
+      }
+    },
+    "diagnostics": {
+      "type": "object"
+    }
+  }
+}

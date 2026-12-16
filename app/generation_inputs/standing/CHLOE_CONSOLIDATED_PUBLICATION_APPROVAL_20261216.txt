@@ -1,0 +1,51 @@
+Hey Nandini and Ahmed!
+
+CONFIRMED - Consolidated Final PMI GitHub Publication Approval.
+
+I explicitly approve the publication of all my eligible project-owned contributions and all jointly developed PMI components over which I have publication authority.
+
+This consolidated approval covers:
+
+- Complete frontend and backend source code.
+- Computational engines and intelligence modules.
+- Information Intelligence.
+- Predictive Intelligence.
+- Neural network architectures and eligible inference implementations.
+- Scheduling, CPM, CP-SAT, optimisation and recovery strategies.
+- Environmental, Cost and Decision Intelligence.
+- Project-owned IFC models and synthetic demonstration datasets.
+- Integration components, schemas and interfaces.
+- Tests, validation methodologies and eligible reference fixtures.
+- Technical documentation, research methodology and application visualizations.
+
+My objective is to publish the complete functional PMI research application, not a stripped-down version that removes the intelligence we have spent months developing.
+
+This approval covers GitHub publication, academic sharing, application execution and reproduction of the eligible research functionality, subject to the applicable repository licence and existing third-party rights.
+
+The only exceptions are genuinely restricted materials, including:
+
+- Third-party datasets and IFC models without redistribution permission.
+- Restricted licensed catalogue data.
+- Protected trained parameters and fitted artifacts without publication clearance.
+- Credentials, API keys and private information.
+- Components subject to binding local-only or other redistribution restrictions.
+
+For restricted artifacts, retain the eligible integration code, interfaces and reproduction instructions wherever possible. Do not remove entire intelligence modules simply because an associated artifact cannot be publicly distributed.
+
+I confirm that no additional file-by-file publication approval is required from me for contributions covered by this consolidated authorization.
+
+Ahmed, please provide your equivalent consolidated approval for your eligible contributions and identify any specific exceptions.
+
+Nandini, once the contributor approvals are recorded, you are authorized within my authority to prepare, commit, push and submit the final eligible application to our official IAAC GitHub repository.
+
+Claude should perform one final publication-readiness check covering repository functionality, restricted materials, credentials, dependencies and reproducibility.
+
+There is no need to reopen completed development, repeat scientific qualification, create additional release candidates or introduce another general authorization cycle.
+
+Preserve the frozen final application and recorded demonstration video.
+
+This is my consolidated publication approval for the final PMI submission. Please proceed with all eligible components and close the submission today.
+
+Thank you both for all the work we have put into PMI!
+
+Let's finalize it.

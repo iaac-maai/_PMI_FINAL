@@ -1,0 +1,293 @@
+{
+ "status": "ok",
+ "schema": "pmi-rule-graph/1",
+ "kind": "RULE_BASED",
+ "trained_model": false,
+ "label": "RULE-BASED GRAPH. NOT A TRAINED MODEL AND NOT A PREDICTION.",
+ "magnitude": "NOT_ASSESSED",
+ "schedule_effect": "NONE_APPLIED",
+ "graph_key": "03154f3dec1bada6329e37e6f353c9b289bd7b068cf9b24a40c8a5dbd73f963b",
+ "basis": {
+  "project_id": "P-T",
+  "assessment_id": "CMP-11111111111111111111111111111111",
+  "scope": "CONCRETE_ONLY",
+  "baseline_revision_id": "REV-0001",
+  "revised_revision_id": "REV-0002",
+  "baseline_file_sha256": "a",
+  "revised_file_sha256": "b",
+  "findings_fingerprint": "f1",
+  "response_sha256": "testonly-result",
+  "source_class": "LOCAL_BRIDGE_RUN",
+  "run_id": "GEN-1",
+  "selected_strategy": "T-1",
+  "findings_graph_id": "GRAPH-1"
+ },
+ "counts": {
+  "nodes": 10,
+  "edges": 10,
+  "nodes_by_type": {
+   "Activity": 2,
+   "ChangedElement": 2,
+   "ConstructionRequirement": 2,
+   "IFCElement": 2,
+   "RIBAStage": 1,
+   "RecoveryAlternative": 1
+  },
+  "edges_by_type": {
+   "AFFECTS_ACTIVITY": 2,
+   "BUILT_IN": 2,
+   "CHANGES_ACTIVITY": 1,
+   "MOVES_START": 1,
+   "PRECEDES": 1,
+   "POTENTIALLY_REQUIRES": 2,
+   "RELATES_TO_STAGE": 1
+  },
+  "changed_elements_without_activity": 1,
+  "nodes_of_another_programme_left_out": 0
+ },
+ "nodes": [
+  {
+   "node_id": "Activity:A",
+   "node_type": "Activity",
+   "source_record_id": "A",
+   "label": "TESTONLY columns",
+   "attributes": {
+    "start": "2027-03-01T08:00+00:00",
+    "finish": "2027-03-01T12:00+00:00",
+    "critical": true,
+    "float_minutes": 0,
+    "elements_total": 1
+   },
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "Activity:B",
+   "node_type": "Activity",
+   "source_record_id": "B",
+   "label": "TESTONLY beams",
+   "layer": "PROGRAMME",
+   "provenance": {
+    "source": "stored scheduling result, revised programme"
+   },
+   "approval_status": "NOT APPROVED",
+   "attributes": {
+    "start": "2027-03-03T08:00+00:00",
+    "finish": "2027-03-03T12:00+00:00",
+    "critical": false,
+    "float_minutes": 30,
+    "elements_total": 2
+   }
+  },
+  {
+   "node_id": "ChangedElement:g1",
+   "node_type": "ChangedElement",
+   "source_record_id": "g1",
+   "label": "g1",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "ChangedElement:gone",
+   "node_type": "ChangedElement",
+   "source_record_id": "gone",
+   "label": "gone",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "ConstructionRequirement:R1",
+   "node_type": "ConstructionRequirement",
+   "source_record_id": "R1",
+   "label": "R1",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "ConstructionRequirement:R2",
+   "node_type": "ConstructionRequirement",
+   "source_record_id": "R2",
+   "label": "R2",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "IFCElement:g1",
+   "node_type": "IFCElement",
+   "source_record_id": "g1",
+   "label": "g1",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "IFCElement:gone",
+   "node_type": "IFCElement",
+   "source_record_id": "gone",
+   "label": "gone",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "RIBAStage:4",
+   "node_type": "RIBAStage",
+   "source_record_id": "4",
+   "label": "4",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "node_id": "RecoveryAlternative:T-1",
+   "node_type": "RecoveryAlternative",
+   "source_record_id": "T-1",
+   "label": "T-1",
+   "layer": "RECOVERY",
+   "provenance": {
+    "source": "stored scheduling result, recovery alternatives"
+   },
+   "approval_status": "NOT APPROVED",
+   "attributes": {
+    "selected": true,
+    "schedule_impact_vs_revised": null
+   }
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "AFFECTS_ACTIVITYConstructionRequirement:R1Activity:A",
+   "edge_type": "AFFECTS_ACTIVITY",
+   "source": "ConstructionRequirement:R1",
+   "target": "Activity:A",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "edge_id": "EDGE-1FA53F4B28C8",
+   "edge_type": "BUILT_IN",
+   "source": "IFCElement:g1",
+   "target": "Activity:B",
+   "layer": "PROGRAMME",
+   "provenance": {
+    "source": "explicit element-to-activity record"
+   },
+   "attributes": {}
+  },
+  {
+   "edge_id": "EDGE-2FB72ADF2333",
+   "edge_type": "CHANGES_ACTIVITY",
+   "source": "RecoveryAlternative:T-1",
+   "target": "Activity:A",
+   "layer": "RECOVERY",
+   "provenance": {
+    "source": "modifications_applied"
+   },
+   "attributes": {
+    "operation": "set_activity_duration",
+    "duration_minutes_before": 120,
+    "duration_minutes_after": 60
+   }
+  },
+  {
+   "edge_id": "EDGE-724A463C846B",
+   "edge_type": "MOVES_START",
+   "source": "RecoveryAlternative:T-1",
+   "target": "Activity:B",
+   "layer": "RECOVERY",
+   "provenance": {
+    "source": "stored programme of the alternative"
+   },
+   "attributes": {
+    "start_before": "2027-03-03T08:00+00:00",
+    "start_after": "2027-03-02T08:00+00:00",
+    "earlier_elapsed_minutes": 1440
+   }
+  },
+  {
+   "edge_id": "EDGE-92C1770C8211",
+   "edge_type": "AFFECTS_ACTIVITY",
+   "source": "ConstructionRequirement:R1",
+   "target": "Activity:B",
+   "layer": "PROGRAMME",
+   "provenance": {
+    "source": "requirement of an element with an explicit element-to-activity record"
+   },
+   "attributes": {}
+  },
+  {
+   "edge_id": "EDGE-BC5EBAEF339A",
+   "edge_type": "BUILT_IN",
+   "source": "IFCElement:g1",
+   "target": "Activity:A",
+   "layer": "PROGRAMME",
+   "provenance": {
+    "source": "explicit element-to-activity record"
+   },
+   "attributes": {}
+  },
+  {
+   "edge_id": "EDGE-CF03C15C24BF",
+   "edge_type": "PRECEDES",
+   "source": "Activity:A",
+   "target": "Activity:B",
+   "layer": "PROGRAMME",
+   "provenance": {
+    "source": "stored scheduling result, declared dependencies"
+   },
+   "attributes": {}
+  },
+  {
+   "edge_id": "POTENTIALLY_REQUIRESChangedElement:g1ConstructionRequirement:R1",
+   "edge_type": "POTENTIALLY_REQUIRES",
+   "source": "ChangedElement:g1",
+   "target": "ConstructionRequirement:R1",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "edge_id": "POTENTIALLY_REQUIRESChangedElement:goneConstructionRequirement:R2",
+   "edge_type": "POTENTIALLY_REQUIRES",
+   "source": "ChangedElement:gone",
+   "target": "ConstructionRequirement:R2",
+   "attributes": {},
+   "layer": "FINDINGS"
+  },
+  {
+   "edge_id": "RELATES_TO_STAGEConstructionRequirement:R1RIBAStage:4",
+   "edge_type": "RELATES_TO_STAGE",
+   "source": "ConstructionRequirement:R1",
+   "target": "RIBAStage:4",
+   "attributes": {},
+   "layer": "FINDINGS"
+  }
+ ],
+ "traces": [
+  {
+   "change": "ChangedElement:g1",
+   "element": "IFCElement:g1",
+   "classification": "g1",
+   "requirements": [
+    "ConstructionRequirement:R1"
+   ],
+   "stages": [
+    "RIBAStage:4"
+   ],
+   "activities": [
+    "Activity:B",
+    "Activity:A"
+   ],
+   "alternatives": [
+    "RecoveryAlternative:T-1"
+   ]
+  },
+  {
+   "change": "ChangedElement:gone",
+   "element": "IFCElement:gone",
+   "classification": "gone",
+   "requirements": [
+    "ConstructionRequirement:R2"
+   ],
+   "stages": [],
+   "activities": [],
+   "alternatives": []
+  }
+ ],
+ "unresolved": []
+}

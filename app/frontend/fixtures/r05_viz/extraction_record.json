@@ -1,0 +1,19 @@
+{
+  "label": "VISUALIZATION ONLY - controlled synthetic fixture - not a qualified geometric comparison",
+  "outputs": {
+    "baseline": {
+      "file": "baseline_mesh.json",
+      "sha256": "701d21ec71a4406ed2222775ea60f24ebc938bb27f46a2b8be8db9772e32551c",
+      "element_count": 1,
+      "source_sha256": "07e2ee3771b0525e2ce325fa41b63ad476240c4b49f7acbcf3eab9841aac9dca",
+      "ifc_project_global_id": "0STO4akPrJMfr9CvOv6O2I"
+    },
+    "revised": {
+      "file": "revised_mesh.json",
+      "sha256": "0bf633bcd1ae5fd9cd2d596b05525184679317c07ec225eb3a2380181c521ed2",
+      "element_count": 1,
+      "source_sha256": "1afb5a4f5d9145fc94c9b9cd1b090ba6c20a2f4eac1b95749e17111c13a05ff7",
+      "ifc_project_global_id": "0STO4akPrJMfr9CvOv6O2I"
+    }
+  }
+}

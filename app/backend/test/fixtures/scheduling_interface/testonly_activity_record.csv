@@ -1,0 +1,11 @@
+id,activity,predecessors,quantity_types
+MS-010,Site set-up and substructure,,IfcFooting;IfcPile
+MS-020,Ground floor structure,MS-010,IfcSlab;IfcColumn;IfcBeam
+MS-030,Upper floors structure,MS-020,IfcSlab;IfcColumn;IfcBeam
+MS-040,Roof structure,MS-030,IfcRoof
+MS-050,Envelope walls,MS-040,IfcWall;IfcCurtainWall
+MS-060,Stairs and vertical circulation,MS-030,IfcStair;IfcRailing;IfcStairFlight
+MS-070,MEP rough-in,MS-050,IfcFlowSegment;IfcDistributionElement
+MS-080,Doors and windows installation,MS-050,IfcDoor;IfcWindow
+MS-090,Interior finishes,"MS-060,MS-070,MS-080",IfcCovering;IfcFurnishingElement
+MS-100,Inspection and handover,MS-090,

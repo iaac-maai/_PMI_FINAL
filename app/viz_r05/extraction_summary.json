@@ -1,0 +1,26 @@
+{
+ "baseline.ifc": {
+  "sha256": "07e2ee3771b0525e2ce325fa41b63ad476240c4b49f7acbcf3eab9841aac9dca",
+  "bytes": 1689,
+  "elements": 1,
+  "global_id": "3nVKJIXkDN9Qt2gbxofvH2",
+  "ifc_class": "IfcColumn",
+  "vertex_count_text": 8,
+  "face_count_text": 12,
+  "vertex_count_geom": 8,
+  "face_count_geom": 12,
+  "vertices_agree_text_vs_geom": true
+ },
+ "revised.ifc": {
+  "sha256": "1afb5a4f5d9145fc94c9b9cd1b090ba6c20a2f4eac1b95749e17111c13a05ff7",
+  "bytes": 1689,
+  "elements": 1,
+  "global_id": "3nVKJIXkDN9Qt2gbxofvH2",
+  "ifc_class": "IfcColumn",
+  "vertex_count_text": 8,
+  "face_count_text": 12,
+  "vertex_count_geom": 8,
+  "face_count_geom": 12,
+  "vertices_agree_text_vs_geom": true
+ }
+}

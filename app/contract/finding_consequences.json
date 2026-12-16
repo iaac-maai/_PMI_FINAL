@@ -1,0 +1,162 @@
+{
+ "basis": "FINDINGS_PLACED_IN_STORED_PROGRAMMES",
+ "method": "R1 rule-based findings; dates, float and critical path from the stored CPM and CP-SAT result",
+ "findings_fingerprint": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+ "magnitude": {
+  "delay": "NOT_ASSESSED",
+  "cost": "NOT_ASSESSED",
+  "probability": "NOT_ASSESSED",
+  "reason": "R1 identifies requirements; its rules state no duration, cost or likelihood"
+ },
+ "schedule_effect": "NONE_APPLIED",
+ "totals": {
+  "requirements": 3,
+  "linked": 3,
+  "on_critical": 3
+ },
+ "requirements": [
+  {
+   "requirement_type": "REINFORCEMENT_DETAILING",
+   "description": "Reinforcement detailing potentially required",
+   "disciplines": [
+    "structural"
+   ],
+   "riba_stages": [
+    4
+   ],
+   "count": 2,
+   "elements": [
+    "TEST-GID-1",
+    "TEST-GID-2"
+   ],
+   "activities": [
+    "TEST-L01-BEAM",
+    "TEST-L02-COLUMN"
+   ],
+   "unlinked": 0,
+   "first_linked_start": "2027-03-02T08:00:00+00:00",
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "responsible_assigned": false,
+   "on_critical_activities": 2
+  },
+  {
+   "requirement_type": "FORMWORK_ASSESSMENT",
+   "description": "Formwork assessment potentially required",
+   "disciplines": [
+    "construction"
+   ],
+   "riba_stages": [
+    5
+   ],
+   "count": 1,
+   "elements": [
+    "TEST-GID-2"
+   ],
+   "activities": [
+    "TEST-L02-COLUMN"
+   ],
+   "unlinked": 0,
+   "first_linked_start": "2027-03-02T12:00:00+00:00",
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "responsible_assigned": false,
+   "on_critical_activities": 1
+  }
+ ],
+ "activities": [
+  {
+   "activity_id": "TEST-L01-BEAM",
+   "start": "2027-03-02T08:00:00+00:00",
+   "finish": "2027-03-02T12:00:00+00:00",
+   "critical": true,
+   "float_minutes": 0,
+   "open_requirements": 1,
+   "elements": 1,
+   "types": [
+    {
+     "requirement_type": "REINFORCEMENT_DETAILING",
+     "count": 1
+    }
+   ],
+   "disciplines": [
+    "structural"
+   ],
+   "following_activities": 1
+  },
+  {
+   "activity_id": "TEST-L02-COLUMN",
+   "start": "2027-03-02T12:00:00+00:00",
+   "finish": "2027-03-02T14:00:00+00:00",
+   "critical": true,
+   "float_minutes": 0,
+   "open_requirements": 2,
+   "elements": 1,
+   "types": [
+    {
+     "requirement_type": "FORMWORK_ASSESSMENT",
+     "count": 1
+    },
+    {
+     "requirement_type": "REINFORCEMENT_DETAILING",
+     "count": 1
+    }
+   ],
+   "disciplines": [
+    "construction",
+    "structural"
+   ],
+   "following_activities": 0
+  }
+ ],
+ "options": [
+  {
+   "strategy_id": "TEST-OPT-1",
+   "open_requirements_on_changed_crews": 1,
+   "open_requirements_on_critical": 2,
+   "open_requirements_starting_earlier": 3,
+   "activities_moved": [
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "open_requirements": 1,
+     "start_before": "2027-03-02T08:00:00+00:00",
+     "start_after": "2027-03-01T13:00:00+00:00",
+     "earlier_minutes": 1140
+    },
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "open_requirements": 2,
+     "start_before": "2027-03-02T12:00:00+00:00",
+     "start_after": "2027-03-02T08:00:00+00:00",
+     "earlier_minutes": 240
+    }
+   ],
+   "first_linked_start": "2027-03-01T13:00:00+00:00"
+  },
+  {
+   "strategy_id": "TEST-OPT-2",
+   "open_requirements_on_changed_crews": 0,
+   "open_requirements_on_critical": 2,
+   "open_requirements_starting_earlier": 3,
+   "activities_moved": [
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "open_requirements": 1,
+     "start_before": "2027-03-02T08:00:00+00:00",
+     "start_after": "2027-03-01T11:30:00+00:00",
+     "earlier_minutes": 1230
+    },
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "open_requirements": 2,
+     "start_before": "2027-03-02T12:00:00+00:00",
+     "start_after": "2027-03-02T08:00:00+00:00",
+     "earlier_minutes": 240
+    }
+   ],
+   "first_linked_start": "2027-03-01T11:30:00+00:00"
+  }
+ ]
+}
