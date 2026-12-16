@@ -3,13 +3,13 @@
 Build date: 16 December 2026. Repository: `PMI_FINAL_GITHUB_SUBMISSION`, prepared for sharing by fork and pull request to the IAAC repository `https://github.com/iaac-maai/_PMI_FINAL`.
 
 ## Verdict
-Repository foundation is clean and passes hygiene checks. It is **documentation only**: the integrated application, engines, tests, Observatory, project film and public-release clearance are all still outstanding. Written public-release clearance from Chloe, Ahmed and Nandini is **not recorded in this repository**; publication is at the repository owner's direction. No reuse licence is granted (see `RIGHTS.md`).
+Repository foundation is clean and passes hygiene checks. It now also carries the **public edition of the integrated application** (see the integration section at the end). Still outstanding: engines, scheduling package, Information Intelligence source, Observatory explorer, project film and public-release clearance for components not owned by Chloe or Nandini. Written public-release clearance from Chloe, Ahmed and Nandini is **not recorded in this repository**; publication is at the repository owner's direction. No reuse licence is granted (see `RIGHTS.md`).
 
 ## Release identity
-No release identity exists in this repository. RC6, RC7 and RC8 statements in `release/` are team-reported (14 December 2026) and are not verified here. No application version, engine hash list or archive hash has been delivered.
+The application is RC15 Global RC3 (16 December 2026); its internal manifest is `RC15_GLOBAL_RC3_20261216.sha256` (SHA-256 `eddd55afe775e57321cc6514647409f2568ba17b4977ed7854405bf9d56c0e0f`, held by the release owner). This repository's own file manifest is `release/SHA256SUMS.txt`. RC6, RC7 and RC8 statements in `release/` remain team-reported. No engine hash list is published (engines not included).
 
 ## Test results
-No tests are included and **none were run**. No clean installation or user walkthrough was possible because no application is present. Historical test counts quoted in `release/VALIDATION_SUMMARY.md` are labelled historical.
+Public-edition tests: backend 331 tests, 325 pass, 0 fail, 6 skipped; frontend 24 of 24 scripts. Clean-clone install, launch and test were run on a disposable clone (see `release/VALIDATION_SUMMARY.md`). Historical test counts quoted there are labelled historical.
 
 ## Hygiene checks run
 | Check | Result |
@@ -22,7 +22,7 @@ No tests are included and **none were run**. No clean installation or user walkt
 | README images | 2 images, all exist: True |
 | Markdown link check, all `.md` files | 0 broken (7 links to source-archive paths converted to plain text) |
 | Restricted data, weights, archives, videos, presentations, IFC, CSV, JSON, DOCX | None present |
-| Unverified-functionality claim check | No "operable", "passes" or "deployed ML" claim; README states no application is included |
+| Unverified-functionality claim check | README claims only what the clean-clone run showed (install, launch, tests); no deployed-ML claim |
 | Allowlist comparison | Every staged file is in the file table below; no ignored file is hiding |
 
 Edits made to copied documents: one personal local path replaced by a generic statement (`docs/05_FINAL_PRESENTATION/EVIDENCE_INDEX_10_SLIDES.md`); `AGENTS.md` received a reader note; release notes, validation summary and known limitations received short appended sections; broken archive links converted to plain text; `README.md` and `CONTRIBUTING.md` updated for the collaborative fork-and-pull-request workflow. Internal handover discovery notes are not part of this repository.
@@ -60,7 +60,7 @@ Curated from the original PMI archive's `.CLAUDE` folder; full classification in
 | Excluded | local settings, proposed permissions, old hooks, verifier allowlists, integrity manifests, Playwright skills, credentials, personal paths |
 | New root files | `CLAUDE.md`; `AGENTS.md` rewritten for the collaborative repository; `.gitignore` now tracks only reviewed framework files |
 | Checks | secret scan: no matches; personal-path scan: no matches; no reference to the old private branch or to a missing manifest outside the audit table; Markdown link check: 0 broken; every skill directory has a `SKILL.md` |
-| Tests | No application tests exist or were run. The framework is documentation and agent definitions only |
+| Tests | The framework is documentation and agent definitions; the application tests are listed in `tests/README.md` |
 
 ## Intelligence Observatory visuals (added on branch `chloe/observatory-visuals`)
 Authorized by Ahmed Belahcen on 16 December 2026 for six named visual assets only (record kept internally). Source package SHA-256 and manifest entries were verified locally; only the six images were extracted.
@@ -177,3 +177,8 @@ Authorized by Ahmed Belahcen on 16 December 2026 for six named visual assets onl
 - Preserved the architecture scope disclaimer.
 - Historical ML and graph work remain labelled as research evidence only.
 - No application code, datasets, model weights, predictions or restricted numerical results were added.
+## Application integration — 16 December 2026
+- Added `app/` (public edition of RC15 Global RC3), `scripts/`, `requirements.lock.txt`, `docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md`; updated README, release documents, installation guide and third-party notices.
+- Excluded: protected fitted parameters, restricted third-party data (BCCA, BEDEC/ITeC, Cambridge numerics), IFC files, MALAGA files, team portraits, credentials, development backups and internal coordination records.
+- Withheld pending rights holders: the 29 pinned engines, scheduling package, Information Intelligence R1 source, operations contract samples.
+- Existing content preserved unchanged: Observatory visuals, architecture diagram, SPEC, academic documentation, RIGHTS.md, history.

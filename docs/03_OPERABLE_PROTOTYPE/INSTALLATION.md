@@ -1,18 +1,21 @@
-# Installation — release-dependent draft
+# Installation and launch (public edition)
 
-Do not install or run unreviewed hooks or dependencies. Obtain the eligible accepted release, its manifest and its actual dependency files. Verify identities and use the documented interpreter/environment.
+Verified from this repository on Windows 11 with Node.js 26.13.1 and CPython 3.12. The backend has **no npm dependencies**. Python dependencies are exactly locked in [`requirements.lock.txt`](../../requirements.lock.txt) (no upgrade or re-resolution).
 
-Historical CLAUDE.md describes separate BIM/ML, planning and Speckle environments and unittest. These are historical development configurations, not a confirmed RC7 installation contract.
+## Install
+- Windows: `scripts\install.cmd`
+- macOS/Linux (script not yet run on these systems): `scripts/install.sh` (`PYTHON=python3.12` to choose the interpreter)
 
-## Final release instructions to complete
-1. Record supported OS, Python/Node versions and exact dependency locks.
-2. Record backend and frontend working directories and launch commands.
-3. Document required environment variables with placeholders only.
-4. Document fixture location and how to select the Multistorey cases.
-5. Record test commands and expected results.
-6. Verify from a clean clone without private credentials or inaccessible data.
+This creates `.venv/` (git-ignored) from the lockfile.
 
-TODO: release owner supplies exact commands and ports. No guessed installation command is provided.
+## Launch
+- Windows: `scripts\start.cmd`
+- macOS/Linux: `scripts/start.sh`
 
----
-Documentation consolidation draft · 2026-12-14 · Team review required.
+Open **http://127.0.0.1:9303/** (set `PMI_BACKEND_PORT` to change the port). The server binds to the local machine only. Runtime data (projects, uploads, audit logs) is written to `runtime_data/` (git-ignored). Configuration templates: [`.env.example`](../../.env.example); no secrets are required.
+
+## Test
+`scripts/test.sh` runs the backend suite (`node --test`) and the frontend scripts. Expected result in this build: backend 331 tests, 325 pass, 0 fail, 6 skipped (they need restricted inputs that are not published); frontend 24 of 24 scripts pass (two report SKIPPED parts for unpublished samples).
+
+## Use
+Create or select a project, import a baseline and a revision IFC file and authorize each file with the in-app card, then continue through Spatial View and Model Intelligence. No IFC model is bundled; see [PUBLIC_EDITION.md](PUBLIC_EDITION.md).

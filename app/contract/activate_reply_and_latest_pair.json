@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "project_id": "TEST-PROJECT",
+ "baseline": {
+  "seq": 1,
+  "revision_id": "REV-0001",
+  "role": "baseline",
+  "file_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "original_filename": "TEST_V1.ifc",
+  "ifc_schema": "IFC4"
+ },
+ "revised": {
+  "seq": 2,
+  "revision_id": "REV-0002",
+  "role": "revised",
+  "file_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+  "original_filename": "TEST_V2.ifc",
+  "ifc_schema": "IFC4"
+ },
+ "reason_code": null
+}

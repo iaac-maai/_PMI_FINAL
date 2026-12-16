@@ -1,0 +1,22 @@
+{
+ "schema": "pmi-objectives/1",
+ "status": "OK",
+ "project_id": "MULTISTOREY-IFC4-LIVE",
+ "version": 0,
+ "current": null,
+ "entered_by": null,
+ "recorded_utc": null,
+ "roles": [
+  "Client",
+  "Architect",
+  "Structural engineer",
+  "MEP engineer",
+  "Quantity surveyor",
+  "Contractor",
+  "Project manager",
+  "BIM coordinator",
+  "Facilities manager"
+ ],
+ "notice": "Objectives declared by the project manager. They are not computed results, contracts or approvals. Names are recorded as typed.",
+ "history": []
+}

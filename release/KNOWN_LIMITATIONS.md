@@ -14,5 +14,8 @@
 Controlled verification demonstrates bounded computational behaviour, not site productivity or physical feasibility.
 
 
-- This repository contains documentation only; the integrated application, engines, tests and runtime data are not yet included.
+- The integrated application is included as a public edition; engines, scheduling, Information Intelligence source, trained models, reference data and runtime data are not included.
 - The project film is not included; a cleaned export is awaiting integration.
+
+## Public edition limitations
+Scheduling, recovery computation, Information Intelligence findings, trained research models, reference-cost data, the Observatory explorer, a demonstration IFC project and team portraits are not included; see [PUBLIC_EDITION.md](../docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md). Reference-based resource scenarios are not observed durations and not validated predictions. Hypothetical rates only unless the user supplies licensed data.

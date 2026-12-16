@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "assessments": [
+  {
+   "assessment_id": "CMP-22222222222222222222222222222222",
+   "computed_utc": "2027-01-01T09:00:00.000Z",
+   "baseline": "REV-0001",
+   "revised": "REV-0002",
+   "baseline_filename": "TEST_V1.ifc",
+   "revised_filename": "TEST_V2.ifc",
+   "counts": {},
+   "has_results": true
+  },
+  {
+   "assessment_id": "CMP-33333333333333333333333333333333",
+   "computed_utc": "2027-01-01T09:00:00.000Z",
+   "baseline": "REV-0001",
+   "revised": "REV-0003",
+   "baseline_filename": "TEST_V1.ifc",
+   "revised_filename": "TEST_V3.ifc",
+   "counts": {},
+   "has_results": true
+  }
+ ]
+}

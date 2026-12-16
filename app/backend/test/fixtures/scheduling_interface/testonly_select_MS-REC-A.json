@@ -1,0 +1,1269 @@
+{
+ "status": "SELECTED",
+ "selected_strategy": "MS-REC-A",
+ "proposed_updated_programme": {
+  "label": "Computed draft: not qualified, not approved",
+  "canonical_programme_identity": {
+   "sha256": null,
+   "status": "NOT_ESTABLISHED"
+  },
+  "approval_status": "NOT_APPROVED",
+  "programme_id": null,
+  "revision_id": "TESTONLY-REV-R+MS-REC-A",
+  "input_fingerprint_sha256": "5eabc15d366b0e0bbe0498eaf1dcdbb57b39661f3b19e7d01860226cbb9f3f1b",
+  "outstanding_gates": {
+   "G3": "engine-output independent verification NOT ESTABLISHED",
+   "G4": "authority custody NOT ESTABLISHED",
+   "G5": "applicability contract acceptance OPEN"
+  },
+  "scheduling_proof": "PROVEN_OPTIMAL",
+  "gantt_rows": [
+   {
+    "id": "MS-010",
+    "kind": "productive",
+    "start": "2027-03-01T08:00+00:00",
+    "finish": "2027-03-01T14:00+00:00",
+    "segments": [
+     [
+      "2027-03-01T08:00+00:00",
+      "2027-03-01T14:00+00:00"
+     ]
+    ],
+    "predecessors": [],
+    "resources": {
+     "CREW-STR": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-020",
+    "kind": "productive",
+    "start": "2027-03-02T08:00+00:00",
+    "finish": "2027-03-02T15:00+00:00",
+    "segments": [
+     [
+      "2027-03-02T08:00+00:00",
+      "2027-03-02T15:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-010"
+    ],
+    "resources": {
+     "CREW-STR": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-030",
+    "kind": "productive",
+    "start": "2027-03-03T08:00+00:00",
+    "finish": "2027-03-03T15:00+00:00",
+    "segments": [
+     [
+      "2027-03-03T08:00+00:00",
+      "2027-03-03T15:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-020"
+    ],
+    "resources": {
+     "CREW-STR": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-040",
+    "kind": "productive",
+    "start": "2027-03-04T08:00+00:00",
+    "finish": "2027-03-04T12:00+00:00",
+    "segments": [
+     [
+      "2027-03-04T08:00+00:00",
+      "2027-03-04T12:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-030"
+    ],
+    "resources": {
+     "CREW-STR": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-050",
+    "kind": "productive",
+    "start": "2027-03-05T08:00+00:00",
+    "finish": "2027-03-05T14:00+00:00",
+    "segments": [
+     [
+      "2027-03-05T08:00+00:00",
+      "2027-03-05T14:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-040"
+    ],
+    "resources": {
+     "CREW-ENV": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-060",
+    "kind": "productive",
+    "start": "2027-03-04T08:00+00:00",
+    "finish": "2027-03-04T12:00+00:00",
+    "segments": [
+     [
+      "2027-03-04T08:00+00:00",
+      "2027-03-04T12:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-030"
+    ],
+    "resources": {
+     "CREW-GEN": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-070",
+    "kind": "productive",
+    "start": "2027-03-08T08:00+00:00",
+    "finish": "2027-03-08T14:00+00:00",
+    "segments": [
+     [
+      "2027-03-08T08:00+00:00",
+      "2027-03-08T14:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-050"
+    ],
+    "resources": {
+     "CREW-MEP": 2,
+     "CREW-GEN": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-080",
+    "kind": "productive",
+    "start": "2027-03-08T08:00+00:00",
+    "finish": "2027-03-08T12:00+00:00",
+    "segments": [
+     [
+      "2027-03-08T08:00+00:00",
+      "2027-03-08T12:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-050"
+    ],
+    "resources": {
+     "CREW-ENV": 2,
+     "CREW-GEN": 2
+    },
+    "cpm_critical": false,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-090",
+    "kind": "productive",
+    "start": "2027-03-09T08:00+00:00",
+    "finish": "2027-03-09T14:00+00:00",
+    "segments": [
+     [
+      "2027-03-09T08:00+00:00",
+      "2027-03-09T14:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-060",
+     "MS-070",
+     "MS-080"
+    ],
+    "resources": {
+     "CREW-FIN": 2
+    },
+    "cpm_critical": true,
+    "input_state": "hypothetical_fixture"
+   },
+   {
+    "id": "MS-100",
+    "kind": "inspection",
+    "start": "2027-03-09T14:00+00:00",
+    "finish": "2027-03-09T16:00+00:00",
+    "segments": [
+     [
+      "2027-03-09T14:00+00:00",
+      "2027-03-09T16:00+00:00"
+     ]
+    ],
+    "predecessors": [
+     "MS-090"
+    ],
+    "resources": {
+     "CREW-STR": 1
+    },
+    "cpm_critical": true,
+    "input_state": "hypothetical_fixture"
+   }
+  ],
+  "unified_schedule": {
+   "contract_version": "pmi-schedule/1",
+   "project_id": "TESTONLY-PROJECT",
+   "model_version_id": null,
+   "source_ifc_sha256": null,
+   "activities": [
+    {
+     "activity_id": "MS-010",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-01T08:00+00:00",
+      "finish": "2027-03-01T14:00+00:00",
+      "late_start": "2027-03-01T10:00+00:00",
+      "late_finish": "2027-03-01T16:00+00:00",
+      "working_minutes": 360,
+      "elapsed_minutes": 360,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-01T08:00+00:00",
+      "finish": "2027-03-01T14:00+00:00",
+      "segments": [
+       [
+        "2027-03-01T08:00+00:00",
+        "2027-03-01T14:00+00:00"
+       ]
+      ],
+      "working_minutes": 360,
+      "elapsed_minutes": 360
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 12000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-010",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-020",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-02T08:00+00:00",
+      "finish": "2027-03-02T15:00+00:00",
+      "late_start": "2027-03-02T09:00+00:00",
+      "late_finish": "2027-03-02T16:00+00:00",
+      "working_minutes": 420,
+      "elapsed_minutes": 420,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-02T08:00+00:00",
+      "finish": "2027-03-02T15:00+00:00",
+      "segments": [
+       [
+        "2027-03-02T08:00+00:00",
+        "2027-03-02T15:00+00:00"
+       ]
+      ],
+      "working_minutes": 420,
+      "elapsed_minutes": 420
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 18000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-020",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-030",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-03T08:00+00:00",
+      "finish": "2027-03-03T15:00+00:00",
+      "late_start": "2027-03-03T09:00+00:00",
+      "late_finish": "2027-03-03T16:00+00:00",
+      "working_minutes": 420,
+      "elapsed_minutes": 420,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-03T08:00+00:00",
+      "finish": "2027-03-03T15:00+00:00",
+      "segments": [
+       [
+        "2027-03-03T08:00+00:00",
+        "2027-03-03T15:00+00:00"
+       ]
+      ],
+      "working_minutes": 420,
+      "elapsed_minutes": 420
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 26000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-030",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-040",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-04T08:00+00:00",
+      "finish": "2027-03-04T12:00+00:00",
+      "late_start": "2027-03-04T12:00+00:00",
+      "late_finish": "2027-03-04T16:00+00:00",
+      "working_minutes": 240,
+      "elapsed_minutes": 240,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-04T08:00+00:00",
+      "finish": "2027-03-04T12:00+00:00",
+      "segments": [
+       [
+        "2027-03-04T08:00+00:00",
+        "2027-03-04T12:00+00:00"
+       ]
+      ],
+      "working_minutes": 240,
+      "elapsed_minutes": 240
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 9000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-040",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-050",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-05T08:00+00:00",
+      "finish": "2027-03-05T14:00+00:00",
+      "late_start": "2027-03-05T10:00+00:00",
+      "late_finish": "2027-03-05T16:00+00:00",
+      "working_minutes": 360,
+      "elapsed_minutes": 360,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-05T08:00+00:00",
+      "finish": "2027-03-05T14:00+00:00",
+      "segments": [
+       [
+        "2027-03-05T08:00+00:00",
+        "2027-03-05T14:00+00:00"
+       ]
+      ],
+      "working_minutes": 360,
+      "elapsed_minutes": 360
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 21000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-050",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-060",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-04T08:00+00:00",
+      "finish": "2027-03-04T12:00+00:00",
+      "late_start": "2027-03-08T12:00+00:00",
+      "late_finish": "2027-03-08T16:00+00:00",
+      "working_minutes": 240,
+      "elapsed_minutes": 240,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-04T08:00+00:00",
+      "finish": "2027-03-04T12:00+00:00",
+      "segments": [
+       [
+        "2027-03-04T08:00+00:00",
+        "2027-03-04T12:00+00:00"
+       ]
+      ],
+      "working_minutes": 240,
+      "elapsed_minutes": 240
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 7000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-060",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-070",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-08T08:00+00:00",
+      "finish": "2027-03-08T14:00+00:00",
+      "late_start": "2027-03-08T10:00+00:00",
+      "late_finish": "2027-03-08T16:00+00:00",
+      "working_minutes": 360,
+      "elapsed_minutes": 360,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-08T08:00+00:00",
+      "finish": "2027-03-08T14:00+00:00",
+      "segments": [
+       [
+        "2027-03-08T08:00+00:00",
+        "2027-03-08T14:00+00:00"
+       ]
+      ],
+      "working_minutes": 360,
+      "elapsed_minutes": 360
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 15000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-070",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-080",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-08T08:00+00:00",
+      "finish": "2027-03-08T12:00+00:00",
+      "late_start": "2027-03-08T12:00+00:00",
+      "late_finish": "2027-03-08T16:00+00:00",
+      "working_minutes": 240,
+      "elapsed_minutes": 240,
+      "cpm_critical": false
+     },
+     "optimized": {
+      "start": "2027-03-08T08:00+00:00",
+      "finish": "2027-03-08T12:00+00:00",
+      "segments": [
+       [
+        "2027-03-08T08:00+00:00",
+        "2027-03-08T12:00+00:00"
+       ]
+      ],
+      "working_minutes": 240,
+      "elapsed_minutes": 240
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 8000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-080",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-090",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "productive",
+     "baseline": {
+      "start": "2027-03-09T08:00+00:00",
+      "finish": "2027-03-09T14:00+00:00",
+      "late_start": "2027-03-09T08:00+00:00",
+      "late_finish": "2027-03-09T14:00+00:00",
+      "working_minutes": 360,
+      "elapsed_minutes": 360,
+      "cpm_critical": true
+     },
+     "optimized": {
+      "start": "2027-03-09T08:00+00:00",
+      "finish": "2027-03-09T14:00+00:00",
+      "segments": [
+       [
+        "2027-03-09T08:00+00:00",
+        "2027-03-09T14:00+00:00"
+       ]
+      ],
+      "working_minutes": 360,
+      "elapsed_minutes": 360
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": 14000,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-090",
+     "selected_mode": null
+    },
+    {
+     "activity_id": "MS-100",
+     "reference_id": null,
+     "ifc_global_id": null,
+     "canonical_element_id": null,
+     "work_package_id": null,
+     "kind": "inspection",
+     "baseline": {
+      "start": "2027-03-09T14:00+00:00",
+      "finish": "2027-03-09T16:00+00:00",
+      "late_start": "2027-03-09T14:00+00:00",
+      "late_finish": "2027-03-09T16:00+00:00",
+      "working_minutes": 120,
+      "elapsed_minutes": 120,
+      "cpm_critical": true
+     },
+     "optimized": {
+      "start": "2027-03-09T14:00+00:00",
+      "finish": "2027-03-09T16:00+00:00",
+      "segments": [
+       [
+        "2027-03-09T14:00+00:00",
+        "2027-03-09T16:00+00:00"
+       ]
+      ],
+      "working_minutes": 120,
+      "elapsed_minutes": 120
+     },
+     "input_state": "hypothetical_fixture",
+     "approval_ids": [],
+     "direct_reference_cost_eur": null,
+     "engineering_quantity": null,
+     "evidence_ref": "HYP-MS:MS-100",
+     "selected_mode": null
+    }
+   ],
+   "work_packages": [],
+   "element_quantities": [],
+   "dependencies": [
+    {
+     "predecessor": "MS-010",
+     "successor": "MS-020",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-020",
+     "successor": "MS-030",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-030",
+     "successor": "MS-040",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-040",
+     "successor": "MS-050",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-030",
+     "successor": "MS-060",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-050",
+     "successor": "MS-070",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-050",
+     "successor": "MS-080",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-060",
+     "successor": "MS-090",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-070",
+     "successor": "MS-090",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-080",
+     "successor": "MS-090",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    },
+    {
+     "predecessor": "MS-090",
+     "successor": "MS-100",
+     "relation": "FS",
+     "lag_minutes": 0,
+     "lag_basis": "elapsed",
+     "rule_id": "HYP-MS:SEQUENCE"
+    }
+   ],
+   "cpm": {
+    "critical_activity_ids": [
+     "MS-090",
+     "MS-100"
+    ],
+    "critical_edges": [
+     {
+      "predecessor_id": "MS-090",
+      "successor_id": "MS-100",
+      "relation": "FS",
+      "lag_minutes": 0,
+      "lag_basis": "elapsed",
+      "edge_id": "E11",
+      "source_ref": "HYP-MS:SEQUENCE",
+      "scheduled_lag_minutes": 0,
+      "calendar_gap_minutes": 0
+     }
+    ],
+    "makespan_minutes": 12000
+   },
+   "proof": {
+    "status": "OPTIMAL",
+    "solver_status": "OPTIMAL",
+    "solver_scope": "controlled",
+    "schedule_scope": "complete_project",
+    "project_makespan_minutes": 12000,
+    "makespan_by_scope_minutes": {
+     "complete_project": 12000
+    },
+    "lower_bound_minutes": 12000,
+    "optimality_gap": 0.0,
+    "optimality_gap_minutes": 0,
+    "timestamp_source": "secondary",
+    "runtime_seconds": 1.5128007,
+    "primary_runtime_seconds": 1.4360471000000001,
+    "secondary_runtime_seconds": 0.0767536,
+    "diagnostic_runtime_seconds": 0.0
+   },
+   "diagnostic": null,
+   "internal_timestamp_validated": true,
+   "blocked_activities": {},
+   "conditional_activities": [],
+   "reservations": [],
+   "reservation_declarations": [],
+   "resource_occupancy": [
+    {
+     "resource_id": "CREW-STR",
+     "holder_id": "MS-010",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-01T08:00+00:00",
+     "finish": "2027-03-01T14:00+00:00"
+    },
+    {
+     "resource_id": "CREW-STR",
+     "holder_id": "MS-020",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-02T08:00+00:00",
+     "finish": "2027-03-02T15:00+00:00"
+    },
+    {
+     "resource_id": "CREW-STR",
+     "holder_id": "MS-030",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-03T08:00+00:00",
+     "finish": "2027-03-03T15:00+00:00"
+    },
+    {
+     "resource_id": "CREW-STR",
+     "holder_id": "MS-040",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00"
+    },
+    {
+     "resource_id": "CREW-ENV",
+     "holder_id": "MS-050",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-05T08:00+00:00",
+     "finish": "2027-03-05T14:00+00:00"
+    },
+    {
+     "resource_id": "CREW-GEN",
+     "holder_id": "MS-060",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-04T08:00+00:00",
+     "finish": "2027-03-04T12:00+00:00"
+    },
+    {
+     "resource_id": "CREW-MEP",
+     "holder_id": "MS-070",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T14:00+00:00"
+    },
+    {
+     "resource_id": "CREW-GEN",
+     "holder_id": "MS-070",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T14:00+00:00"
+    },
+    {
+     "resource_id": "CREW-ENV",
+     "holder_id": "MS-080",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T12:00+00:00"
+    },
+    {
+     "resource_id": "CREW-GEN",
+     "holder_id": "MS-080",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-08T08:00+00:00",
+     "finish": "2027-03-08T12:00+00:00"
+    },
+    {
+     "resource_id": "CREW-FIN",
+     "holder_id": "MS-090",
+     "occupancy_basis": "working_time",
+     "demand": 2,
+     "unit": "worker",
+     "start": "2027-03-09T08:00+00:00",
+     "finish": "2027-03-09T14:00+00:00"
+    },
+    {
+     "resource_id": "CREW-STR",
+     "holder_id": "MS-100",
+     "occupancy_basis": "working_time",
+     "demand": 1,
+     "unit": "worker",
+     "start": "2027-03-09T14:00+00:00",
+     "finish": "2027-03-09T16:00+00:00"
+    }
+   ],
+   "resource_conflicts": [],
+   "resource_input": {
+    "CREW-STR": {
+     "resource_id": "CREW-STR",
+     "display_name": "CREW-STR",
+     "capacity": 4,
+     "calendar": "project",
+     "kind": "labour_trade",
+     "unit": "worker",
+     "evidence_ref": "HYP-MS:CHLOE-AUTHORIZED-HYPOTHETICAL-REGISTER",
+     "input_state": "hypothetical_fixture"
+    },
+    "CREW-ENV": {
+     "resource_id": "CREW-ENV",
+     "display_name": "CREW-ENV",
+     "capacity": 2,
+     "calendar": "project",
+     "kind": "labour_trade",
+     "unit": "worker",
+     "evidence_ref": "HYP-MS:CHLOE-AUTHORIZED-HYPOTHETICAL-REGISTER",
+     "input_state": "hypothetical_fixture"
+    },
+    "CREW-MEP": {
+     "resource_id": "CREW-MEP",
+     "display_name": "CREW-MEP",
+     "capacity": 2,
+     "calendar": "project",
+     "kind": "labour_trade",
+     "unit": "worker",
+     "evidence_ref": "HYP-MS:CHLOE-AUTHORIZED-HYPOTHETICAL-REGISTER",
+     "input_state": "hypothetical_fixture"
+    },
+    "CREW-GEN": {
+     "resource_id": "CREW-GEN",
+     "display_name": "CREW-GEN",
+     "capacity": 4,
+     "calendar": "project",
+     "kind": "labour_trade",
+     "unit": "worker",
+     "evidence_ref": "HYP-MS:CHLOE-AUTHORIZED-HYPOTHETICAL-REGISTER",
+     "input_state": "hypothetical_fixture"
+    },
+    "CREW-FIN": {
+     "resource_id": "CREW-FIN",
+     "display_name": "CREW-FIN",
+     "capacity": 2,
+     "calendar": "project",
+     "kind": "labour_trade",
+     "unit": "worker",
+     "evidence_ref": "HYP-MS:CHLOE-AUTHORIZED-HYPOTHETICAL-REGISTER",
+     "input_state": "hypothetical_fixture"
+    }
+   },
+   "supply": {
+    "supply_by_activity": [],
+    "supply_by_source": [],
+    "supply_checks": [],
+    "supply_totals": null
+   },
+   "cost": {
+    "scope": "direct_reference_only"
+   },
+   "pending_approvals": [
+    {
+     "approval_id": "SYNTH-TEST-00",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-01",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-02",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-03",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-04",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-05",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-06",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-07",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-08",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-09",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-10",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-11",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-12",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-13",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-14",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-15",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-16",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-17",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-18",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-19",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-20",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-21",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-22",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-23",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-24",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-25",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-26",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-27",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-28",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-29",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-30",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-31",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-32",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-33",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-34",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-35",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-36",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-37",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-38",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-39",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-40",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-41",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-42",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-43",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-44",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-45",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-46",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-47",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-48",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-49",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-50",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-51",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-52",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-53",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-54",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-55",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-56",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-57",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-58",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-59",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-60",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-61",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-62",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-63",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-64",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-65",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-66",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-67",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-68",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-69",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-70",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-71",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-72",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-73",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-74",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-75",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-76",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-77",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-78",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-79",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-80",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-81",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-82",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-83",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-84",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-85",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-86",
+     "status": "PENDING"
+    },
+    {
+     "approval_id": "SYNTH-TEST-87",
+     "status": "PENDING"
+    }
+   ],
+   "fixture_exceptions": [],
+   "events": {
+    "inspection_pass_events": null,
+    "strength_events": null,
+    "release_events": null
+   },
+   "evidence": {
+    "input_fingerprint_sha256": "5eabc15d366b0e0bbe0498eaf1dcdbb57b39661f3b19e7d01860226cbb9f3f1b",
+    "revision_id": "TESTONLY-REV-R+MS-REC-A"
+   },
+   "real_project_eligible": false
+  },
+  "strategy_id": "MS-REC-A",
+  "derived_from": {
+   "project_id": "TESTONLY-PROJECT",
+   "baseline_revision_id": "TESTONLY-REV-B",
+   "revised_revision_id": "TESTONLY-REV-R"
+  },
+  "qualification_status": "PENDING",
+  "overwrites_existing_programme": false,
+  "selection_record": {
+   "strategy_id": "MS-REC-A",
+   "selected_by": "TESTONLY-user",
+   "basis": "TESTONLY explicit selection"
+  }
+ }
+}

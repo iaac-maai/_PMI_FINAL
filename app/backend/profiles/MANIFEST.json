@@ -1,0 +1,10 @@
+{
+  "directory": "backend/profiles",
+  "custodian": "Claude 11 (operational custody only; no engineering approval or release authority)",
+  "technical_definitions": "Claude 4",
+  "independent_verification": "Claude 5",
+  "coordination": "Claude 12",
+  "admitted_profiles": [],
+  "removal_status": "No profile admitted. Every dependency removal is refused (EDIT_PROFILE_UNRESOLVED).",
+  "file_naming": "<sha256 of canonical profile JSON>.json"
+}

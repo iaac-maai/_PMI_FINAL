@@ -14,8 +14,7 @@ IAAC · Master in AI for Architecture and the Built Environment · MaAI01 Operab
   <img src="docs/images/pmi-research-positioning.webp" alt="PMI research positioning across four construction lifecycle stages, with Stage 02, Procurement and Off-Site Manufacturing, as the primary research focus" width="100%">
 </p>
 
-> **Repository restructuring is complete. Final application integration and clean-clone verification are in progress.**
-> This repository currently holds documentation, specifications and integration contracts. It contains no runnable application yet. See [Integration status](#21-integration-status).
+> **The integrated PMI application (final release candidate RC15 Global RC3) is included in [`app/`](app/) as a public edition.** It runs locally with `scripts/install` and `scripts/start`. Components that still await their rights holders (engines, scheduling package, Information Intelligence source, trained models, reference data) are not included; see [PUBLIC_EDITION.md](docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md) and [Integration status](#21-integration-status).
 
 ## 2. Research context and lifecycle position
 PMI began in **Stage 02, Procurement and Off-Site Manufacturing**, with upstream design information and downstream site execution as connected contexts. It does not track suppliers or factory production. Operation and end-of-life are outside the current scope.
@@ -115,12 +114,12 @@ Baseline: about 202.902 m³ concrete, 3,165 min aggregate working time, €37,64
 Historical duration research compared a small multilayer perceptron with Ridge regression and a mean baseline. Under the reported grouped evaluation, Ridge was ahead of the MLP on mean MAE and RMSE; this does not establish general superiority, and the data limitations prevent a defensible claim of generalisable live prediction. For these reasons the prototype uses explicit rules, CPM, CP-SAT and human decisions. No numerical tables are reproduced here; see [AI and non-AI methods](docs/02_TECHNICAL_DOCUMENTATION/AI_AND_NON_AI_METHODS.md).
 
 ## 14. Installation status
-**No installation or launch commands are given.** There is no delivered application in this repository to take them from. They will be added only after a verified application is integrated. See the [installation notes](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md).
+**Install:** `scripts\install.cmd` (Windows) or `scripts/install.sh`; **launch:** `scripts\start.cmd` or `scripts/start.sh`, then open http://127.0.0.1:9303/. Requires Node.js (no npm packages) and Python 3.12 (exact lockfile `requirements.lock.txt`). No IFC model is bundled. Details and what the public edition does not include: [installation](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md), [public edition](docs/03_OPERABLE_PROTOTYPE/PUBLIC_EDITION.md). See also the [installation notes](docs/03_OPERABLE_PROTOTYPE/INSTALLATION.md).
 
 ## 15. Testing and verification status
-- No tests are included and **none were run** for this repository build.
+- Public-edition tests (`scripts/test.sh`): backend 331 tests, 325 pass, 0 fail, 6 skipped; frontend 24 of 24 scripts (two with parts skipped for unpublished samples). Run by the release owner on a clean clone; independent verification of this exact build is pending.
 - Historical reports (for example 37 repository tests for Information Intelligence, 38 for Graph R2) belong to different scopes and must not be summed. See the [validation summary](release/VALIDATION_SUMMARY.md).
-- Clean-clone execution and independent verification of the integrated release are pending.
+- An independent review confirmed the eligible files are unchanged from the frozen release candidate; the public edition is a subset and carries its own manifest (`release/SHA256SUMS.txt`).
 - Claim levels are kept apart: developer-tested, independently verified, demonstrated, historical.
 
 ## 16. Known limitations
@@ -131,10 +130,11 @@ Synthetic, concrete-only scenarios; hypothetical durations and costs; no enginee
 README.md  AGENTS.md  CLAUDE.md  CONTRIBUTING.md  RIGHTS.md  CITATION.cff
 .claude/     reviewed Claude Code framework: subagents and pmi-* skills
 SPEC/        specifications, constitution, data contracts, acceptance criteria
-app/         integration point (empty): final frontend and backend
-pmi_core/    integration point (empty): computational engines
-scripts/     integration point (empty): install and launch scripts
-tests/       integration point (empty): tests
+app/         PMI application, public edition: backend, frontend, engine, registry, test contracts
+pmi_core/    computational engines: not published (rights holders pending), README only
+scripts/     install, start and test scripts
+tests/       pointer to the tests that live beside the code in app/
+requirements.lock.txt   exact Python dependency lock
 examples/    Multistorey example documentation
 docs/        academic deliverables, images, media status, integration requirements
 release/     release notes, validation, limitations, notices, integration status
@@ -166,10 +166,10 @@ Cite using [CITATION.cff](CITATION.cff). This is an academic research project; c
 | Component | Owner | Current status | Required evidence |
 |---|---|---|---|
 | Repository and academic documentation | Chloe | In progress | Final audit |
-| Integrated application | Nandini | Awaiting authoritative package | Clean-clone verification |
-| Intelligence Observatory | Ahmed | Awaiting authoritative package | Build, identity and rights |
+| Integrated application | Nandini | Included as public edition (RC15 Global RC3); engines and scheduling package pending rights holders | Independent verification of this build |
+| Intelligence Observatory | Ahmed | Six authorised visuals included (`docs/images/observatory/`); explorer not included | Build, identity and rights for the rest |
 | Project film | Ahmed | Raw recording available | Clean 16:9 export |
-| Public-release clearance | Team | Pending | Written confirmation |
+| Public-release clearance | Team | Chloe: project-level written approval; Nandini: approval for her own contributions (16 Dec); Ahmed: six visuals only | Written confirmation per remaining component |
 
 Details: [release/INTEGRATION_STATUS.md](release/INTEGRATION_STATUS.md).
 

@@ -1,6 +1,6 @@
 # Integration requirements: Nandini Sunil Rathod (integrated application)
 
-Status: **awaiting authoritative package.** Nothing described here is present in this repository yet. This file defines what must arrive, where it goes, and what evidence is needed before the README may call the application operable.
+Status: **partly delivered.** See [release/INTEGRATION_STATUS.md](../../release/INTEGRATION_STATUS.md) for what is present. This file defines what must arrive, where it goes, and what evidence is needed before the README may call the application operable.
 
 ## Deliverables and target locations
 | # | Item | Target | Evidence required on receipt |

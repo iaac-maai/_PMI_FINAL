@@ -17,4 +17,7 @@ Verify 29 engine hashes before/after, actual IFC quantity-to-builder execution, 
 
 
 ## This repository build
-No application, engine or test code is present, and no tests were run for this build. The only checks performed were repository hygiene checks (secret scan, personal-path scan, file-size check, link and image check); results are in `FINAL_SUBMISSION_AUDIT.md`. Clean-clone execution is pending.
+Repository hygiene checks (secret scan, personal-path scan, file-size check, link and image check) are in `FINAL_SUBMISSION_AUDIT.md`. The application checks for this build are in the next section.
+
+## Public edition checks (16 December 2026)
+Run by the release owner on a staged copy: install from `requirements.lock.txt` into a fresh `.venv`: passed; launch and page walkthrough (landing, Projects, Spatial, Model, Construction, Predictive, Decision, Project Management, RACI, About) on a fresh store: all pages rendered with no console error or failed request; `scripts/test.sh`: backend 331 tests, 325 pass, 0 fail, 6 skipped; frontend 24 of 24. Not done: run on macOS/Linux, full IFC walkthrough (no IFC model is published), independent verification of this staged copy (handover to Codex pending), 29-engine hash check (engines not published). These counts are for this scope only.

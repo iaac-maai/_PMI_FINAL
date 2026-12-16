@@ -1,0 +1,170 @@
+{
+ "basis": "READ_FROM_STORED_PROGRAMMES",
+ "window_minutes": 480,
+ "options": [
+  {
+   "strategy_id": "TEST-OPT-1",
+   "crew_changes": [
+    {
+     "category": "beam",
+     "kind": "labour",
+     "trade": "CONCRETE_PLACER",
+     "before": 2,
+     "after": 3
+    }
+   ],
+   "working_minutes_before": 660,
+   "working_minutes_after": 585,
+   "working_minutes_saved": 75,
+   "completion_before": "2027-03-02T14:00:00+00:00",
+   "completion_after": "2027-03-02T10:00:00+00:00",
+   "completion_earlier_minutes": 240,
+   "working_days_before": 2,
+   "working_days_after": 2,
+   "activities": [
+    {
+     "activity_id": "TEST-L01-COLUMN",
+     "effect": "UNCHANGED",
+     "minutes_before": 300,
+     "minutes_after": 300,
+     "start_before": "2027-03-01T08:00:00+00:00",
+     "start_after": "2027-03-01T08:00:00+00:00",
+     "finish_before": "2027-03-01T13:00:00+00:00",
+     "finish_after": "2027-03-01T13:00:00+00:00"
+    },
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "effect": "CREW_CHANGED",
+     "minutes_before": 240,
+     "minutes_after": 165,
+     "start_before": "2027-03-02T08:00:00+00:00",
+     "start_after": "2027-03-01T13:00:00+00:00",
+     "finish_before": "2027-03-02T12:00:00+00:00",
+     "finish_after": "2027-03-01T15:45:00+00:00"
+    },
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "effect": "MOVED",
+     "minutes_before": 120,
+     "minutes_after": 120,
+     "start_before": "2027-03-02T12:00:00+00:00",
+     "start_after": "2027-03-02T08:00:00+00:00",
+     "finish_before": "2027-03-02T14:00:00+00:00",
+     "finish_after": "2027-03-02T10:00:00+00:00"
+    }
+   ],
+   "day_breaks_removed": [
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "after": "TEST-L01-COLUMN",
+     "minutes_left": 180,
+     "minutes_needed": 240,
+     "reason": "DOES_NOT_FIT_IN_DAY",
+     "minutes_left_after": 180,
+     "minutes_needed_after": 165
+    }
+   ],
+   "day_breaks_added": [
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "after": "TEST-L01-BEAM",
+     "minutes_left": 15,
+     "minutes_needed": 120,
+     "reason": "DOES_NOT_FIT_IN_DAY"
+    }
+   ],
+   "checks": {
+    "programme_validated": true,
+    "proven_shortest": true,
+    "resource_conflicts": 0,
+    "capacity": "PASS",
+    "deadline": "NOT_DECLARED"
+   },
+   "same_completion_as": [
+    "TEST-OPT-2"
+   ]
+  },
+  {
+   "strategy_id": "TEST-OPT-2",
+   "crew_changes": [
+    {
+     "category": "column",
+     "kind": "labour",
+     "trade": "CONCRETE_PLACER",
+     "before": 2,
+     "after": 3
+    }
+   ],
+   "working_minutes_before": 660,
+   "working_minutes_after": 570,
+   "working_minutes_saved": 90,
+   "completion_before": "2027-03-02T14:00:00+00:00",
+   "completion_after": "2027-03-02T10:00:00+00:00",
+   "completion_earlier_minutes": 240,
+   "working_days_before": 2,
+   "working_days_after": 2,
+   "activities": [
+    {
+     "activity_id": "TEST-L01-COLUMN",
+     "effect": "CREW_CHANGED",
+     "minutes_before": 300,
+     "minutes_after": 210,
+     "start_before": "2027-03-01T08:00:00+00:00",
+     "start_after": "2027-03-01T08:00:00+00:00",
+     "finish_before": "2027-03-01T13:00:00+00:00",
+     "finish_after": "2027-03-01T11:30:00+00:00"
+    },
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "effect": "MOVED",
+     "minutes_before": 240,
+     "minutes_after": 240,
+     "start_before": "2027-03-02T08:00:00+00:00",
+     "start_after": "2027-03-01T11:30:00+00:00",
+     "finish_before": "2027-03-02T12:00:00+00:00",
+     "finish_after": "2027-03-01T15:30:00+00:00"
+    },
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "effect": "MOVED",
+     "minutes_before": 120,
+     "minutes_after": 120,
+     "start_before": "2027-03-02T12:00:00+00:00",
+     "start_after": "2027-03-02T08:00:00+00:00",
+     "finish_before": "2027-03-02T14:00:00+00:00",
+     "finish_after": "2027-03-02T10:00:00+00:00"
+    }
+   ],
+   "day_breaks_removed": [
+    {
+     "activity_id": "TEST-L01-BEAM",
+     "after": "TEST-L01-COLUMN",
+     "minutes_left": 180,
+     "minutes_needed": 240,
+     "reason": "DOES_NOT_FIT_IN_DAY",
+     "minutes_left_after": 270,
+     "minutes_needed_after": 240
+    }
+   ],
+   "day_breaks_added": [
+    {
+     "activity_id": "TEST-L02-COLUMN",
+     "after": "TEST-L01-BEAM",
+     "minutes_left": 30,
+     "minutes_needed": 120,
+     "reason": "DOES_NOT_FIT_IN_DAY"
+    }
+   ],
+   "checks": {
+    "programme_validated": true,
+    "proven_shortest": true,
+    "resource_conflicts": 0,
+    "capacity": "PASS",
+    "deadline": "NOT_DECLARED"
+   },
+   "same_completion_as": [
+    "TEST-OPT-1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1176 @@
+{
+ "schema": "pmi-raci/1",
+ "status": "OK",
+ "project_id": "MULTISTOREY-IFC4-LIVE",
+ "assessment_id": "CMP-882d41b3a467d1d903a21527e32d499d",
+ "response_sha256": "9040884537417b3fc201f82ca35d90cf598dca1378910468e679937eb433c84a",
+ "findings_fingerprint": "f2d404fae13adc29def1eeed371d59e650778fc2cef6b83831e3684a2a9eebbb",
+ "selected_strategy": null,
+ "roles": [
+  "Client",
+  "Architect",
+  "Structural engineer",
+  "MEP engineer",
+  "Quantity surveyor",
+  "Contractor",
+  "Project manager",
+  "BIM coordinator",
+  "Facilities manager"
+ ],
+ "letters": [
+  "R",
+  "A",
+  "C",
+  "I"
+ ],
+ "levels": [
+  "requirement_type",
+  "activity",
+  "stage"
+ ],
+ "review_statuses": [
+  "proposed",
+  "assigned",
+  "in_review",
+  "completed",
+  "dismissed"
+ ],
+ "rows": [
+  {
+   "level": "requirement_type",
+   "item_key": "CONCRETE_QUANTITY_ASSESSMENT",
+   "label": "Concrete quantity assessment potentially required",
+   "disciplines_named_by_rule": [
+    "cost/quantity"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "4",
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "CONSTRUCTION_SEQUENCING_REVIEW",
+   "label": "Construction sequencing review potentially required",
+   "disciplines_named_by_rule": [
+    "construction"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "ENGINEERING_APPROVAL",
+   "label": "Engineering approval potentially required",
+   "disciplines_named_by_rule": [
+    "structural"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "4"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "FORMWORK_ASSESSMENT",
+   "label": "Formwork assessment potentially required",
+   "disciplines_named_by_rule": [
+    "construction"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "4",
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "INSPECTION",
+   "label": "Inspection potentially required",
+   "disciplines_named_by_rule": [
+    "quality"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "PROCUREMENT_REVIEW",
+   "label": "Procurement review potentially required",
+   "disciplines_named_by_rule": [
+    "procurement"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "REINFORCEMENT_DETAILING",
+   "label": "Reinforcement detailing potentially required",
+   "disciplines_named_by_rule": [
+    "structural"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "4"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "TECHNICAL_DESIGN_REVIEW",
+   "label": "Technical design review potentially required",
+   "disciplines_named_by_rule": [
+    "design"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "3",
+    "4"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "requirement_type",
+   "item_key": "TEMPORARY_WORKS_ASSESSMENT",
+   "label": "Temporary works assessment potentially required",
+   "disciplines_named_by_rule": [
+    "construction"
+   ],
+   "open_requirements": 30,
+   "riba_stages": [
+    "4",
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    },
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "without_activity": 0,
+   "requirement_status": [
+    "RULE_DERIVED_POTENTIAL"
+   ],
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ],
+   "review_status": "proposed"
+  },
+  {
+   "level": "activity",
+   "item_key": "CONC-L04-COLUMN-C30/37-P01",
+   "label": "CONC-L04-COLUMN-C30/37-P01",
+   "disciplines_named_by_rule": [
+    "construction",
+    "cost/quantity",
+    "design",
+    "procurement",
+    "quality",
+    "structural"
+   ],
+   "open_requirements": 108,
+   "requirement_types": [
+    "CONCRETE_QUANTITY_ASSESSMENT",
+    "CONSTRUCTION_SEQUENCING_REVIEW",
+    "ENGINEERING_APPROVAL",
+    "FORMWORK_ASSESSMENT",
+    "INSPECTION",
+    "PROCUREMENT_REVIEW",
+    "REINFORCEMENT_DETAILING",
+    "TECHNICAL_DESIGN_REVIEW",
+    "TEMPORARY_WORKS_ASSESSMENT"
+   ],
+   "riba_stages": [],
+   "elements": [],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-COLUMN-C30/37-P01",
+     "revised_start": "2027-03-12T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-12T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-12T08:00+00:00"
+   },
+   "critical": false,
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "activity",
+   "item_key": "CONC-L04-BEAM-C30/37-P01",
+   "label": "CONC-L04-BEAM-C30/37-P01",
+   "disciplines_named_by_rule": [
+    "construction",
+    "cost/quantity",
+    "design",
+    "procurement",
+    "quality",
+    "structural"
+   ],
+   "open_requirements": 153,
+   "requirement_types": [
+    "CONCRETE_QUANTITY_ASSESSMENT",
+    "CONSTRUCTION_SEQUENCING_REVIEW",
+    "ENGINEERING_APPROVAL",
+    "FORMWORK_ASSESSMENT",
+    "INSPECTION",
+    "PROCUREMENT_REVIEW",
+    "REINFORCEMENT_DETAILING",
+    "TECHNICAL_DESIGN_REVIEW",
+    "TEMPORARY_WORKS_ASSESSMENT"
+   ],
+   "riba_stages": [],
+   "elements": [],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-BEAM-C30/37-P01",
+     "revised_start": "2027-03-15T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-15T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-15T08:00+00:00"
+   },
+   "critical": false,
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "activity",
+   "item_key": "CONC-L04-SLAB-C30/37-P01",
+   "label": "CONC-L04-SLAB-C30/37-P01",
+   "disciplines_named_by_rule": [
+    "construction",
+    "cost/quantity",
+    "design",
+    "procurement",
+    "quality",
+    "structural"
+   ],
+   "open_requirements": 9,
+   "requirement_types": [
+    "CONCRETE_QUANTITY_ASSESSMENT",
+    "CONSTRUCTION_SEQUENCING_REVIEW",
+    "ENGINEERING_APPROVAL",
+    "FORMWORK_ASSESSMENT",
+    "INSPECTION",
+    "PROCUREMENT_REVIEW",
+    "REINFORCEMENT_DETAILING",
+    "TECHNICAL_DESIGN_REVIEW",
+    "TEMPORARY_WORKS_ASSESSMENT"
+   ],
+   "riba_stages": [],
+   "elements": [],
+   "activities": [
+    {
+     "activity_id": "CONC-L04-SLAB-C30/37-P01",
+     "revised_start": "2027-03-16T08:00+00:00",
+     "proposed_start": null
+    }
+   ],
+   "review_dates": {
+    "revised": "2027-03-16T08:00+00:00",
+    "proposed": null,
+    "review_before": "2027-03-16T08:00+00:00"
+   },
+   "critical": true,
+   "approval_status": [
+    "NOT APPROVED"
+   ],
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "0",
+   "label": "Stage 0: Strategic Definition",
+   "open_requirements": 0,
+   "requirement_types": [],
+   "riba_stages": [
+    "0"
+   ],
+   "elements": [],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "1",
+   "label": "Stage 1: Preparation and Briefing",
+   "open_requirements": 0,
+   "requirement_types": [],
+   "riba_stages": [
+    "1"
+   ],
+   "elements": [],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "2",
+   "label": "Stage 2: Concept Design",
+   "open_requirements": 0,
+   "requirement_types": [],
+   "riba_stages": [
+    "2"
+   ],
+   "elements": [],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "3",
+   "label": "Stage 3: Spatial Coordination",
+   "open_requirements": 30,
+   "requirement_types": [
+    "TECHNICAL_DESIGN_REVIEW"
+   ],
+   "riba_stages": [
+    "3"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "4",
+   "label": "Stage 4: Technical Design",
+   "open_requirements": 180,
+   "requirement_types": [
+    "CONCRETE_QUANTITY_ASSESSMENT",
+    "ENGINEERING_APPROVAL",
+    "FORMWORK_ASSESSMENT",
+    "REINFORCEMENT_DETAILING",
+    "TECHNICAL_DESIGN_REVIEW",
+    "TEMPORARY_WORKS_ASSESSMENT"
+   ],
+   "riba_stages": [
+    "4"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "5",
+   "label": "Stage 5: Manufacturing and Construction",
+   "open_requirements": 180,
+   "requirement_types": [
+    "CONCRETE_QUANTITY_ASSESSMENT",
+    "CONSTRUCTION_SEQUENCING_REVIEW",
+    "FORMWORK_ASSESSMENT",
+    "INSPECTION",
+    "PROCUREMENT_REVIEW",
+    "TEMPORARY_WORKS_ASSESSMENT"
+   ],
+   "riba_stages": [
+    "5"
+   ],
+   "elements": [
+    "04mKUaVbHUi90knHEEkEAj",
+    "0C8Juhb9vUER4xDhsy2PPl",
+    "0FfhaqTYvTPulJ0D0oDKqK",
+    "0I06AAV91UEh8x7ZU5$6zM",
+    "0Pd6WqrezOuA5_KQ_vIb$H",
+    "0bREhVwkDNGvCFGlfZ35xH",
+    "0q3bFioKDMmwozkZ1zS0ul",
+    "0vDyHuSPvJCePXJTU5yE_Z",
+    "1Cu5wUO1jPpg$W0RQF7T$6",
+    "1EEWvDxm1IgwzPcfs1xQGV",
+    "1JnYig3tjM98_BkXtDfEnw",
+    "1JqkvGBOvGQwbTvoH9frhm",
+    "1O25KDqfLNswS7niwHZ71Y",
+    "1PSeAXlz5OgBh6_xmIDmHi",
+    "1Q$XY2dXbUfB94uB$Rh6n2",
+    "1lSyCvAdzRhBbU6L2V1cQ_",
+    "1wJ1yfJA1QgAyrz2lJ5srB",
+    "1zbApCzSHKguRvkvcOBA2E",
+    "2Bj5XTemHNovYEwkXWBzL7",
+    "2LyT53ifrPmOpi$AMOXMGO",
+    "2ZoIqQfi5SL8Ju4qa0MGtE",
+    "2ZyTYWDALMiP7yRD9qwSpt",
+    "2j4WKbplDTy93Fc4Lkuxk0",
+    "2vJMtNHEfKwR0rgpr6218P",
+    "2yLKNKNPjLYvr6WelECVWp",
+    "2zOFXbqhDUwf5MS5qUv7Xx",
+    "3Xzm_GHJTPqPVy9ApbuHuf",
+    "3ZZnknDDrH0OOaKlbu_V2w",
+    "3czUbAo3TNwejI707psQcu",
+    "3ftSHrhD9HD9hnFv7HFf6I"
+   ],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "6",
+   "label": "Stage 6: Handover",
+   "open_requirements": 0,
+   "requirement_types": [],
+   "riba_stages": [
+    "6"
+   ],
+   "elements": [],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  },
+  {
+   "level": "stage",
+   "item_key": "7",
+   "label": "Stage 7: Use",
+   "open_requirements": 0,
+   "requirement_types": [],
+   "riba_stages": [
+    "7"
+   ],
+   "elements": [],
+   "activities": [],
+   "review_dates": null,
+   "cells": {},
+   "updated_utc": null,
+   "assignment_status": "UNASSIGNED",
+   "problems": [
+    "not assigned"
+   ]
+  }
+ ],
+ "saved_for_items_no_longer_present": [],
+ "history": [],
+ "notice": "Draft responsibilities entered in this application. Names are recorded as typed. They are not appointments, contracts or approvals.",
+ "programme_status": "COMPUTED"
+}

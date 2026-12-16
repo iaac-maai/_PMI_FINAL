@@ -1,0 +1,151 @@
+{
+ "schema": "pmi-objectives/1",
+ "status": "OK",
+ "project_id": "MULTISTOREY-IFC4-LIVE",
+ "version": 1,
+ "current": {
+  "project_start": "2026-11-02",
+  "target_completion": "2028-02-25",
+  "concrete_finish_target": "2027-03-12",
+  "budget_total_eur": 2500000,
+  "budget_concrete_eur": 45000,
+  "stage_5_follows_concrete": true,
+  "extra_days_stage_3": null,
+  "extra_days_stage_4": 10,
+  "stages": [
+   {
+    "stage": "0",
+    "start": "2026-09-07",
+    "finish": "2026-09-25"
+   },
+   {
+    "stage": "1",
+    "start": "",
+    "finish": ""
+   },
+   {
+    "stage": "2",
+    "start": "",
+    "finish": ""
+   },
+   {
+    "stage": "3",
+    "start": "2026-11-02",
+    "finish": "2027-01-29"
+   },
+   {
+    "stage": "4",
+    "start": "2027-02-01",
+    "finish": "2027-03-12"
+   },
+   {
+    "stage": "5",
+    "start": "2027-03-01",
+    "finish": "2027-12-17"
+   },
+   {
+    "stage": "6",
+    "start": "2027-12-20",
+    "finish": "2028-01-28"
+   },
+   {
+    "stage": "7",
+    "start": "2028-01-31",
+    "finish": "2028-02-25"
+   }
+  ],
+  "stakeholders": [
+   {
+    "name": "Test Architect",
+    "role": "Architect"
+   },
+   {
+    "name": "Test Client",
+    "role": "Client"
+   }
+  ]
+ },
+ "entered_by": "Test person",
+ "recorded_utc": "2026-12-14T16:56:17.438Z",
+ "roles": [
+  "Client",
+  "Architect",
+  "Structural engineer",
+  "MEP engineer",
+  "Quantity surveyor",
+  "Contractor",
+  "Project manager",
+  "BIM coordinator",
+  "Facilities manager"
+ ],
+ "notice": "Objectives declared by the project manager. They are not computed results, contracts or approvals. Names are recorded as typed.",
+ "history": [
+  {
+   "version": 1,
+   "entered_by": "Test person",
+   "recorded_utc": "2026-12-14T16:56:17.438Z",
+   "objectives": {
+    "project_start": "2026-11-02",
+    "target_completion": "2028-02-25",
+    "concrete_finish_target": "2027-03-12",
+    "budget_total_eur": 2500000,
+    "budget_concrete_eur": 45000,
+    "stage_5_follows_concrete": true,
+    "extra_days_stage_3": null,
+    "extra_days_stage_4": 10,
+    "stages": [
+     {
+      "stage": "0",
+      "start": "2026-09-07",
+      "finish": "2026-09-25"
+     },
+     {
+      "stage": "1",
+      "start": "",
+      "finish": ""
+     },
+     {
+      "stage": "2",
+      "start": "",
+      "finish": ""
+     },
+     {
+      "stage": "3",
+      "start": "2026-11-02",
+      "finish": "2027-01-29"
+     },
+     {
+      "stage": "4",
+      "start": "2027-02-01",
+      "finish": "2027-03-12"
+     },
+     {
+      "stage": "5",
+      "start": "2027-03-01",
+      "finish": "2027-12-17"
+     },
+     {
+      "stage": "6",
+      "start": "2027-12-20",
+      "finish": "2028-01-28"
+     },
+     {
+      "stage": "7",
+      "start": "2028-01-31",
+      "finish": "2028-02-25"
+     }
+    ],
+    "stakeholders": [
+     {
+      "name": "Test Architect",
+      "role": "Architect"
+     },
+     {
+      "name": "Test Client",
+      "role": "Client"
+     }
+    ]
+   }
+  }
+ ]
+}

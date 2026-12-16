@@ -1,0 +1,7 @@
+{
+  "dataset_id": "SYNTH-VALIDATION-R02",
+  "dataset_version": "0.0.1",
+  "dataset_class": "SYNTHETIC_TEST_ONLY",
+  "label": "CONTROLLED SYNTHETIC — FABRICATED TEST VALUES — NOT SOURCED EVIDENCE",
+  "factors": []
+}
