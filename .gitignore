@@ -143,3 +143,9 @@ $RECYCLE.BIN/
 runtime_data/
 .venv/
 .venv-sched/
+
+# Deliberate, approved inclusions (see release/PUBLICATION_APPROVALS_20261216.md)
+!app/ifc4_workers/engine_mirror/outputs/
+!examples/multistorey/ifc/
+!examples/multistorey/ifc/*.ifc
+!app/backend/test/fixtures/scheduling_interface/*.ifc

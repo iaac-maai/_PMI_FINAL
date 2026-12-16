@@ -15,3 +15,5 @@ app/inference/** -text
 app/predictive_v3/** -text
 app/observatory_delivery/** -text
 examples/multistorey/ifc/** -text
+app/viz_r05/** -text
+app/frontend/fixtures/** -text
